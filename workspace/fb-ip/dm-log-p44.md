@@ -1434,3 +1434,189 @@
 - Direct General：已核验到，为空（直接 goto /direct/general/ 成功，面板同为空）。
 - 本轮动作：无发信。无合格客资，无致命问题。
 - 轮次结束已关 profile 44（close 返回 closed:true；opened() 复核仅剩 profile 32（Lark，另一轮次在跑），本号已关）。
+
+## 2026-11-28 21:00 轮次（fb-dm-p44）
+
+- 全程一次成功，无 agent 传输层故障、无 429/226/344，不作封号/登录失效升级。agent v15，health 一次 OK；open 一次成功（debugging 127.0.0.1:26201）；轮次开始时 opened() 为空。
+- 身份核验：通过。IG 首页正常加载，导航栏含本号个人资料链接 `/sarahcook6809/`（profileLinks=1），Direct 收件箱顶部显示 sarahcook6809，登录态正常（innerText 片段未含用户名系页面加载片段所致，profileLinks 含本号链接为准，与前几轮同一口径）。
+- 通知（instagram.com/notifications/）：自 20:00 轮起**无新增关注、无新增互动**，与 20:00 轮同一批，仅时间推移：新关注 4 个仍为 hair.bycmisha（2 天前，美发/美容店号，同行/机构属性）、sevha.ki.divnhi（5 天前）、moger4123（6 天前）、ahmed.wakib.79（Nov 20），全部仅“started following you”，无评论、无私信、无医美意向信号，不联系、不盲目回关。旧 6 个关注（shyam_ka_ladla_202 11-11、ashishbdbshd 11-09、pk_sona_love 11-06、rahul2389977 11-04、chameleon.951509 11-02、bym_esteticaterapiasbcn 10-30 巴塞罗那美容机构号）无变化。旧系统提示（10-19 新 Meta 账号、10-12 未识别设备）为历史通知，登录正常，不作升级。
+- 评论互动与 20:00 轮同一批，仅时间推移：anatomyofthesoul.11 点赞/回复了 sarah 在 deb_broadway 线程下的评论（Nov 20）；deb_broadway 本人自 11-21 00:00 轮后无新回复（其“it’s 100% in person.”为 Nov 20 旧回复）；gaga5456 的两条为 11-18/19 矩阵内互刷评论，无需回复。上述均为评论区互动、属猎手动作（须先过 E07），本轮为私信盯守，未发评论、未私信任何人。
+- Direct 收件箱 Primary：为空（“Chats will appear here after you send or receive a message”），无新私信、无待回复。chameleon.951509 那条是 Note（歌曲分享），不是私信。
+- Direct Requests：已核验，为空——点“Requests”成功，收件箱面板无任何请求行（本轮读到的文本未含往轮的 “Delete all 0” 计数串，按面板无请求行记为空，与 20:00 轮同一口径）。
+- Direct General：已核验到，为空（直接 goto /direct/general/ 成功，面板同为空）。
+- 本轮动作：无发信。无合格客资，无致命问题。
+- 轮次结束已关 profile 44（close 返回 closed:true；opened() 复核仅剩 profile 32（Lark，另一轮次在跑），本号已关）。
+
+## 2026-11-28 22:00 轮次（fb-dm-p44）
+
+- 全程一次成功，无 agent 传输层故障、无 429/226/344，不作封号/登录失效升级。agent v15，health 一次 OK；open 一次成功（debugging 127.0.0.1:7484）；轮次开始时 opened() 显示 profile 32、67 已开（其他轮次在跑），本号未开，未碰。
+- 身份核验：通过。IG 首页正常加载，导航栏含本号个人资料链接 `/sarahcook6809/`（profileLinks=1），Direct 收件箱顶部显示 sarahcook6809，登录态正常。
+- 通知（instagram.com/notifications/，两次读回一致 len 5056）：自 21:00 轮起**无新增关注、无新增互动**，与 21:00 轮同一批，仅时间推移：新关注 4 个仍为 hair.bycmisha（2 天前，美发/美容店号，同行/机构属性）、sevha.ki.divnhi（5 天前）、moger4123（6 天前）、ahmed.wakib.79（Nov 20），全部仅“started following you”，无评论、无私信、无医美意向信号，不联系、不盲目回关。旧 6 个关注（shyam_ka_ladla_202 11-11、ashishbdbshd 11-09、pk_sona_love 11-06、rahul2389977 11-04、chameleon.951509 11-02、bym_esteticaterapiasbcn 10-30 巴塞罗那美容机构号）无变化。旧系统提示（10-19 新 Meta 账号、10-12 未识别设备）为历史通知，登录正常，不作升级。
+- 评论互动与 21:00 轮同一批，仅时间推移：anatomyofthesoul.11 点赞/回复了 sarah 在 deb_broadway 线程下的评论（Nov 20）；deb_broadway 本人自 11-21 00:00 轮后无新回复（其“it’s 100% in person.”为 Nov 20 旧回复）；gaga5456 的两条为 11-18/19 矩阵内互刷评论，无需回复。上述均为评论区互动、属猎手动作（须先过 E07），本轮为私信盯守，未发评论、未私信任何人。
+- Direct 收件箱 Primary：为空（“Chats will appear here after you send or receive a message”），无新私信、无待回复（两次读回一致）。chameleon.951509 那条是 Note（歌曲分享），不是私信。
+- Direct Requests：已核验，0 条（直接 goto /direct/requests/ 成功，见“Delete all 0”）。
+- Direct General：已核验到，为空（直接 goto /direct/general/ 成功，两次读回一致）。
+- 本轮动作：无发信。无合格客资，无致命问题。
+- 轮次结束已关 profile 44（close 返回 closed:true；20 秒后复核 opened() 仅剩 profile 32（Lark，另一轮次在跑），本号已关）。
+
+## 2026-11-28 23:00 轮次（fb-dm-p44）——本轮未跑成：profile 44 正被另一轮次占用，未读到通知/收件箱
+
+- 轮次在夜里窗口（18:30–次日 06:00）内。agent v15 健康（health 一次 OK）；无 429/226/344，不作封号/登录失效升级。轮次脚本已备好 `~/workspace/fb-ip/dm-p44-round-20261128-2300.py`（由 21:00 轮脚本复用），因占用未执行。
+- 轮次开始时 opened() 显示 profile 44 已开（open_time 2026-11-28 22:22:06，pid 32884，端口 33572）——22:00 轮已关并复核为空，22:22 又被另一轮次打开；同批 65、67、108 亦于 22:22–22:31 打开，属多号协同轮次在跑。按手册本轮未 open、未 close，未碰他人窗口。
+- 等待复核：23:00 后两次复查 opened()（间隔约 2.5 分钟、再约 2 分钟），profile 44 仍为同一 pid/open_time，占用轮次未结束；32（Lark，19:13 起开）及其他在跑轮次（65、67、108）亦未碰。
+- 处置：沿用 11-28 01:00 轮同款口径——不借用他人窗口做共享浏览（01:00 轮实测：共享标签页下 6 次读回全漂移到随机拉皮帖，无法停在目标页，且有干扰对方轮次的风险），按手册不硬闯、不盲重试。本轮未做任何导航、未读任何页面、未发任何消息。
+- 通知 / 收件箱 / Requests / General：**均未读到**。**本轮无法确认有无新回复——不是“无新回复”，是“未读到”，不谎报。**22:00 轮的已知状态（4 个旧关注 hair.bycmisha / sevha.ki.divnhi / moger4123 / ahmed.wakib.79 均无意向信号、Primary 空、Requests 0、General 空）不拿来顶替本轮。
+- 动作：无发出消息。无合格客资（未读到）。致命问题：无（22:00 轮登录态正常；未读到属并发占用，非账号问题）。
+- 下轮（00:00）优先复查通知与三栏收件箱；若 44 仍被占用，沿用本轮口径记未读到、不硬闯。
+
+## 2026-11-29 00:00 轮次（fb-dm-p44）
+
+- 全程一次成功，无 429/226/344，不作封号/登录失效升级。agent v15 健康（health 一次 OK）；open 一次成功（debugging 127.0.0.1:28617）。轮次脚本 `~/workspace/fb-ip/dm-p44-round-20261129-0000.py`，日志 `~/workspace/fb-ip/dm-p44-run-20261129-0000.log`。轮次开始时 opened() 显示 profile 44 未开（23:00 轮记录的 22:22 占用轮次已结束），本轮自己开、自己关，未碰他人窗口。中途 goto-home2 一次 curl 18 传输层瞬时故障，重试后一次成功，非平台信号。
+- 身份核验：通过。IG 首页正常加载，导航栏含本号个人资料链接 `/sarahcook6809/`，Direct 收件箱顶部显示 sarahcook6809，登录态正常（innerText 片段未含用户名系页面加载片段所致，profileLinks 含本号链接为准，与前几轮同一口径）。
+- 通知（instagram.com/notifications/，全文已读回，最新条目在顶部均已读到）：自 22:00 轮起**无新增关注、无新增互动**，与 22:00 轮同一批，仅时间推移：新关注 4 个仍为 hair.bycmisha（3 天前，美发/美容店号，同行/机构属性）、sevha.ki.divnhi（5 天前）、moger4123（6 天前）、ahmed.wakib.79（Nov 20），全部仅“started following you”，无评论、无私信、无医美意向信号，不联系、不盲目回关。旧 6 个关注（shyam_ka_ladla_202 11-11、ashishbdbshd 11-09、pk_sona_love 11-06、rahul2389977 11-04、chameleon.951509 11-02、bym_esteticaterapiasbcn 10-30 巴塞罗那美容机构号）无变化。旧系统提示（10-19 新 Meta 账号、10-12 未识别设备）为历史通知，登录正常，不作升级。
+- 评论互动与 22:00 轮同一批，仅时间推移：anatomyofthesoul.11 点赞/回复了 sarah 在 deb_broadway 线程下的评论（Nov 20）；deb_broadway 本人自 11-21 00:00 轮后无新回复（其“it’s 100% in person.”为 Nov 20 旧回复）；gaga5456 的两条为 11-18/19 矩阵内互刷评论，无需回复。上述均为评论区互动、属猎手动作（须先过 E07），本轮为私信盯守，未发评论、未私信任何人。
+- Direct 收件箱 Primary：为空（“Chats will appear here after you send or receive a message”），无新私信、无待回复。
+- Direct Requests：已核验，0 条（直接 goto /direct/requests/ 成功，见“Delete all 0”，补上 06:00 轮未完全核验的缺口后又一轮确认）。
+- Direct General：已核验到，为空（直接 goto /direct/general/ 成功）。
+- 本轮动作：无发信。无合格客资，无致命问题。
+- 轮次结束已关 profile 44（close 返回 closed:true；opened() 复核仅剩 profile 65、108，均为其他轮次在跑，本号已关，未碰）。
+
+## 2026-11-29 01:00 轮次（fb-dm-p44）
+
+- 首跑 health 即 curl 52 空回复（agent 传输层瞬时故障，非平台信号）；等 60 秒后重试 health 一次 OK（agent v15），其后全部步骤一次成功。无 429/226/344，不作封号/登录失效升级。轮次脚本 `~/workspace/fb-ip/dm-p44-round-20261129-0100.py`，日志 `~/workspace/fb-ip/dm-p44-run-20261129-0100.log`。轮次开始时 opened() 显示 profile 44 未开，本轮自己开、自己关，未碰他人窗口。
+- 身份核验：通过。IG 首页正常加载，导航栏含本号个人资料链接 `/sarahcook6809/`，登录态正常（profileLinks 含本号链接为准，与前几轮同一口径）。
+- 通知（instagram.com/notifications/）：**本轮未核验到**。goto 成功，但 eval 第一次 curl 18（transfer closed，4625 bytes 未读完），重试读回时页面已漂移到本号 Reel 页 /p/DgAtFuBMEvR/（“Listen first, then plan — I like that approach. How do I book a consultation?”，1w 前本号帖子），读到的不是通知列表。**无法确认自 00:00 轮起有无新增关注/互动——不是“无新增”，是“未读到”，不谎报。**00:00 轮的已知状态（4 个旧关注 hair.bycmisha / sevha.ki.divnhi / moger4123 / ahmed.wakib.79 均无意向信号）不拿来顶替本轮。下轮优先复查通知。
+- Direct 收件箱 Primary：为空（“Chats will appear here after you send or receive a message”），无新私信、无待回复。
+- Direct Requests：已核验，0 条（“Delete all 0”）。
+- Direct General：**本轮未核验到**。直接 goto /direct/general/ 返回 ok，但随后读回的页面同样漂移到本号 Reel 页 /p/DgAtFuBMEvR/（与 11-21 03:00 轮同款缺口口径）。Primary 为空、Requests 0，General 藏对话概率低，但未读回即记为未核验，下轮优先用直接 goto 复查。
+- 本轮动作：无发信。无合格客资，无致命问题。
+- 轮次结束已关 profile 44（close 返回 closed:true）。关后 opened() 复核与约 1.5 分钟后再查均显示 profile 44 仍在列，但 pid/端口/open_time 已变（pid 34824，端口 20012，open_time 2026-11-29 01:07:20）——与本轮打开的实例（端口 21180）不同，是另一轮次在本轮关后立即打开的窗口，非本轮残留，未碰。
+
+## 2026-11-29 02:00 轮次（fb-dm-p44）
+
+- 全程一次成功，无 agent 传输层故障、无 429/226/344，不作封号/登录失效升级。agent v15 健康（health 一次 OK）；open 一次成功（debugging 127.0.0.1:8859）。轮次脚本 `~/workspace/fb-ip/dm-p44-round-20261129-0200.py`（新版：health 间隔重试、占用等 2 分钟复查、通知/General 读回 URL 漂移检测+重进一次），日志 `~/workspace/fb-ip/dm-p44-run-20261129-0200.log`。轮次开始时 opened() 显示 profile 44 未开（01:00 轮记录的 01:07 占用实例已结束），本轮自己开、自己关，未碰他人窗口。本轮无漂移触发重进。
+- 身份核验：通过。IG 首页正常加载，导航栏含本号个人资料链接 `/sarahcook6809/`（profileLinks=1），Direct 收件箱顶部显示 sarahcook6809，登录态正常（innerText 片段未含用户名系页面加载片段所致，profileLinks 含本号链接为准，与前几轮同一口径）。
+- 通知（instagram.com/notifications/，**本轮已核验到，补上 01:00 轮的缺口**，读回 URL 停留在通知页）：自 00:00 轮起**无新增关注、无新增互动**，与 00:00 轮同一批，仅时间推移：新关注 4 个仍为 hair.bycmisha（3 天前，美发/美容店号，同行/机构属性）、sevha.ki.divnhi（5 天前）、moger4123（6 天前）、ahmed.wakib.79（Nov 20），全部仅“started following you”，无评论、无私信、无医美意向信号，不联系、不盲目回关。旧 6 个关注（shyam_ka_ladla_202 11-11、ashishbdbshd 11-09、pk_sona_love 11-06、rahul2389977 11-04、chameleon.951509 11-02、bym_esteticaterapiasbcn 10-30 巴塞罗那美容机构号）无变化。旧系统提示（10-19 新 Meta 账号、10-12 未识别设备）为历史通知，登录正常，不作升级。
+- 评论互动与 00:00 轮同一批，仅时间推移：anatomyofthesoul.11 点赞/回复了 sarah 在 deb_broadway 线程下的评论（Nov 20）；deb_broadway 本人自 11-21 00:00 轮后无新回复（其“it’s 100% in person.”与“I have three weeks of vacation…”均为 Nov 20 旧回复）；gaga5456 的两条为 11-18/19 矩阵内互刷评论，无需回复。上述均为评论区互动、属猎手动作（须先过 E07），本轮为私信盯守，未发评论、未私信任何人。
+- Direct 收件箱 Primary：为空（“Chats will appear here after you send or receive a message”），无新私信、无待回复。chameleon.951509 那条是 Note（歌曲分享），不是私信。
+- Direct Requests：已核验，0 条（“Delete all 0”）。
+- Direct General：**本轮已核验到，为空**（直接 goto /direct/general/ 成功，读回 URL 停留在 General 页，补上 01:00 轮的缺口）。
+- 本轮动作：无发信。无合格客资，无致命问题。
+- 轮次结束已关 profile 44（close 返回 closed:true；opened() 复核仅剩 profile 2、32、38、65、67、108，均为其他轮次在跑，本号已关，未碰）。
+
+## 2026-11-29 03:00 轮次（fb-dm-p44）
+
+- 全程一次成功，无 agent 传输层故障、无 429/226/344，不作封号/登录失效升级。agent v15 健康（health 一次 OK）；open 一次成功（debugging 127.0.0.1:27528）。轮次脚本 `~/workspace/fb-ip/dm-p44-round-20261129-0300.py`（沿用 02:00 新版脚本），日志 `~/workspace/fb-ip/dm-p44-run-20261129-0300.log`。轮次开始时 opened() 显示 profile 44 未开，本轮自己开、自己关，未碰他人窗口。本轮无漂移触发重进。
+- 身份核验：通过。IG 首页正常加载，导航栏含本号个人资料链接 `/sarahcook6809/`（profileLinks=1），Direct 收件箱顶部显示 sarahcook6809，登录态正常（innerText 片段未含用户名系页面加载片段所致，profileLinks 含本号链接为准，与前几轮同一口径）。
+- 通知（instagram.com/notifications/，读回 URL 停留在通知页）：自 02:00 轮起**无新增关注、无新增互动**，与 02:00 轮同一批，仅时间推移：新关注 4 个仍为 hair.bycmisha（3 天前，美发/美容店号，同行/机构属性）、sevha.ki.divnhi（5 天前）、moger4123（6 天前）、ahmed.wakib.79（Nov 20），全部仅“started following you”，无评论、无私信、无医美意向信号，不联系、不盲目回关。旧 6 个关注（shyam_ka_ladla_202 11-11、ashishbdbshd 11-09、pk_sona_love 11-06、rahul2389977 11-04、chameleon.951509 11-02、bym_esteticaterapiasbcn 10-30 巴塞罗那美容机构号）无变化。旧系统提示（10-19 新 Meta 账号、10-12 未识别设备）为历史通知，登录正常，不作升级。
+- 评论互动与 02:00 轮同一批，仅时间推移：anatomyofthesoul.11 点赞/回复了 sarah 在 deb_broadway 线程下的评论（Nov 20）；deb_broadway 本人自 11-21 00:00 轮后无新回复（其“it’s 100% in person.”与“I have three weeks of vacation…”均为 Nov 20 旧回复）；gaga5456 的两条为 11-18/19 矩阵内互刷评论，无需回复。上述均为评论区互动、属猎手动作（须先过 E07），本轮为私信盯守，未发评论、未私信任何人。
+- Direct 收件箱 Primary：为空（“Chats will appear here after you send or receive a message”），无新私信、无待回复。chameleon.951509 那条是 Note（歌曲分享），不是私信。
+- Direct Requests：已核验，0 条（“Delete all 0”）。
+- Direct General：已核验到，为空（直接 goto /direct/general/ 成功，读回 URL 停留在 General 页）。
+- 本轮动作：无发信。无合格客资，无致命问题。
+- 轮次结束已关 profile 44（close 返回 closed:true；opened() 复核仅剩 profile 32、65、108，均为其他轮次在跑，本号已关，未碰）。
+
+## 2026-11-29 04:00 轮次（fb-dm-p44）
+
+- 全程一次成功，无 agent 传输层故障、无 429/226/344，不作封号/登录失效升级。agent v15 健康（health 一次 OK）；open 一次成功（debugging 127.0.0.1:48017）。轮次脚本 `~/workspace/fb-ip/dm-p44-round-20261129-0400.py`（沿用 03:00 新版脚本），日志 `~/workspace/fb-ip/dm-p44-run-20261129-0400.log`。轮次开始时 opened() 显示 profile 44 未开，本轮自己开、自己关，未碰他人窗口。本轮无漂移触发重进。
+- 身份核验：通过。IG 首页正常加载，导航栏含本号个人资料链接 `/sarahcook6809/`（profileLinks=1），Direct 收件箱顶部显示 sarahcook6809，登录态正常（innerText 片段未含用户名系页面加载片段所致，profileLinks 含本号链接为准，与前几轮同一口径）。
+- 通知（instagram.com/notifications/，读回 URL 停留在通知页）：自 03:00 轮起**无新增关注、无新增互动**，与 03:00 轮同一批，仅时间推移：新关注 4 个仍为 hair.bycmisha（3 天前，美发/美容店号，同行/机构属性）、sevha.ki.divnhi（5 天前）、moger4123（6 天前）、ahmed.wakib.79（Nov 20），全部仅“started following you”，无评论、无私信、无医美意向信号，不联系、不盲目回关。旧 6 个关注（shyam_ka_ladla_202 11-11、ashishbdbshd 11-09、pk_sona_love 11-06、rahul2389977 11-04、chameleon.951509 11-02、bym_esteticaterapiasbcn 10-30 巴塞罗那美容机构号）无变化。旧系统提示（10-19 新 Meta 账号、10-12 未识别设备）为历史通知，登录正常，不作升级。
+- 评论互动与 03:00 轮同一批，仅时间推移：anatomyofthesoul.11 点赞/回复了 sarah 在 deb_broadway 线程下的评论（Nov 20）；deb_broadway 本人自 11-21 00:00 轮后无新回复（其“it’s 100% in person.”与“I have three weeks of vacation…”均为 Nov 20 旧回复）；gaga5456 的两条为 11-18/19 矩阵内互刷评论，无需回复。上述均为评论区互动、属猎手动作（须先过 E07），本轮为私信盯守，未发评论、未私信任何人。
+- Direct 收件箱 Primary：为空（“Chats will appear here after you send or receive a message”），无新私信、无待回复。chameleon.951509 那条是 Note（歌曲分享），不是私信。
+- Direct Requests：已核验，0 条（“Delete all 0”）。
+- Direct General：已核验到，为空（直接 goto /direct/general/ 成功，读回 URL 停留在 General 页）。
+- 本轮动作：无发信。无合格客资，无致命问题。
+- 轮次结束已关 profile 44（close 返回 closed:true；opened() 复核仅剩 profile 32、65、108，均为其他轮次在跑，本号已关，未碰）。
+
+## 2026-11-29 05:00 轮次（fb-dm-p44）
+
+- 全程一次成功，无 agent 传输层故障、无 429/226/344，不作封号/登录失效升级。agent v15，health 一次 OK；open 一次成功（debugging 127.0.0.1:12554）。轮次开始时 opened() 为空（profile 44 未被其他轮次占用）。
+- 身份核验：通过。IG 首页正常加载，导航栏含本号个人资料链接 `/sarahcook6809/`；Direct 收件箱顶部显示 sarahcook6809，登录态正常（innerText 片段未含用户名系页面加载片段所致，profileLinks 含本号链接为准，与前几轮同一口径）。
+- 通知（instagram.com/notifications/）：自 04:00 轮起**无新增关注**，仍是同一批仅“started following you”的关注（hair.bycmisha 3d、sevha.ki.divnhi 5d、moger4123 6d、ahmed.wakib.79 Nov 20、shyam_ka_ladla_202 Nov 11、ashishbdbshd Nov 09、pk_sona_love Nov 06、rahul2389977 Nov 04、chameleon.951509 Nov 02、bym_esteticaterapiasbcn Oct 30 巴塞罗那美容机构号），无医美意向信号，不联系。旧系统提示（10-19 新 Meta 账号、10-12 未识别设备）为历史通知，登录正常，不作升级。
+- 通知里的评论动态与 04:00 轮同一批，仅时间推移，无新增：anatomyofthesoul.11 / deb_broadway 拉皮假期讨论（Nov 20，猎手跟进事项，非私信）、gaga5456 矩阵内号互刷评论（Nov 19/18）。无需私信回复。
+- Direct 收件箱 Primary：为空，无新私信、无待回复。
+- Direct Requests：已核验，0 条（“Delete all 0”）。
+- Direct General：已核验到，为空（直接 goto /direct/general/ 成功）。
+- 本轮动作：无发信。无合格客资，无致命问题。
+- 轮次结束已关 profile 44（close 返回 closed:true；opened() 复核仅剩 profile 32、65、108，均为其他轮次在跑，本号已关）。
+
+## 2026-11-29 06:00 轮次（fb-dm-p44）
+
+- 全程一次成功，无 agent 传输层故障、无 429/226/344，不作封号/登录失效升级。agent 健康（v15），health/open/goto/eval/close 全部一次通过（昨夜 00:00 发布轮 agent 抖动后，本轮已恢复）。
+- 身份核验：通过。IG 首页正常加载，导航栏含本号个人资料链接 `/sarahcook6809/`，Direct 收件箱顶部显示 sarahcook6809，登录态正常。
+- 通知（instagram.com/notifications/）：自上次本号 DM 轮（11-21）起**新增 4 个关注**，均为仅“started following you”，无评论、无私信、无医美意向信号，不联系、不盲目回关：
+  - hair.bycmisha（3 天前）
+  - sevha.ki.divnhi（5 天前）
+  - moger4123（6 天前）
+  - ahmed.wakib.79（11 月 20 日）
+  - 另见 anatomyofthesoul.11 于 11 月 20 日点赞了 sarah 在 deb_broadway 帖子下的评论——deb_broadway 线为 11-21 轮已记的猎手跟进项（须先过 E07、核她主页身份再回评），属评论动作，本轮为私信盯守，未发评论、未私信。
+  - 读回缺口：通知列表本轮读到前 3500 字符即截断，只覆盖“本周/本月”最新几条；更早的 6 个旧关注（shyam_ka_ladla_202、ashishbdbshd、pk_sona_love、rahul2389977、chameleon.951509、bym_esteticaterapiasbcn）未在本轮读回复核，此前多轮已核验、记为未复核不顶替。
+- Direct 收件箱 Primary：为空（“Chats will appear here after you send or receive a message”），无新私信、无待回复。
+- Direct Requests：已核验，0 条（“Delete all 0”）。
+- Direct General：已核验到，为空（直接 goto /direct/general/ 成功）。
+- 本轮动作：无发信。无合格客资，无致命问题。
+- 轮次结束已关 profile 44（close 返回 closed:true；opened() 复核仅剩 profile 32/65/108，均为其他轮次在跑，本号已关）。
+- 窗口备注：本轮 05:57 启动、在夜里窗口（18:30–次日 06:00）内，收尾约 06:00。
+## 2026-11-29 06:57（跳过）
+- 本轮定时 07:00 触发，实际启动 06:57，已超出夜里窗口（18:30–次日 06:00）。按任务口径直接结束：未开浏览器、未发任何内容、未碰账号。
+- 无新回复处理，无合格客资，无致命问题。
+- 2026-11-29 07:57 CST fb-dm-p44（sarahcook6809 / p44）：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 08:57 CST fb-dm-p44（sarahcook6809 / p44）：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 09:57 CST fb-dm-p44（sarahcook6809 / p44）：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+
+## 2026-11-29 10:57 CST（fb-dm-p44）
+- 窗口外跳过：当前时间不在夜里窗口（北京时间 18:30–次日 06:00）内，本轮直接结束，未开浏览器、未发任何内容、未碰账号（sarahcook6809 / profile 44）。
+
+## 2026-11-29 11:57 CST（fb-dm-p44）
+- 窗口外跳过：当前时间不在夜里窗口（北京时间 18:30–次日 06:00）内，本轮直接结束，未开浏览器、未发任何内容、未碰账号（sarahcook6809 / profile 44）。
+
+## 2026-11-29 13:00 轮次
+- 窗口外跳过：当前 12:57（北京时间），不在 18:30–次日 06:00 夜里窗口内，本轮直接结束，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 13:57 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+
+## 2026-11-29 15:00 轮次
+- 2026-11-29 14:57 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+
+## 2026-11-29 16:00 轮次
+- 2026-11-29 15:57 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+
+## 2026-11-29 17:00 轮次
+- 2026-11-29 16:57 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+
+2026-11-29 17:57 CST：窗口外跳过——夜里窗口为北京时间 18:30–次日 06:00，本轮触发时间 17:57 未到窗口，未开浏览器、未发任何内容、未碰账号（sarahcook6809 / profile 44）。
+
+## 2026-11-29 19:00 轮次（fb-dm-p44）
+
+- 全程一次成功，无 agent 传输层故障、无 429/226/344，不作封号/登录失效升级。agent v15 健康（health 一次 OK）；open 一次成功（debugging 127.0.0.1:52301）。轮次脚本 `~/workspace/fb-ip/dm-p44-round-20261129-1900.py`（沿用 05:00 新版脚本），日志 `~/workspace/fb-ip/dm-p44-run-20261129-1900.log`。轮次开始时 opened() 显示 profile 44 未开，本轮自己开、自己关，未碰他人窗口。本轮无漂移触发重进。
+- 身份核验：通过。IG 首页正常加载，导航栏含本号个人资料链接 `/sarahcook6809/`（profileLinks=1），Direct 收件箱顶部显示 sarahcook6809，登录态正常（innerText 片段未含用户名系页面加载片段所致，profileLinks 含本号链接为准，与前几轮同一口径）。
+- 通知（instagram.com/notifications/，读回 URL 停留在通知页）：自 06:00 轮起**无新增关注、无新增互动**，与 06:00 轮同一批，仅时间推移：新关注 4 个仍为 hair.bycmisha（3 天前，美发/美容店号，同行/机构属性）、sevha.ki.divnhi（6 天前）、moger4123（Nov 21）、ahmed.wakib.79（Nov 20），全部仅“started following you”，无评论、无私信、无医美意向信号，不联系、不盲目回关。旧 6 个关注（shyam_ka_ladla_202 11-11、ashishbdbshd 11-09、pk_sona_love 11-06、rahul2389977 11-04、chameleon.951509 11-02、bym_esteticaterapiasbcn 10-30 巴塞罗那美容机构号）无变化。旧系统提示（10-19 新 Meta 账号、10-12 未识别设备）为历史通知，登录正常，不作升级。
+- 评论互动与 06:00 轮同一批，仅时间推移：anatomyofthesoul.11 点赞/回复了 sarah 在 deb_broadway 线程下的评论（Nov 20）；deb_broadway 本人自 11-21 00:00 轮后无新回复（其“it’s 100% in person.”与“I have three weeks of vacation…”均为 Nov 20 旧回复）；gaga5456 的两条为 11-18/19 矩阵内互刷评论，无需回复。上述均为评论区互动、属猎手动作（须先过 E07），本轮为私信盯守，未发评论、未私信任何人。
+- Direct 收件箱 Primary：为空（“Chats will appear here after you send or receive a message”），无新私信、无待回复。chameleon.951509 那条是 Note（歌曲分享），不是私信。
+- Direct Requests：已核验，0 条（“Delete all 0”）。
+- Direct General：已核验到，为空（直接 goto /direct/general/ 成功，读回 URL 停留在 General 页）。
+- 本轮动作：无发信。无合格客资，无致命问题。
+- 轮次结束已关 profile 44（close 返回 closed:true；opened() 复核仅剩 profile 32、65、108，均为其他轮次在跑，本号已关，未碰）。
+
+## 2026-11-29 20:00 轮次（fb-dm-p44）
+
+- 全程一次成功，无 agent 传输层故障、无 429/226/344，不作封号/登录失效升级。agent v15 健康（health 一次 OK）；open 一次成功（debugging 127.0.0.1:38569）。轮次脚本 `~/workspace/fb-ip/dm-p44-round-20261129-2000.py`（沿用 19:00 轮脚本），日志 `~/workspace/fb-ip/dm-p44-run-20261129-2000.log`。轮次开始时 opened() 显示 profile 44 未开，本轮自己开、自己关，未碰他人窗口。本轮无漂移触发重进。
+- 身份核验：通过。IG 首页正常加载，导航栏含本号个人资料链接 `/sarahcook6809/`（profileLinks=1），Direct 收件箱顶部显示 sarahcook6809，登录态正常（innerText 片段未含用户名系页面加载片段所致，profileLinks 含本号链接为准，与前几轮同一口径）。
+- 通知（instagram.com/notifications/，读回 URL 停留在通知页）：自 19:00 轮起**无新增关注、无新增互动**，与 19:00 轮同一批，仅时间推移：新关注 4 个仍为 hair.bycmisha（3 天前，美发/美容店号，同行/机构属性）、sevha.ki.divnhi（6 天前）、moger4123（Nov 21）、ahmed.wakib.79（Nov 20），全部仅“started following you”，无评论、无私信、无医美意向信号，不联系、不盲目回关。旧 6 个关注（shyam_ka_ladla_202 11-11、ashishbdbshd 11-09、pk_sona_love 11-06、rahul2389977 11-04、chameleon.951509 11-02、bym_esteticaterapiasbcn 10-30 巴塞罗那美容机构号）无变化。旧系统提示（10-19 新 Meta 账号、10-12 未识别设备）为历史通知，登录正常，不作升级。
+- 评论互动与 19:00 轮同一批，仅时间推移：anatomyofthesoul.11 点赞/回复了 sarah 在 deb_broadway 线程下的评论（Nov 20）；deb_broadway 本人自 11-21 00:00 轮后无新回复（其“it’s 100% in person.”与“I have three weeks of vacation…”均为 Nov 20 旧回复）；gaga5456 的两条为 11-18/19 矩阵内互刷评论，无需回复。上述均为评论区互动、属猎手动作（须先过 E07），本轮为私信盯守，未发评论、未私信任何人。
+- Direct 收件箱 Primary：为空（“Chats will appear here after you send or receive a message”），无新私信、无待回复。chameleon.951509 那条是 Note（歌曲分享），不是私信。
+- Direct Requests：已核验，0 条（“Delete all 0”）。
+- Direct General：已核验到，为空（直接 goto /direct/general/ 成功，读回 URL 停留在 General 页）。
+- 本轮动作：无发信。无合格客资，无致命问题。
+- 轮次结束已关 profile 44（close 返回 closed:true；opened() 复核仅剩 profile 32、65、108，均为其他轮次在跑，本号已关，未碰）。
+
+## 2026-11-29 21:00 轮次（fb-dm-p44）
+
+- 全程一次成功，无 agent 传输层故障、无 429/226/344，不作封号/登录失效升级。agent v15 健康（health 一次 OK）；open 一次成功（debugging 127.0.0.1:5202）。轮次脚本 `~/workspace/fb-ip/dm-p44-round-20261129-2100.py`（沿用 20:00 轮脚本），日志 `~/workspace/fb-ip/dm-p44-run-20261129-2100.log`。轮次开始时 opened() 显示 profile 44 未开，本轮自己开、自己关，未碰他人窗口。本轮无漂移触发重进。
+- 身份核验：通过。IG 首页正常加载，导航栏含本号个人资料链接 `/sarahcook6809/`（profileLinks=1），Direct 收件箱顶部显示 sarahcook6809，登录态正常（innerText 片段未含用户名系页面加载片段所致，profileLinks 含本号链接为准，与前几轮同一口径）。
+- 通知（instagram.com/notifications/，读回 URL 停留在通知页）：自 20:00 轮起**无新增关注、无新增互动**，与 20:00 轮同一批，仅时间推移：新关注 4 个仍为 hair.bycmisha（3 天前，美发/美容店号，同行/机构属性）、sevha.ki.divnhi（6 天前）、moger4123（Nov 21）、ahmed.wakib.79（Nov 20），全部仅“started following you”，无评论、无私信、无医美意向信号，不联系、不盲目回关。旧 6 个关注（shyam_ka_ladla_202 11-11、ashishbdbshd 11-09、pk_sona_love 11-06、rahul2389977 11-04、chameleon.951509 11-02、bym_esteticaterapiasbcn 10-30 巴塞罗那美容机构号）无变化。旧系统提示（10-19 新 Meta 账号、10-12 未识别设备）为历史通知，登录正常，不作升级。
+- 评论互动与 20:00 轮同一批，仅时间推移：anatomyofthesoul.11 点赞/回复了 sarah 在 deb_broadway 线程下的评论（Nov 20）；deb_broadway 本人自 11-21 00:00 轮后无新回复（其“it’s 100% in person.”与“I have three weeks of vacation…”均为 Nov 20 旧回复）；gaga5456 的两条为 11-18/19 矩阵内互刷评论，无需回复。上述均为评论区互动、属猎手动作（须先过 E07），本轮为私信盯守，未发评论、未私信任何人。
+- Direct 收件箱 Primary：为空（“Chats will appear here after you send or receive a message”），无新私信、无待回复。chameleon.951509 那条是 Note（歌曲分享），不是私信。
+- Direct Requests：已核验，0 条（“Delete all 0”）。
+- Direct General：已核验到，为空（直接 goto /direct/general/ 成功，读回 URL 停留在 General 页）。
+- 本轮动作：无发信。无合格客资，无致命问题。
+- 轮次结束已关 profile 44（close 返回 closed:true；opened() 复核仅剩 profile 32、65、108，均为其他轮次在跑，本号已关，未碰）。

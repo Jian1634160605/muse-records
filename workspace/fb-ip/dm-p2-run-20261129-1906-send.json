@@ -1,0 +1,128 @@
+{
+ "health": {
+  "ok": true,
+  "agent": "ixbrowser-agent",
+  "version": 15
+ },
+ "opened_before": {
+  "ok": true,
+  "opened": [
+   {
+    "profile_id": 32,
+    "debugging_address": "127.0.0.1:22130",
+    "pid": 27216,
+    "open_time": "2026-11-29 00:19:55"
+   },
+   {
+    "profile_id": 65,
+    "debugging_address": "127.0.0.1:38067",
+    "pid": 31276,
+    "open_time": "2026-11-28 23:46:07"
+   },
+   {
+    "profile_id": 108,
+    "debugging_address": "127.0.0.1:44430",
+    "pid": 44796,
+    "open_time": "2026-11-28 22:31:02"
+   }
+  ],
+  "total": 3
+ },
+ "open": {
+  "ok": true,
+  "profile_id": 2,
+  "debugging_address": "127.0.0.1:40871"
+ },
+ "sent": {
+  "guo_qinning": {
+   "url": "https://www.messenger.com/e2ee/t/1472602797531097",
+   "msgs": [
+    "前两天跟你打了个招呼，不知道你看到没有～",
+    "最近还在坚持健身打卡吗？有空回我一句就行，不着急。"
+   ],
+   "typed": [
+    true,
+    true
+   ],
+   "verified": [
+    true,
+    true
+   ],
+   "composer": "div[contenteditable=\"true\"][aria-label=\"发消息给郭钦宁\"]",
+   "reverified": [
+    true,
+    true
+   ]
+  },
+  "wang_yiyi": {
+   "url": "https://www.messenger.com/e2ee/t/1143815224901799",
+   "msgs": [
+    "前两天跟你打了个招呼，不知道你看到没有～",
+    "你最近还有写这种手写小句子吗？有空回我一句就行，不着急。"
+   ],
+   "typed": [
+    true,
+    true
+   ],
+   "verified": [
+    true,
+    true
+   ],
+   "composer": "div[contenteditable=\"true\"][aria-label=\"发消息给王依依\"]",
+   "reverified": [
+    true,
+    true
+   ]
+  },
+  "ye_hanbo": {
+   "url": "https://www.messenger.com/e2ee/t/1133506856084589",
+   "msgs": [
+    "前两天跟你打了个招呼，不知道你看到没有～",
+    "你最近还有看新海诚的电影吗？有空回我一句就行，不着急。"
+   ],
+   "typed": [
+    true,
+    true
+   ],
+   "verified": [
+    true,
+    true
+   ],
+   "composer": "div[contenteditable=\"true\"][aria-label=\"发消息给叶翰博\"]",
+   "reverified": [
+    true,
+    true
+   ]
+  }
+ },
+ "opened_after": {
+  "ok": true,
+  "opened": [
+   {
+    "profile_id": 32,
+    "debugging_address": "127.0.0.1:22130",
+    "pid": 27216,
+    "open_time": "2026-11-29 00:19:55"
+   },
+   {
+    "profile_id": 65,
+    "debugging_address": "127.0.0.1:38067",
+    "pid": 31276,
+    "open_time": "2026-11-28 23:46:07"
+   },
+   {
+    "profile_id": 67,
+    "debugging_address": "127.0.0.1:58615",
+    "pid": 7108,
+    "open_time": "2026-11-29 19:21:35"
+   },
+   {
+    "profile_id": 108,
+    "debugging_address": "127.0.0.1:44430",
+    "pid": 44796,
+    "open_time": "2026-11-28 22:31:02"
+   }
+  ],
+  "total": 4
+ }
+}

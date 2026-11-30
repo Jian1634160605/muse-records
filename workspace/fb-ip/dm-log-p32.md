@@ -2241,4 +2241,173 @@
 - 异常记录：
   - agent /health 首查即 ok（version 15），本轮全程无掉线、无超时、无 429/226/344 信号。
   - 本轮开始时 profile 32 已开（open_time 2026-11-28 19:13:35，pid 17956，猎手轮共用中；开始时标签页停在 facebook.com/Dr.Qinhao22/reels，页面显示 "This content isn't available right now"——与 11-27 实查的 Dr.Qinhao22 主页被 Meta 限制一致；个人主页与 Business Suite 收件箱仍可正常读取），按手册本轮不 open、不 close；轮末复核 32 号仍在开（另有 65 在开，65 号 20:43:30 由其他轮次打开，与本轮无关），留给使用方关闭。
-  - 原始读数存 ~/workspace/goals/fb-agent/hidden_files/dm-p32-20261128-2042.log（脚本 ~/workspace/ixbrowser-driver/flows/dm_p32_round_20261128_2042.py）。
+## 2026-11-28 21:42 轮（fb-dm-p32）
+
+- 身份核验通过：profile.php?id=61594843222285 显示名 Daisy Chambers，7 followers、0 following，与任务一致；未见登录页。帖子评论框署名 "Comment as Dr.Qinhao22"（本号带 Page Dr.Qinhao22，与 02:42/04:42/05:42/18:42/19:42/20:42 轮一致，非换号）。本轮未做任何发送动作。
+- 通知：仅发布/播放类提示，无新评论/新关注/新好友请求信号：Reel 已可查看（1h 前）；Pahhip America 代 Dr.Qinhao22 发定时帖（1h 前，"She traveled from Singapore to Shanghai for a..."）；Reel 达 200 播放（19h 前）、达 100 播放（1d 前）、Reel 已可查看（1d 前）。
+- 好友请求：**未读到**——facebook.com/friends/requests/ 返回 "This content isn't available right now"，未能读到待处理列表；通知里亦无新好友请求信号。上一轮最后已知仍为 3 条 8 周前旧请求（Aspen Jacobson、Hamim Mia、DePa Rises）未筛查、不盲目通过；Diana Margulies 身份/意向仍待筛查；第 7 位 follower 身份仍未确认（03:42 轮起遗留）。本轮不谎报无新增。
+- 个人 Messenger：**未直接读到线程列表**——facebook.com/messages 直接跳 Business Suite Page 收件箱（符合手册预期），个人线程列表未读到，不谎报。上一轮直接读到（2026-11-21 05:42）仍为 3 条旧机构/同行线程（Plastic Surgery Tourism - Vietnam、Keon Parsa, MD、Jenny Facial Aesthetics），均不联系。
+- Page 收件箱（Business Suite Inbox，Dr.Qinhao22，asset_id 103675056134329）：两次读取均 Messenger / Instagram / WhatsApp "No messages / You don't have any messages right now"，0 条新私信。
+- 本轮发送：0 条。无新回复可回，无合格客资（无带国家区号 WhatsApp+国家）。
+- 异常记录：
+  - agent /health 首查即 ok（version 15），本轮全程无掉线、无超时、无 429/226/344 信号。
+  - 本轮开始时 profile 32 已开（open_time 2026-11-28 19:13:35，pid 17956，猎手轮共用中；开始时标签页停在 facebook.com/Dr.Qinhao22/reels，页面显示 "This content isn't available right now"——与 11-27 实查的 Dr.Qinhao22 主页被 Meta 限制一致；个人主页与 Business Suite 收件箱仍可正常读取），按手册本轮不 open、不 close；轮末复核 32 号仍在开（另有 65 在开，65 号 21:43:29 由其他轮次打开，与本轮无关），留给使用方关闭。
+  - 原始读数存 ~/workspace/goals/fb-agent/hidden_files/dm-p32-20261128-2142.log（脚本 ~/workspace/ixbrowser-driver/flows/dm_p32_round_20261128_2142.py）。
+
+
+## 2026-11-28 22:42 轮（fb-dm-p32）
+
+- 身份核验通过：profile.php?id=61594843222285，显示名 Daisy Chambers，7 followers、0 following，与任务一致；未见登录页。轮开始时标签页停在 /Dr.Qinhao22/reels，显示 "This content isn't available right now"（Dr.Qinhao22 主页被限，已知问题，2026-11-27 记过；本轮个人号主页与收件箱均可正常读）。
+- 通知：无新评论/新关注/新好友请求信号，仅发布与播放类提示：Reel 已就绪可分享（2h 前）；Pahhip America 代 Dr.Qinhao22 发定时帖 "She traveled from Singapore to Shanghai for a..."（2h 前）；Reel 达 200 播放（20h 前）、达 100 播放（1d 前）；Reel 已就绪（1d 前）。
+- 好友请求：**未读到**——goto friends/requests/ 返回 "This content isn't available right now"（与轮首的 Reels 页同类报错）。上一轮已知状态仍为最后已知：3 条 8 周前旧请求（Aspen Jacobson、Hamim Mia、DePa Rises）未筛查、不盲目通过；通知里亦无新好友请求信号。Diana Margulies 身份/意向仍待筛查。
+- 个人 Messenger：facebook.com/messages/ 本轮直接跳到 Business Suite Page 收件箱（已知行为），个人线程列表未直接读到，不谎报；Page 收件箱（Dr.Qinhao22，asset_id 103675056134329）两次读取一致：Messenger / Instagram / WhatsApp 均 "No messages / You don't have any messages right now"，0 条新私信；Facebook comments 列表本轮未见新增内容。
+- 本轮发送：0 条。无新回复可回，无合格客资（无带国家区号 WhatsApp+国家）。
+- 异常记录：
+  - agent /health 首查即 ok（version 15），本轮全程无掉线、无超时、无 429/226/344 信号。
+  - 本轮开始时 profile 32 已开（19:13:35 起，pid 17956，猎手轮正在用，标签页在 /Dr.Qinhao22/reels）；按手册不 open、不 close，用完即走；轮末复核 32 号仍在开（其余 44、65、67、108 在开，与本轮无关）。
+  - 原始读数存 /tmp/dm-p32-20261128-2242.log（临时）；轮次脚本 ~/workspace/ixbrowser-driver/flows/dm_p32_round_20261128_2242.py。
+
+## 2026-11-28 23:42 轮（fb-dm-p32）
+
+- 身份核验通过：profile.php?id=61594843222285，显示名 Daisy Chambers，7 followers、0 following，与任务一致；未见登录页。轮开始时标签页停在 /Dr.Qinhao22/reels，显示 "This content isn't available right now"（Dr.Qinhao22 主页被限，已知问题，2026-11-27 记过；本轮个人号主页与收件箱均可正常读）。帖子评论框署名 "Comment as Dr.Qinhao22"（本号带 Page Dr.Qinhao22，与此前多轮一致，非换号）。
+- 通知：无新评论/新关注/新好友请求信号，仅发布与播放类提示：Reel 已就绪可分享（3h 前）；Pahhip America 代 Dr.Qinhao22 发定时帖 "She traveled from Singapore to Shanghai for a..."（3h 前）；Reel 达 200 播放（21h 前）、达 100 播放（1d 前）；Reel 已就绪（1d 前）。
+- 好友请求：**未读到**——facebook.com/friends/requests/ 返回 "This content isn't available right now"（与轮首的 Reels 页同类报错）。上一轮已知状态仍为最后已知：3 条 8 周前旧请求（Aspen Jacobson、Hamim Mia、DePa Rises）未筛查、不盲目通过；通知里亦无新好友请求信号。Diana Margulies 身份/意向仍待筛查；第 7 位 follower 身份仍未确认（03:42 轮起遗留）。
+- 个人 Messenger：facebook.com/messages/ 本轮直接跳到 Business Suite Page 收件箱（已知行为），个人线程列表未直接读到，不谎报；Page 收件箱（Dr.Qinhao22，asset_id 103675056134329）两次读取一致：Messenger / Instagram / WhatsApp 均 "No messages / You don't have any messages right now"，0 条新私信；Facebook comments 列表本轮未见新增内容。
+- 本轮发送：0 条。无新回复可回，无合格客资（无带国家区号 WhatsApp+国家）。
+- 异常记录：
+  - agent /health 首查即 ok（version 15），本轮全程无掉线、无 429/226/344 信号。
+  - goto-inbox 首次尝试报 code=2012 "此窗口正在云备份，请稍后打开"，重试一次后成功读到收件箱；属瞬时故障，不影响本轮结论。
+  - 本轮开始时 profile 32 已开（opened 列表含 32、44、65、67、108），按手册不 open、不 close，用完即走；轮末复核 32 号仍在开，但 open_time 已变为 2026-11-28 23:44:50、pid 9372（轮内由另一使用方重开过，非本轮操作），其余 44、65、67、108 在开，与本轮无关；留给使用方关闭。
+  - 原始读数存 /tmp/dm-p32-20261128-2342.log（临时）；轮次脚本 ~/workspace/ixbrowser-driver/flows/dm_p32_round_20261128_2342.py。
+
+
+## 2026-11-29 00:42 轮（fb-dm-p32）
+
+- 身份核验通过（补核后确认）：profile.php?id=61594843222285，显示名 Daisy Chambers，7 followers、0 following，Beauty, cosmetic & personal care，与任务一致；未见登录页。首页发帖框署名 Dr.Qinhao22（本号带 Page Dr.Qinhao22，与此前多轮一致）。
+- 通知：无新评论/新关注/新好友请求信号，仅发布与播放类提示：Reel 已就绪可分享（4h 前）；Pahhip America 代 Dr.Qinhao22 发定时帖 "She traveled from Singapore to Shanghai for a..."（4h 前）；Reel 达 200 播放（22h 前）、达 100 播放（1d 前）；Reel 已就绪（1d 前）。
+- 好友请求：**未读到**——friends/requests/ 跳转与正文读取 3 次尝试均失败（agent 传输故障，见下）。上一轮已知状态仍为最后已知：3 条 8 周前旧请求（Aspen Jacobson、Hamim Mia、DePa Rises）未筛查、不盲目通过；通知里亦无新好友请求信号。Diana Margulies 身份/意向仍待筛查；第 7 位 follower 身份仍未确认（03:42 轮起遗留）。
+- 个人 Messenger：facebook.com/messages/ 本轮直接跳到 Business Suite Page 收件箱（已知行为），个人线程列表未直接读到，不谎报；Page 收件箱（Dr.Qinhao22，asset_id 103675056134329）一次读取成功：Messenger / Instagram / WhatsApp 均 "No messages / You don't have any messages right now"，0 条新私信；第二次收件箱正文读取 3 次尝试均失败（agent 传输故障），以第一次成功读数为准。
+- 本轮发送：0 条。无新回复可回，无合格客资（无带国家区号 WhatsApp+国家）。
+- 异常记录：
+  - **agent 本轮严重不稳定（传输层）**：/health 首查 ok（version 15），但 /opened 首查连报 3 次 curl 52（Empty reply），首版脚本按安全规则直接中止（DONE-0042-ABORT，未盲目开号）；30 秒后复查 /opened 恢复，重新跑完本轮。轮内 tabs/idcheck/goto/eval/opened 等步骤多次出现 curl 52（Empty reply）与 curl 18（transfer closed，剩余字节未读完），靠重试逐个通过；全程无 429/226/344 信号，无封号/登录失效迹象。
+  - 身份核验在主脚本内未完成（idcheck 与 profile 页跳转各 3 次失败）；轮后补核 4 次 eval 才成功读到 Daisy Chambers 显示名，身份最终确认通过。
+  - 本轮开始时 profile 32 已开（open_time 2026-11-29 00:19:55，pid 27216；开始时 opened 列表含 2、5、32、38、44、65、67、108），按手册不 open、不 close，用完即走；轮末复核 32 号仍在开（另有 2、35、38、44、65、67、108 在开，35 为轮内其他方打开，与本轮无关），留给使用方关闭。
+  - 原始读数存 /tmp/dm-p32-20261129-0042.log（临时）；轮次脚本 ~/workspace/ixbrowser-driver/flows/dm_p32_round_20261129_0042.py。
+
+## 2026-11-29 01:42 轮（fb-dm-p32）
+
+- 身份核验通过：profile.php?id=61594843222285，显示名 Daisy Chambers，7 followers、0 following，Beauty, cosmetic & personal care，与任务一致；未见登录页。帖子评论框署名 "Comment as Dr.Qinhao22"（本号带 Page Dr.Qinhao22，与此前多轮一致，非换号）。轮开始时标签页停在 /Dr.Qinhao22/reels，显示 "This content isn't available right now"（Dr.Qinhao22 主页被限，已知问题，2026-11-27 记过；本轮个人号主页与收件箱均可正常读）。
+- 通知：无新评论/新关注/新好友请求信号，仅发布与播放类提示：Reel 已就绪可分享（5h 前）；Pahhip America 代 Dr.Qinhao22 发定时帖 "She traveled from Singapore to Shanghai for a..."（5h 前）；Reel 达 200 播放（23h 前）、达 100 播放（1d 前）；Reel 已就绪（1d 前）。
+- 好友请求：**未读到**——friends/requests/ 返回 "This content isn't available right now"。上一轮已知状态仍为最后已知：3 条 8 周前旧请求（Aspen Jacobson、Hamim Mia、DePa Rises）未筛查、不盲目通过；通知里亦无新好友请求信号。Diana Margulies 身份/意向仍待筛查；第 7 位 follower 身份仍未确认（03:42 轮起遗留）。本轮不谎报无新增。
+- 个人 Messenger：facebook.com/messages/ 本轮直接跳到 Business Suite Page 收件箱（已知行为），个人线程列表未直接读到，不谎报；上一轮直接读到（2026-11-21 05:42）仍为 3 条旧机构/同行线程（Plastic Surgery Tourism - Vietnam、Keon Parsa, MD、Jenny Facial Aesthetics），均不联系。
+- Page 收件箱（Business Suite Inbox，Dr.Qinhao22，asset_id 103675056134329）：两次读取一致：Messenger / Instagram / WhatsApp 均 "No messages / You don't have any messages right now"，0 条新私信；Facebook comments 列表本轮未见新增内容。
+- 本轮发送：0 条。无新回复可回，无合格客资（无带国家区号 WhatsApp+国家）。
+- 异常记录：
+  - agent 本轮稳定：/health 首查即 ok（version 15），全程各步一次成功、无 curl 52/18、无超时、无 429/226/344 信号——与 00:42 轮的严重传输抖动形成对比，agent 似已自行恢复（仍需下轮继续观察）。
+  - 本轮开始时 profile 32 已开（open_time 2026-11-29 00:19:55，pid 27216，猎手轮正在用），按手册不 open、不 close，用完即走；轮末复核 32 号仍在开（其余 2、38、65、67、108 在开，与本轮无关），留给使用方关闭。
+  - 原始读数存 ~/workspace/goals/fb-agent/hidden_files/dm-p32-20261129-0142.log；轮次脚本 ~/workspace/ixbrowser-driver/flows/dm_p32_round_20261129_0142.py。
+
+## 2026-11-29 02:42 轮（fb-dm-p32）
+
+- 身份核验通过：profile.php?id=61594843222285，显示名 Daisy Chambers，7 followers、0 following，Beauty, cosmetic & personal care，与任务一致；未见登录页。帖子评论框署名 "Comment as Dr.Qinhao22"（本号带 Page Dr.Qinhao22，与此前多轮一致，非换号）。轮开始时标签页停在 /Dr.Qinhao22/reels，显示 "This content isn't available right now"（Dr.Qinhao22 主页被限，已知问题，2026-11-27 记过；本轮个人号主页与收件箱均可正常读）。
+- 通知：无新评论/新关注/新好友请求信号，仅发布与播放类提示：Reel 已就绪可分享（6h 前）；Pahhip America 代 Dr.Qinhao22 发定时帖 "She traveled from Singapore to Shanghai for a..."（6h 前）；Reel 达 200 播放（1d 前）、达 100 播放（1d 前）；Reel 已就绪（1d 前）。
+- 好友请求：**未读到**——friends/requests/ 返回 "This content isn't available right now"（与 01:42 轮相同）。上一轮已知状态仍为最后已知：3 条 8 周前旧请求（Aspen Jacobson、Hamim Mia、DePa Rises）未筛查、不盲目通过；通知里亦无新好友请求信号。Diana Margulies 身份/意向仍待筛查；第 7 位 follower 身份仍未确认（03:42 轮起遗留）。本轮不谎报无新增。
+- 个人 Messenger：facebook.com/messages/ 本轮直接跳到 Business Suite Page 收件箱（已知行为），个人线程列表未直接读到，不谎报；上一次直接读到（2026-11-21 05:42）仍为 3 条旧机构/同行线程（Plastic Surgery Tourism - Vietnam、Keon Parsa, MD、Jenny Facial Aesthetics），均不联系。
+- Page 收件箱（Business Suite Inbox，Dr.Qinhao22，asset_id 103675056134329）：两次读取一致：Messenger / Instagram / WhatsApp 均 "No messages / You don't have any messages right now"，0 条新私信；Facebook comments 列表本轮未见新增内容。
+- 本轮发送：0 条。无新回复可回，无合格客资（无带国家区号 WhatsApp+国家）。
+- 异常记录：
+  - agent 本轮稳定：/health 首查即 ok（version 15），全程各步一次成功、无 curl 52/18、无超时、无 429/226/344 信号——00:42 轮的严重传输抖动已连续两轮（01:42、02:42）未再出现，agent 似已自行恢复。
+  - 本轮开始时 profile 32 已开（open_time 2026-11-29 00:19:55，pid 27216，猎手轮正在用），按手册不 open、不 close，用完即走；轮末复核 32 号仍在开（其余 65、108 在开，与本轮无关），留给使用方关闭。
+  - 原始读数存 ~/workspace/goals/fb-agent/hidden_files/dm-p32-20261129-0242.log；轮次脚本 ~/workspace/ixbrowser-driver/flows/dm_p32_round_20261129_0242.py。
+
+## 2026-11-29 03:42 轮（fb-dm-p32）
+
+- 身份核验通过：profile.php?id=61594843222285，显示名 Daisy Chambers，7 followers、0 following，Beauty, cosmetic & personal care，与任务一致；未见登录页。帖子评论框署名 "Comment as Dr.Qinhao22"（本号带 Page Dr.Qinhao22，与此前多轮一致，非换号）。轮开始时标签页停在 /Dr.Qinhao22/reels，显示 "This content isn't available right now"（Dr.Qinhao22 主页被限，已知问题，2026-11-27 记过；本轮个人号主页与收件箱均可正常读）。
+- 通知：无新评论/新关注/新好友请求信号，仅发布与播放类提示：Reel 已就绪可分享（7h 前）；Pahhip America 代 Dr.Qinhao22 发定时帖 "She traveled from Singapore to Shanghai for a..."（7h 前）；Reel 达 200 播放（1d 前）、达 100 播放（1d 前）；Reel 已就绪（1d 前）。
+- 好友请求：**未读到**——friends/requests/ 返回 "This content isn't available right now"（与 01:42/02:42 轮相同）。上一轮已知状态仍为最后已知：3 条 8 周前旧请求（Aspen Jacobson、Hamim Mia、DePa Rises）未筛查、不盲目通过；通知里亦无新好友请求信号。Diana Margulies 身份/意向仍待筛查；第 7 位 follower 身份仍未确认（03:42 轮起遗留）。本轮不谎报无新增。
+- 个人 Messenger：facebook.com/messages/ 本轮直接跳到 Business Suite Page 收件箱（已知行为），个人线程列表未直接读到，不谎报；上一次直接读到（2026-11-21 05:42）仍为 3 条旧机构/同行线程（Plastic Surgery Tourism - Vietnam、Keon Parsa, MD、Jenny Facial Aesthetics），均不联系。
+- Page 收件箱（Business Suite Inbox，Dr.Qinhao22，asset_id 103675056134329）：两次读取一致：Messenger / Instagram / WhatsApp 均 "No messages / You don't have any messages right now"，0 条新私信；Facebook comments 列表本轮未见新增内容。
+- 本轮发送：0 条。无新回复可回，无合格客资（无带国家区号 WhatsApp+国家）。
+- 异常记录：
+  - agent 本轮稳定：/health 首查即 ok（version 15），全程各步一次成功、无 curl 52/18、无超时、无 429/226/344 信号——00:42 轮的严重传输抖动已连续三轮（01:42、02:42、03:42）未再出现，agent 似已自行恢复。
+  - 本轮开始时 profile 32 已开（open_time 2026-11-29 00:19:55，pid 27216，猎手轮正在用），按手册不 open、不 close，用完即走；轮末复核 32 号仍在开（其余 65、108 在开，与本轮无关），留给使用方关闭。
+  - 原始读数存 ~/workspace/goals/fb-agent/hidden_files/dm-p32-20261129-0342.log；轮次脚本 ~/workspace/ixbrowser-driver/flows/dm_p32_round_20261129_0342.py。
+
+## 2026-11-29 04:42 轮（fb-dm-p32）
+
+- 身份核验通过：profile.php?id=61594843222285，显示名 Daisy Chambers，7 followers、0 following，Beauty, cosmetic & personal care，与任务一致；未见登录页。帖子评论框署名 "Comment as Dr.Qinhao22"（本号带 Page Dr.Qinhao22，与此前多轮一致，非换号）。轮开始时标签页停在 /Dr.Qinhao22/reels，显示 "This content isn't available right now"（Dr.Qinhao22 主页被限，已知问题，2026-11-27 记过；本轮个人号主页与收件箱均可正常读）。
+- 通知：无新评论/新关注/新好友请求信号，仅发布与播放类提示：Reel 已就绪可分享（8h 前）；Pahhip America 代 Dr.Qinhao22 发定时帖 "She traveled from Singapore to Shanghai for a..."（8h 前）；Reel 达 200 播放（1d 前）、达 100 播放（1d 前）；Reel 已就绪（1d 前）。
+- 好友请求：**未读到**——friends/requests/ 返回 "This content isn't available right now"（与 01:42/02:42/03:42 轮相同）。上一轮已知状态仍为最后已知：3 条 8 周前旧请求（Aspen Jacobson、Hamim Mia、DePa Rises）未筛查、不盲目通过；通知里亦无新好友请求信号。Diana Margulies 身份/意向仍待筛查；第 7 位 follower 身份仍未确认（03:42 轮起遗留）。本轮不谎报无新增。
+- 个人 Messenger：facebook.com/messages/ 本轮直接跳到 Business Suite Page 收件箱（已知行为），个人线程列表未直接读到，不谎报；上一次直接读到（2026-11-21 05:42）仍为 3 条旧机构/同行线程（Plastic Surgery Tourism - Vietnam、Keon Parsa, MD、Jenny Facial Aesthetics），均不联系。
+- Page 收件箱（Business Suite Inbox，Dr.Qinhao22，asset_id 103675056134329）：两次读取一致：Messenger / Instagram / WhatsApp 均 "No messages / You don't have any messages right now"，0 条新私信；Facebook comments 列表本轮未见新增内容。
+- 本轮发送：0 条。无新回复可回，无合格客资（无带国家区号 WhatsApp+国家）。
+- 异常记录：
+  - agent 本轮稳定：/health 首查即 ok（version 15），全程各步一次成功、无 curl 52/18、无超时、无 429/226/344 信号——00:42 轮的严重传输抖动已连续四轮（01:42、02:42、03:42、04:42）未再出现，agent 似已自行恢复。
+  - 本轮开始时 profile 32 已开（open_time 2026-11-29 00:19:55，pid 27216，猎手轮正在用），按手册不 open、不 close，用完即走；轮末复核 32 号仍在开（其余 65、108 在开，与本轮无关），留给使用方关闭。
+  - 原始读数存 ~/workspace/goals/fb-agent/hidden_files/dm-p32-20261129-0442.log；轮次脚本 ~/workspace/ixbrowser-driver/flows/dm_p32_round_20261129_0442.py。
+
+## 2026-11-29 05:42 轮（fb-dm-p32）
+
+- 身份核验通过：profile.php?id=61594843222285，显示名 Daisy Chambers，7 followers、0 following，Beauty, cosmetic & personal care，与任务一致；未见登录页。帖子评论框署名 "Comment as Dr.Qinhao22"（本号带 Page Dr.Qinhao22，与此前多轮一致，非换号）。轮开始时标签页停在 /Dr.Qinhao22/reels，显示 "This content isn't available right now"（Dr.Qinhao22 主页被限，已知问题，2026-11-27 记过；本轮个人号主页与收件箱均可正常读）。
+- 通知：无新评论/新关注/新好友请求信号，仅发布与播放类提示：Reel 已就绪可分享（9h 前）；Pahhip America 代 Dr.Qinhao22 发定时帖 "She traveled from Singapore to Shanghai for a..."（9h 前）；Reel 达 200 播放（1d 前）、达 100 播放（1d 前）；Reel 已就绪（1d 前）。
+- 好友请求：**未读到**——friends/requests/ 返回 "This content isn't available right now"（与 01:42/02:42/03:42/04:42 轮相同）。上一轮已知状态仍为最后已知：3 条 8 周前旧请求（Aspen Jacobson、Hamim Mia、DePa Rises）未筛查、不盲目通过；通知里亦无新好友请求信号。Diana Margulies 身份/意向仍待筛查；第 7 位 follower 身份仍未确认（03:42 轮起遗留）。本轮不谎报无新增。
+- 个人 Messenger：facebook.com/messages/ 本轮直接跳到 Business Suite Page 收件箱（已知行为），个人线程列表未直接读到，不谎报；上一次直接读到（2026-11-21 05:42）仍为 3 条旧机构/同行线程（Plastic Surgery Tourism - Vietnam、Keon Parsa, MD、Jenny Facial Aesthetics），均不联系。
+- Page 收件箱（Business Suite Inbox，Dr.Qinhao22，asset_id 103675056134329）：两次读取一致：Messenger / Instagram / WhatsApp 均 "No messages / You don't have any messages right now"，0 条新私信；Facebook comments 列表本轮未见新增内容。
+- 本轮发送：0 条。无新回复可回，无合格客资（无带国家区号 WhatsApp+国家）。
+- 异常记录：
+  - agent 本轮稳定：/health 首查即 ok（version 15），全程各步一次成功、无 curl 52/18、无超时、无 429/226/344 信号——00:42 轮的严重传输抖动已连续五轮（01:42、02:42、03:42、04:42、05:42）未再出现，agent 似已自行恢复。
+  - 本轮开始时 profile 32 已开（open_time 2026-11-29 00:19:55，pid 27216，猎手轮正在用），按手册不 open、不 close，用完即走；轮末复核 32 号仍在开（其余 65、108 在开，与本轮无关），留给使用方关闭。
+  - 原始读数存 ~/workspace/goals/fb-agent/hidden_files/dm-p32-20261129-0542.log；轮次脚本 ~/workspace/ixbrowser-driver/flows/dm_p32_round_20261129_0542.py。
+- 2026-11-29 06:42 CST：本轮跳过——已超出夜里窗口（18:30–次日 06:00），按任务规定不开浏览器、不发任何内容、不碰账号。
+## 2026-11-29 08:42 CST — 跳过：窗口外（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 09:42 CST：本轮跳过——已超出夜里窗口（18:30–次日 06:00），按任务规定不开浏览器、不发任何内容、不碰账号。
+- 2026-11-29 10:42 CST：本轮跳过——已超出夜里窗口（18:30–次日 06:00），按任务规定不开浏览器、不发任何内容、不碰账号。
+- 2026-11-29 11:42 CST：本轮跳过——已超出夜里窗口（18:30–次日 06:00），按任务规定不开浏览器、不发任何内容、不碰账号。
+- 2026-11-29 12:42 CST：本轮跳过——已超出夜里窗口（18:30–次日 06:00），按任务规定不开浏览器、不发任何内容、不碰账号。
+- 2026-11-29 13:42 CST：本轮跳过——已超出夜里窗口（18:30–次日 06:00），按任务规定不开浏览器、不发任何内容、不碰账号。
+- 2026-11-29 14:42 fb-dm-p32：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 15:42 fb-dm-p32：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 16:42 fb-dm-p32：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 17:42 fb-dm-p32：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+
+## 2026-11-29 18:42 轮（fb-dm-p32）
+
+- 身份核验通过：profile.php?id=61594843222285，显示名 Daisy Chambers，7 followers、0 following，与任务一致；未见登录页。check 的 composer 署名显示 Dr.Qinhao22（Page 名），个人主页核验为准。
+- 通知：仅发布类提示，无新评论/新关注/新好友请求信号：15 秒内短 Reel 播放量高 225%（6h 前）；Reel 已可查看（22h 前）；Pahhip America 代 Dr.Qinhao22 发定时帖（22h 前）；Reel 达 200 播放（1d 前）；Reel 达 100 播放（1d 前）。首页未读通知数 1。
+- 好友请求：**未读到**——`facebook.com/friends/requests/` 两次均显示 "This content isn't available right now"，未盲目通过任何人。通知里亦无新好友请求信号。上次已知仍为 3 条 8 周前旧请求（Aspen Jacobson、Hamim Mia、DePa Rises）未筛查；Diana Margulies（11-17 起新关注）身份/意向仍待筛查。
+- 个人 Messenger：**本轮未读到线程列表**——`facebook.com/messages/` 两次均直接跳 Business Suite Page 收件箱（asset_id 103675056134329）；`messenger.com` 显示未登录态（"Log in / Forgot password?"），属手册已知问题。上次已知：3 条旧机构/同行线程（Plastic Surgery Tourism - Vietnam、Keon Parsa, MD、Jenny Facial Aesthetics），未读 0，均不联系。
+- Page 收件箱（Business Suite Inbox，Dr.Qinhao22，asset_id 103675056134329）：Messenger / Instagram / WhatsApp 均 "No messages / You don't have any messages right now"，0 条新私信；Facebook comments 列表本轮未见新增内容。
+- 本轮发送：0 条。无新回复可回，无合格客资（无带国家区号 WhatsApp+国家）。
+- 异常记录：
+  - agent /health 首查即 ok（version 15），本轮无掉线、无超时、无 429/226/344 信号。
+  - 本轮开始时 profile 32 已开（open_time 2026-11-29 00:19:55，pid 27216，其他轮次在用）；按手册本轮不 open、不 close，轮末复核仍在开（同 pid），未打断对方。44 号在本轮进行中被其他轮次关闭，与本轮无关。
+  - 好友请求页与个人 Messenger 线程列表本轮均未读到，记为未读到、不谎报无新增；Page 收件箱已读到且为 0 新私信。
+  - 原始读数存 ~/workspace/fb-ip/dm_p32_20261129_1842_step{A,B,C,D,D2,E,F}.py（脚本）与本轮输出。
+
+## 2026-11-29 19:42 轮（fb-dm-p32）
+
+- 身份核验通过：补查个人主页 profile.php?id=61594843222285，显示名 Daisy Chambers，7 followers、0 following，与任务一致；未见登录页。注：本轮开始时标签页处于 Page 身份（发帖框 "What's on your mind, Dr.Qinhao22?"、check 返回 account_name "Dr.Qinhao22"），系本号自有 Page Dr.Qinhao22 的 acting-as-Page 状态，非换号；个人主页核验已确认仍是 Daisy Chambers。
+- 通知：仅发布/里程碑类提示，无新评论/新关注/新好友请求信号：Reels 不足 15 秒播放量高 225%（7h 前）；Reel 已可查看（23h 前）；Pahhip America 代 Dr.Qinhao22 发定时帖（23h 前，帖文为新加坡赴上海肋软骨隆鼻案例）；Reel 达 200 播放（1d 前）、100 播放（1d 前）。
+- 好友请求：**未读到**——facebook.com/friends/requests 返回 "This content isn't available right now"，列表无法读取。上一轮最后已知仍为 3 条 8 周前旧请求（Aspen Jacobson、Hamim Mia、DePa Rises）未筛查、不盲目通过；有无新增本轮未知，不谎报。
+  - 遗留：Diana Margulies（11-17 起新关注）身份/意向仍待筛查。
+- 个人 Messenger（facebook.com/messages）：**未直接读到线程列表**——本轮 goto 后跳到 Business Suite Page 收件箱（已知行为）。个人 Messenger 3 条旧机构/同行线程是否仍为最后状态，本轮未直接核实，不谎报。
+- Page 收件箱（Business Suite Inbox，Dr.Qinhao22，asset_id 103675056134329）：Messenger / Instagram / WhatsApp 均 "No messages / You don't have any messages right now"，0 条新私信；两次读取一致。
+- 本轮发送：0 条。无新回复可回，无合格客资（无带国家区号 WhatsApp+国家）。
+- 异常记录：
+  - agent /health 首查即 ok（version 15），本轮全程无掉线、无超时、无 429/226/344 信号。
+  - 本轮开始时 profile 32 已开（open_time 2026-11-29 00:19:55，pid 27216，其他轮次在用）；按手册本轮不 open、不 close，轮末复核仍在开（同 pid），未打断对方。轮末 opened 列表新增 profile 2（19:44:03 由其他轮次打开），与本轮无关。
+  - 原始读数存 /tmp/dm-p32-20261129-1942.log 与 /tmp/dm-p32-20261129-1942-idcheck.log（临时）；脚本 ~/workspace/ixbrowser-driver/flows/dm-round-p32-20261129-1942.py。
+
+## 2026-11-29 20:42 轮（fb-dm-p32）
+
+- 身份核验通过：补查个人主页 profile.php?id=61594843222285，显示名 Daisy Chambers，7 followers、0 following，与任务一致；未见登录页。注：本轮开始时标签页处于 Page 身份（发帖框 "What's on your mind, Dr.Qinhao22?"、check 返回 account_name "Dr.Qinhao22"），系本号自有 Page Dr.Qinhao22 的 acting-as-Page 状态，非换号；个人主页直接核验已确认仍是 Daisy Chambers（同 19:42 轮情形）。
+- 通知：仅发布/里程碑类提示，无新评论/新关注/新好友请求信号：15 秒内短 Reel 播放量高 225%（8h 前）；Reel 已可查看（1d 前）；Reel 达 200 播放（1d 前）、100 播放（1d 前）；Reel 已可查看（2d 前）。两次读取一致。
+- 好友请求：**未读到**——facebook.com/friends/requests 返回 "This content isn't available right now"，列表无法读取（与 18:42、19:42 轮相同）。上一轮最后已知仍为 3 条 8 周前旧请求（Aspen Jacobson、Hamim Mia、DePa Rises）未筛查、不盲目通过；有无新增本轮未知，不谎报。
+  - 遗留：Diana Margulies（11-17 起新关注）身份/意向仍待筛查。
+- 个人 Messenger（facebook.com/messages）：**未直接读到线程列表**——本轮 goto 后跳到 Business Suite Page 收件箱（已知行为）。个人 Messenger 3 条旧机构/同行线程是否仍为最后状态，本轮未直接核实，不谎报。
+- Page 收件箱（Business Suite Inbox，Dr.Qinhao22，asset_id 103675056134329）：Messenger / Instagram / WhatsApp 均 "No messages / You don't have any messages right now"，0 条新私信；两次读取一致。
+- 本轮发送：0 条。无新回复可回，无合格客资（无带国家区号 WhatsApp+国家）。
+- 异常记录：
+  - agent /health 首查即 ok（version 15），本轮全程无掉线、无超时、无 429/226/344 信号。
+  - 本轮开始时 profile 32 已开（open_time 2026-11-29 00:19:55，pid 27216，其他轮次在用）；按手册本轮不 open、不 close，轮末复核仍在开（同 pid），未打断对方。轮末 opened 列表另有 65、108 在开，与本轮无关。
+  - 原始读数存 /tmp/dm-p32-20261129-2042.log 与 /tmp/dm-p32-20261129-2042-idcheck.log（临时）；脚本 ~/workspace/ixbrowser-driver/flows/dm-round-p32-20261129-2042.py。

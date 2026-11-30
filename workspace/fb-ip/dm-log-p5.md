@@ -1223,3 +1223,134 @@ Page 收件箱 asset：1390637890803002
 - 异常：本轮 ixBrowser agent 全程平稳（v15，8765），全部调用首试即成功，无 curl 52/18 与超时。未撞 FB 429/226/344。登录正常，非致命问题。
 - 动作：无发出消息。轮次结束已关 profile 5（close 返回 ok:true，closed:true；opened 复核：5 已不在列表，仅 32 在开——19:13:35 打开，疑似同期其他轮次在跑，与本轮无关）。
 - 脚本与原始日志：~/workspace/ixbrowser-driver/flows/dm_p5_round_20261128_2036.py / .log
+
+## 2026-11-28 21:36–21:40 轮次（agent 平稳，全步骤成功）
+
+- 身份核验通过：首页读到 profile.php?id=61595765429611 链接 ×2，与个人号 id 一致；首页中文界面显示“秦昊医生，您在考虑眼部年轻化吗？”（已登录态）。注：本轮 `check(5)` 返回 account_name 为 None（与 03:36、07:36、20:36、01:36 轮次相同），且发帖框署名正则未匹配（页面为中文界面），核验以个人号链接为准，成立，不谎报为 check 署名通过。轮次开始时 profile 5 未打开（opened 列表只有 32、44），open 正常拉起（debugging_address 127.0.0.1:2031）。
+- 通知：最新为 “Your reel hit 400 plays!”（10h 前）；其余为 “hit 300 plays” 6d 前 + “Your reel is ready to view” ×3（6d、6d、1w 前）+ “hit 300 plays” 1w 前。无评论、无好友请求、无私信类通知。
+- 好友请求：/friends/requests 显示“目前暂无此内容”（len 77，rows []）；通知里亦无好友请求信号。无新好友待筛查，未盲目通过任何人。
+- 私信：facebook.com/messages 跳转 Business Suite Page 收件箱（asset 1390637890803002）正常，外壳加载，但线程列表窗格三次读取（msg-text ×2 + page-inbox 直接读）均无对话行（len 419，仅外壳/导航文字），未见未读/新线程。左栏“信使/Instagram/WhatsApp”下带“新的”标记（与 00:36–20:36 轮次相同），但无对应线程行读出，无法确认为新私信——按“未见新回复（未完整核验）”记录，不谎报为已确认无新私信。messenger.com 显示登录页（未登录态，已知问题）。未见新回复，无需回复；无合格客资。
+- 异常：本轮 ixBrowser agent 全程平稳（v15，8765），全部调用首试即成功，无 curl 52/18 与超时。未撞 FB 429/226/344。登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 5（close 返回 ok:true，closed:true；opened 复核：5 已不在列表，仅 profile 32 在开——19:13:35 打开，疑似同期其他轮次在跑，与本轮无关；44 在本轮期间关闭，疑似其他轮次正常结束，与本轮无关）。
+- 脚本与原始日志：~/workspace/ixbrowser-driver/flows/dm_p5_round_20261128_2136.py / .log
+
+## 2026-11-28 22:36–22:40 轮次（agent 平稳，全步骤成功）
+
+- 身份核验通过：首页读到 profile.php?id=61595765429611 链接 ×2，与个人号 id 一致；check 的 page_text_sample 显示“秦昊医生，您在考虑眼部年轻化吗？”（中文界面，已登录态）。注：本轮 `check(5)` 返回 account_name 为 None（与 03:36、07:36、20:36、21:36 轮次相同），发帖框署名正则未匹配（页面为中文界面），核验以个人号链接为准，成立，不谎报为 check 署名通过。轮次开始时 profile 5 未打开（opened 列表只有 32、44、65、67、108），open 正常拉起（debugging_address 127.0.0.1:15028）。
+- 通知：最新为 “Your reel hit 400 plays!”（11h 前，与 21:36 轮次相同）；其余为 “hit 300 plays” 6d 前、“Your reel is ready to view” ×2（6d、1w 前）+ “hit 300 plays” 1w 前。无评论、无好友请求、无私信类通知。
+- 好友请求：/friends/requests 显示“目前暂无此内容”；通知里亦无好友请求信号。无新好友待筛查，未盲目通过任何人。
+- 私信：facebook.com/messages 跳转 Business Suite Page 收件箱（asset 1390637890803002）正常，外壳加载，但线程列表窗格两次读取均无对话行（len 397，仅外壳/导航文字），直接打开 Page 收件箱链接复核亦仅外壳（len 419），未见未读/新线程。左栏“信使/Instagram/WhatsApp”下各带“新的”标记、“Facebook评论 1 / 1 个新”（与 00:36–21:36 轮次相同），但无对应线程行读出，本轮未重新核验该评论串内容（11-19 轮次已核实为矩阵内号互刷评论，非客户私信）——按“未见新回复（未完整核验）”记录，不谎报为已确认无新私信。messenger.com 显示登录页（未登录态，已知问题）。未见新回复，无需回复；无合格客资。
+- 异常：本轮 ixBrowser agent 全程平稳，全部调用一次成功，无 curl 52/18 与超时。未撞 FB 429/226/344。登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 5（close 返回 ok:true，closed:true；opened 复核：5 已不在列表，仅 32、44、65、67、108 在开，疑似同期其他轮次在跑，与本轮无关）。
+
+## 2026-11-28 23:36–23:39 轮次（agent 平稳，全步骤成功）
+
+- 身份核验通过：`check(5)` 返回 account_name “Dr. Qin Hao Eye Rejuvenation”（composer 署名）；首页读到 profile.php?id=61595765429611 链接 ×2 与发帖框署名 “What's on your mind, Dr. Qin Hao Eye Rejuvenation?”。FB 显示名即英文名，中文“秦昊博士眼部年轻化”为任务内称呼。轮次开始时 profile 5 未打开（opened 列表只有 32、44、65、67、108），open 正常拉起（debugging_address 127.0.0.1:17613）。
+- 通知：最新为 “Your reel hit 400 plays!”（12h 前）；其余为 Reel 播放里程碑——“hit 300 plays” 6d 前、“Your reel is ready to view” ×2（6d、1w 前）+ “hit 300 plays” 1w 前。无评论、无好友请求、无私信类通知。
+- 好友请求：/friends/requests 显示“目前暂无此内容”；通知里亦无好友请求信号。无新好友待筛查，未盲目通过任何人。
+- 私信：facebook.com/messages 跳转 Business Suite Page 收件箱（asset 1390637890803002）正常，外壳加载，但线程列表窗格两次读取均无对话行（len 419，仅外壳/导航文字），未见未读/新线程；直接 goto Page 收件箱复核结果相同。左栏“WhatsApp”下带“新的”标记，但无对应线程行读出，无法确认为新私信——按“未见新回复（未完整核验）”记录，不谎报为已确认无新私信。messenger.com 显示登录页（未登录态，已知问题）。未见新回复，无需回复；无合格客资。
+- 异常：本轮 ixBrowser agent 全程平稳，全部 18 次调用均一次成功，无 curl 52/18 与超时（agent v15，8765）。未撞 FB 429/226/344。登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 5（close 返回 ok:true，closed:true；opened 复核：5 已不在列表，32、44、65、67、108 仍在开，疑似同期其他轮次在跑，与本轮无关）。
+
+## 2026-11-29 00:36–00:47 轮次（agent 三度断连，收件箱未实际读到）
+
+- 身份核验通过：重试轮 `check(5)` 返回 account_name “Dr. Qin Hao Eye Rejuvenation”（composer 署名）；首页读到 profile.php?id=61595765429611 链接 ×2 与发帖框署名 “What's on your mind, Dr. Qin Hao Eye Rejuvenation?”。FB 显示名即英文名，中文“秦昊博士眼部年轻化”为任务内称呼。
+- 轮次开始时 profile 5 已处于打开状态（00:08:23 打开，pid 39080，debugging 127.0.0.1:31722，疑似同期猎手轮次 fb-hunt-p5 在用；同期 profile 2 亦在开）；按手册本轮不 open、不 close，用完即走。首轮脚本的 `is_open` 因 `opened()` 本身 curl 52 失败而误判为未开，幸而其后的 `open(5)` 同样 curl 52 失败、未实际执行，未打断他轮窗口。
+- 通知（重试轮读到）：最新为 “Your reel hit 400 plays!”（13h 前）；其余为 “hit 300 plays” 6d 前、“Your reel is ready to view” ×3（1w 前）+ “hit 300 plays” 1w 前。无评论、无好友请求、无私信类通知。
+- 好友请求：未读到。三次尝试的 `/friends/requests` eval/goto 均 curl 18/52 失败；通知里亦无好友请求信号。未盲目通过任何人。
+- 私信：**未实际读到收件箱线程列表。**第三轮 `facebook.com/messages` 成功跳转到 Business Suite Page 收件箱（asset 1390637890803002），但随后的 eval 读到的是 “nose job” 搜索结果页（疑似同期猎手轮次在操作同一 profile/标签页，把标签页带离了收件箱，与 11-21 00:36 轮次同一现象）；第二次 eval 与后续 goto/eval 均 curl 18/52 失败。messenger.com 未读到。**结论：本轮无法确认有无新回复——不是“无新回复”，是“未读到”，不谎报。**
+- 异常：ixBrowser agent v15 本轮三度断连——首轮 health/opened/open/check/goto/eval 全部 curl 52 失败（约 00:36–00:39）；60 秒后重试 health/opened 恢复，轮中段 goto_messages 起又全部 curl 52/18 失败；第三轮 health 与 goto_messages 短暂恢复后再次 curl 52/18。未撞 FB 429/226/344（均为 agent 传输层错误，非 FB 限流/封号信号）。登录正常，非致命问题；agent 间歇断连已是 11-19 晚之后再度出现（11-20 白天曾连续平稳多轮），留待总管注意，必要时检查用户电脑上的 agent 服务/网络。
+- 动作：无发出消息。profile 5 本轮开始时已由他轮打开、且本轮未实际 open/close，故未执行 close，窗口留给在用轮次。
+
+## 2026-11-29 01:36–01:39 轮次（agent 恢复平稳，全步骤一次成功）
+
+- 身份核验通过：`check(5)` 返回 account_name “Dr. Qin Hao Eye Rejuvenation”（composer 署名）；首页读到 profile.php?id=61595765429611 链接 ×2 与发帖框署名 “What's on your mind, Dr. Qin Hao Eye Rejuvenation?”。FB 显示名即英文名，中文“秦昊博士眼部年轻化”为任务内称呼。轮次开始时 profile 5 未打开（opened 列表只有 2、32、38、65、67、108），open 正常拉起（debugging_address 127.0.0.1:12757）。
+- 通知：最新为 “Your reel hit 400 plays!”（14h 前）；其余为 “hit 300 plays” 6d 前、“Your reel is ready to view” ×3（1w 前）+ “hit 300 plays” 1w 前。无评论、无好友请求、无私信类通知。
+- 好友请求：/friends/requests 显示“目前暂无此内容”；通知里亦无好友请求信号。无新好友待筛查，未盲目通过任何人。
+- 私信：facebook.com/messages 跳转 Business Suite Page 收件箱（asset 1390637890803002）正常，外壳加载，但线程列表窗格两次读取均无对话行（len 419，仅外壳/导航文字），直接打开 Page 收件箱链接复核亦仅外壳（len 419），未见未读/新线程。左栏“WhatsApp”下带“新的”标记，但无对应线程行读出，无法确认为新私信——按“未见新回复（未完整核验）”记录，不谎报为已确认无新私信。messenger.com 显示登录页（未登录态，已知问题）。未见新回复，无需回复；无合格客资。
+- 异常：本轮 ixBrowser agent 全程平稳，全部调用均一次成功，无 curl 52/18 与超时；**00:36 轮次的三度断连本轮未再出现，agent 已恢复**。未撞 FB 429/226/344。登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 5（close 返回 ok:true，closed:true；opened 复核：5 已不在列表，仅 2、32、38、65、67、108 在开，疑似同期其他轮次在跑，与本轮无关）。
+
+## 2026-11-29 02:36–02:39 轮次（agent 平稳，全步骤一次成功）
+
+- 身份核验通过：`check(5)` 返回 account_name “Dr. Qin Hao Eye Rejuvenation”（composer 署名）；首页读到 profile.php?id=61595765429611 链接 ×2 与发帖框署名 “What's on your mind, Dr. Qin Hao Eye Rejuvenation?”。FB 显示名即英文名，中文“秦昊博士眼部年轻化”为任务内称呼。轮次开始时 profile 5 未打开（opened 列表只有 32、65、108），open 正常拉起（debugging_address 127.0.0.1:27538）。
+- 通知：最新为 “Your reel hit 400 plays!”（15h 前）；其余为 “hit 300 plays” 6d 前、“Your reel is ready to view” ×3（1w 前）+ “hit 300 plays” 1w 前。无评论、无好友请求、无私信类通知。
+- 好友请求：/friends/requests 显示“目前暂无此内容”（len 72，rows []）；通知里亦无好友请求信号。无新好友待筛查，未盲目通过任何人。
+- 私信：facebook.com/messages 跳转 Business Suite Page 收件箱（asset 1390637890803002）正常，外壳加载，但线程列表窗格三次读取（msg-text ×2 + page-inbox 直接读）均无对话行（len 419，仅外壳/导航文字），未见未读/新线程。左栏“信使/Instagram/WhatsApp”下带“新的”标记，但无对应线程行读出，无法确认为新私信——按“未见新回复（未完整核验）”记录，不谎报为已确认无新私信。messenger.com 显示登录页（未登录态，已知问题）。未见新回复，无需回复；无合格客资。
+- 异常：本轮 ixBrowser agent 全程平稳，全部调用均一次成功，无 curl 52/18 与超时；**00:36 轮次的三度断连已连续两轮未再出现（01:36、02:36 均平稳）**。未撞 FB 429/226/344。登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 5（close 返回 ok:true，closed:true；opened 复核：5 已不在列表，仅 32、65、108 在开，疑似同期其他轮次在跑，与本轮无关）。
+- 脚本与原始日志：~/workspace/ixbrowser-driver/flows/dm_p5_round_20261129_0236.py / .log
+
+## 2026-11-29 03:36–03:39 轮次（agent 平稳，全步骤成功）
+
+- 身份核验通过：`check(5)` 返回 account_name “Dr. Qin Hao Eye Rejuvenation”（composer 署名）；首页读到 profile.php?id=61595765429611 链接 ×2 与发帖框署名 “What's on your mind, Dr. Qin Hao Eye Rejuvenation?”。FB 显示名即英文名，中文“秦昊博士眼部年轻化”为任务内称呼。轮次开始时 profile 5 未打开（opened 列表只有 32、65、108），open 正常拉起（debugging_address 127.0.0.1:48780）。
+- 通知：最新为 “Your reel hit 400 plays!”（16h 前）；其余为 “hit 300 plays” 6d 前、“Your reel is ready to view” ×3（1w 前）+ “hit 300 plays” 1w 前。无评论、无好友请求、无私信类通知。注：前几轮反复出现的入群欢迎（Rhinoplasty in… 群）已不在本轮可见通知列表内（超出显示范围）。
+- 好友请求：/friends/requests 显示“目前暂无此内容”；通知里亦无好友请求信号。无新好友待筛查，未盲目通过任何人。
+- 私信：facebook.com/messages 跳转 Business Suite Page 收件箱（asset 1390637890803002）正常，外壳加载，但线程列表窗格两次读取均无对话行（len 397，仅外壳/导航文字），未见未读/新线程。左栏“信使/Instagram/WhatsApp”下各带“新的”标记（与 11-20 00:36–21:36 各轮次相同），但无对应线程行读出，无法确认为新私信；aria-label 读到的唯一“未读”为收件箱“未读”筛选按钮本身，非线程未读标记——按“未见新回复（未完整核验）”记录，不谎报为已确认无新私信。messenger.com 显示登录页（未登录态，已知问题）。未见新回复，无需回复；无合格客资。
+- 异常：本轮 ixBrowser agent v15 全程平稳，全部调用一次成功，无 curl 52/18 与超时（11-29 00:00 发布轮的 agent 抖动本轮未出现）。未撞 FB 429/226/344。登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 5（close 返回 ok:true，closed:true；opened 复核：5 已不在列表，仅 32、65、108 在开，疑似同期其他轮次在跑，与本轮无关）。
+
+## 2026-11-29 04:36–04:39 轮次（agent 平稳，全步骤成功）
+
+- 身份核验通过：`check(5)` 返回 account_name “Dr. Qin Hao Eye Rejuvenation”（composer 署名）；首页读到 profile.php?id=61595765429611 链接 ×2 与发帖框署名 “What's on your mind, Dr. Qin Hao Eye Rejuvenation?”。FB 显示名即英文名，中文“秦昊博士眼部年轻化”为任务内称呼。轮次开始时 profile 5 未打开（opened 列表只有 32、65、108），open 正常拉起（debugging_address 127.0.0.1:32664）。
+- 通知：最新为 “Your reel hit 400 plays!”（17h 前）；其余为 “hit 300 plays” 6d 前、“Your reel is ready to view” ×3（1w 前）+ “hit 300 plays” 1w 前。无评论、无好友请求、无私信类通知。
+- 好友请求：未读到。本轮 /friends/requests 页面显示 “This content isn't available at the moment”（len 224），与此前多轮的“目前暂无此内容”不同，属页面加载异常、非空列表；通知里亦无好友请求信号。未盲目通过任何人，无新好友待筛查（以通知为准，未谎报为零）。
+- 私信：facebook.com/messages 跳转 Business Suite Page 收件箱（asset 1390637890803002）正常，外壳加载，两次读取均为 len 915、内容一致，仍无对话行读出，未见未读/新线程。左栏“信使/Instagram/WhatsApp”下各带“新的”标记（与此前各轮次相同），但无对应线程行读出，无法确认为新私信；aria-label 读到的唯一“未读”为收件箱“未读”筛选按钮本身，非线程未读标记——按“未见新回复（未完整核验）”记录，不谎报为已确认无新私信。messenger.com 显示登录页（未登录态，已知问题）。未见新回复，无需回复；无合格客资。
+- 异常：本轮 ixBrowser agent v15 全程平稳，全部调用一次成功，无 curl 52/18 与超时；00:36 轮次的三度断连已连续三轮未再出现（01:36、02:36、03:36、04:36 均平稳）。未撞 FB 429/226/344。登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 5（close 返回 ok:true，closed:true；opened 复核：5 已不在列表，仅 32、65、108 在开，疑似同期其他轮次在跑，与本轮无关）。
+- 脚本与原始日志：~/workspace/ixbrowser-driver/flows/dm-round-p5-20261129-0436.py / dm-round-p5-20261129-0436.log
+
+## 2026-11-29 05:36–05:39 轮次（agent 平稳，全步骤成功）
+
+- 身份核验通过：`check(5)` 返回 account_name “Dr. Qin Hao Eye Rejuvenation”（composer 署名）；首页读到 profile.php?id=61595765429611 链接 ×2 与发帖框署名 “What's on your mind, Dr. Qin Hao Eye Rejuvenation?”。FB 显示名即英文名，中文“秦昊博士眼部年轻化”为任务内称呼。轮次开始时 profile 5 未打开（opened 列表只有 32、65、108），open 正常拉起（debugging_address 127.0.0.1:3031）。
+- 通知：最新为 “Your reel hit 400 plays!”（18h 前）；其余为 “hit 300 plays” 6d 前、“Your reel is ready to view” ×3（1w 前）+ “hit 300 plays” 1w 前。无评论、无好友请求、无私信类通知。
+- 好友请求：/friends/requests 显示“目前暂无此内容”（len 77，中文界面）；通知里亦无好友请求信号。无新好友待筛查，未盲目通过任何人。注：04:36 轮次该页曾显示 “This content isn't available” 加载异常，本轮已恢复正常空列表。
+- 私信：facebook.com/messages 跳转 Business Suite Page 收件箱（asset 1390637890803002）正常，外壳加载，两次读取均为 len 419（中文界面）、内容一致，仍无对话行读出，未见未读/新线程。左栏“信使/Instagram/WhatsApp”下各带“新的”标记（与此前各轮次相同），但无对应线程行读出，无法确认为新私信；aria-label 读到的唯一“未读”为收件箱“未读”筛选按钮本身，非线程未读标记——按“未见新回复（未完整核验）”记录，不谎报为已确认无新私信。messenger.com 显示登录页（未登录态，已知问题）。未见新回复，无需回复；无合格客资。
+- 异常：本轮 ixBrowser agent v15 全程平稳，全部调用一次成功，无 curl 52/18 与超时；00:36 轮次的三度断连已连续五轮未再出现（01:36、02:36、03:36、04:36、05:36 均平稳）。未撞 FB 429/226/344。登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 5（close 返回 ok:true，closed:true；opened 复核：5 已不在列表，仅 32、65、108 在开，疑似同期其他轮次在跑，与本轮无关）。
+- 脚本与原始日志：~/workspace/ixbrowser-driver/flows/dm-round-p5-20261129-0536.py / dm-round-p5-20261129-0536.log
+- 06:36 轮次：窗口外跳过（夜里窗口 18:30–次日 06:00，当前 06:36 已出窗口）。未开浏览器、未发任何内容、未碰账号；无新回复核查、无客资、无异常。
+- 07:36 轮次：窗口外跳过（夜里窗口 18:30–次日 06:00，当前 07:36 已出窗口）。未开浏览器、未发任何内容、未碰账号；无新回复核查、无客资、无异常。
+- 08:36 轮次：窗口外跳过（夜里窗口 18:30–次日 06:00，当前 08:36 已出窗口）。未开浏览器、未发任何内容、未碰账号；无新回复核查、无客资、无异常。
+
+## 2026-11-29 09:36 CST（fb-dm-p5）— 窗口外跳过
+- 本轮定时触发于 09:36，超出夜里窗口（北京时间 18:30–次日 06:00），按规则直接结束：未开浏览器、未发任何内容、未碰账号。
+- 10:36 轮次：窗口外跳过（夜里窗口 18:30–次日 06:00，当前 10:36 已出窗口）。未开浏览器、未发任何内容、未碰账号；无新回复核查、无客资、无异常。
+- 11:36 轮次：窗口外跳过（夜里窗口 18:30–次日 06:00，当前 11:36 已出窗口）。未开浏览器、未发任何内容、未碰账号；无新回复核查、无客资、无异常。
+
+- 2026-11-29 12:36 CST fb-dm-p5（Jusa Khan，profile 5）轮次跳过：当前在夜里窗口（18:30–次日 06:00）之外，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 13:36 CST fb-dm-p5（Jusa Khan，profile 5）轮次跳过：当前在夜里窗口（18:30–次日 06:00）之外，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 14:36 CST fb-dm-p5（Jusa Khan，profile 5）轮次跳过：当前在夜里窗口（18:30–次日 06:00）之外，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 15:36 CST fb-dm-p5（Jusa Khan，profile 5）轮次跳过：当前在夜里窗口（18:30–次日 06:00）之外，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 16:36 CST fb-dm-p5（Jusa Khan，profile 5）轮次跳过：当前在夜里窗口（18:30–次日 06:00）之外，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 17:36 CST fb-dm-p5（Jusa Khan，profile 5）轮次跳过：当前在夜里窗口（18:30–次日 06:00）之外，未开浏览器、未发任何内容、未碰账号。
+
+## 2026-11-29 18:36–18:38 轮次（agent 平稳，全步骤一次成功）
+
+- 身份核验通过：`check(5)` 返回 account_name “Dr. Qin Hao Eye Rejuvenation”（composer 署名）；首页读到 profile.php?id=61595765429611 链接 ×2 与发帖框署名 “What's on your mind, Dr. Qin Hao Eye Rejuvenation?”。FB 显示名即英文名，中文“秦昊博士眼部年轻化”为任务内称呼。轮次开始时 profile 5 未打开（opened 列表只有 32、44、65、108），open 正常拉起（debugging_address 127.0.0.1:42982）。
+- 通知：最新为 “Your stories will now auto-save to your archive.”（3h 前，设置类通知）；其余为 “Your reel hit 400 plays!” 1d 前、“hit 300 plays” 1w 前、“Your reel is ready to view” ×2（1w 前）。无评论、无好友请求、无私信类通知。
+- 好友请求：/friends/requests 显示“目前暂无此内容”；通知里亦无好友请求信号。无新好友待筛查，未盲目通过任何人。
+- 私信：facebook.com/messages 跳转 Business Suite Page 收件箱（asset 1390637890803002）正常，外壳加载，但线程列表窗格两次读取均无对话行（len 397，仅外壳/导航文字），未见未读/新线程。左栏“信使/Instagram/WhatsApp”下各带“新的”标记（与此前各轮次相同），但无对应线程行读出，无法确认为新私信；aria-label 读到的唯一“未读”为收件箱“未读”筛选按钮本身，非线程未读标记——按“未见新回复（未完整核验）”记录，不谎报为已确认无新私信。messenger.com 显示登录页（未登录态，已知问题）。未见新回复，无需回复；无合格客资。
+- 异常：本轮 ixBrowser agent v15 全程平稳，全部调用一次成功，无 curl 52/18 与超时；00:36 轮次的三度断连已连续六轮未再出现（01:36、02:36、03:36、04:36、05:36、18:36 均平稳）。未撞 FB 429/226/344。登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 5（close 返回 ok:true，closed:true；opened 复核：5 已不在列表，仅 32、44、65、108 在开，疑似同期其他轮次在跑，与本轮无关）。
+- 脚本与原始日志：~/workspace/ixbrowser-driver/flows/dm-round-p5-20261129-1836.py / .log
+
+## 2026-11-29 19:36–19:38 轮次（agent 平稳，全步骤一次成功）
+
+- 身份核验通过：`check(5)` 返回 account_name “Dr. Qin Hao Eye Rejuvenation”（composer 署名）；首页读到 profile.php?id=61595765429611 链接 ×2 与发帖框署名 “What's on your mind, Dr. Qin Hao Eye Rejuvenation?”。FB 显示名即英文名，中文“秦昊博士眼部年轻化”为任务内称呼。轮次开始时 profile 5 未打开（opened 列表只有 32、65、108），open 正常拉起（debugging_address 127.0.0.1:9271）。
+- 通知：最新为 “Your stories will now auto-save to your archive.”（4h 前，设置类通知）；其余为 “Your reel hit 400 plays!” 1d 前、“hit 300 plays” 1w 前、“Your reel is ready to view” ×2（1w 前）。无评论、无好友请求、无私信类通知。
+- 好友请求：/friends/requests 显示“目前暂无此内容”（len 72，中文界面）；通知里亦无好友请求信号。无新好友待筛查，未盲目通过任何人。
+- 私信：facebook.com/messages 跳转 Business Suite Page 收件箱（asset 1390637890803002）正常，外壳加载，但线程列表窗格两次读取均无对话行（len 419，仅外壳/导航文字），未见未读/新线程。左栏“信使/Instagram/WhatsApp”下各带“新的”标记（与此前各轮次相同），但无对应线程行读出，无法确认为新私信；aria-label 读到的唯一“未读”为收件箱“未读”筛选按钮本身，非线程未读标记——按“未见新回复（未完整核验）”记录，不谎报为已确认无新私信。messenger.com 显示登录页（未登录态，已知问题）。未见新回复，无需回复；无合格客资。
+- 异常：本轮 ixBrowser agent v15 全程平稳，全部调用一次成功，无 curl 52/18 与超时；00:36 轮次的三度断连已连续七轮未再出现（01:36、02:36、03:36、04:36、05:36、18:36、19:36 均平稳）。未撞 FB 429/226/344。登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 5（close 返回 ok:true，closed:true；opened 复核：5 已不在列表，仅 32、65、108 在开，疑似同期其他轮次在跑，与本轮无关）。
+- 脚本与原始日志：~/workspace/ixbrowser-driver/flows/dm-round-p5-20261129-1936.py / .log
+
+## 2026-11-29 20:36–20:38 轮次（agent 平稳，全步骤一次成功）
+
+- 身份核验通过：`check(5)` 返回 account_name “Dr. Qin Hao Eye Rejuvenation”（composer 署名）；首页读到 profile.php?id=61595765429611 链接 ×2 与发帖框署名 “What's on your mind, Dr. Qin Hao Eye Rejuvenation?”。FB 显示名即英文名，中文“秦昊博士眼部年轻化”为任务内称呼。轮次开始时 profile 5 未打开（opened 列表只有 32、65、108），open 正常拉起（debugging_address 127.0.0.1:3523）。
+- 通知：最新为 “Your stories will now auto-save to your archive.”（5h 前，设置类通知）；其余为 “Your reel hit 400 plays!” 1d 前、“hit 300 plays” 1w 前、“Your reel is ready to view” ×2（1w 前）。无评论、无好友请求、无私信类通知。
+- 好友请求：/friends/requests 显示“目前暂无此内容”（len 72，中文界面）；通知里亦无好友请求信号。无新好友待筛查，未盲目通过任何人。
+- 私信：facebook.com/messages 跳转 Business Suite Page 收件箱（asset 1390637890803002）正常，外壳加载，但线程列表窗格两次读取均无对话行（len 419，仅外壳/导航文字），未见未读/新线程。左栏“信使/Instagram/WhatsApp”下各带“新的”标记（与此前各轮次相同），但无对应线程行读出，无法确认为新私信；aria-label 读到的唯一“未读”为收件箱“未读”筛选按钮本身，非线程未读标记——按“未见新回复（未完整核验）”记录，不谎报为已确认无新私信。messenger.com 显示登录页（未登录态，已知问题）。未见新回复，无需回复；无合格客资。
+- 异常：本轮 ixBrowser agent v15 全程平稳，全部调用一次成功，无 curl 52/18 与超时；00:36 轮次的三度断连已连续八轮未再出现（01:36、02:36、03:36、04:36、05:36、18:36、19:36、20:36 均平稳）。未撞 FB 429/226/344。登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 5（close 返回 ok:true，closed:true；opened 复核：5 已不在列表，仅 32、65、108 在开，疑似同期其他轮次在跑，与本轮无关）。
+- 脚本与原始日志：~/workspace/ixbrowser-driver/flows/dm-round-p5-20261129-2036.py / .log
