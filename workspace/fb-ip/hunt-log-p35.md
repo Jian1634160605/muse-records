@@ -2574,3 +2574,265 @@
 - 异常：无 429、无 226/344，登录全程正常，隧道本轮稳定。群组评论通道已知系统性受限，本轮未试群组。
 - 脚本：~/workspace/fb-ip/hunt-p35-20261128-2024-stage1.py（开号+身份）、stage2.py（通知）、stage3.py（4 组搜索）、stage4.py（Mommy 顶楼全量+嵌套复核）、stage4r.py（Rus 复查）、stage7.py（关号核验）；结果：~/workspace/fb-ip/hunt-p35-20261128-2024-stage*.json（注：stage4.py 的 OUT 文件名为 hunt-p35-20261128-2024-stage4c.json）。
 - 收尾：profile 35 已 close（本轮自开自关，收尾 opened() 核验 35 已不在）。
+
+## 2026-11-28 21:24–21:34 猎手轮（第一百一十六轮）—— 无新目标，0 条发出
+
+- 开局：窗口内（21:24）。health OK（agent v15，/health 一次通过）；开局 profile 35 未开（was_open=False），本轮自行 open（debugging 127.0.0.1:31566）、轮末 close（已核验关闭；收尾 opened() 仅剩 32、44 号其他轮次窗口，未动）。
+- 身份核验：通过。首页发帖框署名 Bertie Harmony，profile.php?id=61591041951030。
+- 通知：无本号帖子下真人评论待回。新增推荐好友 Ruth Hernández（4 小时前，非好友请求，未处理）。其余与 107–115 轮一致：3 天前陌生设备登录提醒与“有人尝试登录、已阻止”各 1 条、快拍自动保存提示（5 天前）、Dr. Qin Hao Eye Rejuvenation 5 天前回复了 Bertie 的评论、热衷粉丝徽章。均无需处理。
+- 搜索：rhinoplasty、nose job、rhinoplasty philippines、rhinoplasty before after，共 4 组。筛掉：One Nadela Medical Group / Doctor Edmund Syjueco / Mark Fernandez MD / Carl Truesdale / Shanghai Du / Doc Pam Tan / Kosmed Aesthetic Clinic / Dr.Bu Nose / Richard Enrique ENTMD / Nk clinic（医生主页/诊所/广告）、Hooked On The Look（术后故事帖）、Rhinoplasty Doc Ruthlyn Babies / Rhinoplasty Research Group / SurgiForm Rhinoplasty PH Support Group 等群组（不加群、不碰）、Lily Ella Wrench（第 39 轮 Bertie 顶楼评论仍在，Lily 未回，不重复评）。搜索未找到新的符合标准公开真人求助帖。
+
+### 复查 Mommy Ansel Reel 评论区（41/44“最相关”全量 + 嵌套展开）
+- 计数与可见集合与 107–115 轮完全一致（41/44），无新增顶楼提问者；3 条隐藏评论未读到内容，不猜测。
+- 热线均无新回话：Nora Malibiran（嵌套仍“查看1条回复”，仅 Bertie 的回复，Nora 本人未回）；Cutcat Leeyahoo（两条线程嵌套各“查看1条回复”，Cutcat 本人未回）；Princess Amore Otuiqram（嵌套“查看2条回复”，Bertie 两条回复都在，Princess 本人未回）；Elmalyn / Zhakie / Lesner / Ako（Bertie 回复都在，对方均未回）；Adelaida（Bertie 1 周前回复在，对方未回）。
+- 其余：Michelle Ducay Dumagsa“您花了多少钱，女士？”（3 周前，嵌套已有 1 条回复，非未回提问者，不碰）；Nancy Amor / Daisy Tandang Telebrico / Loisa Marie（均已有回复）、رينا منخفض（楼主已回“120k”）、Gazinie Gazzera“kosmed?”（锚定特定诊所倾向）、AshleyHeart Rojas 只写“KOSMED”、Dhel De Guzman“更新他们。”（2 天前，催更类）、Erika Orofino“Part 2”（催更）、其余均为朋友祝贺，均不碰。
+- 本轮无新提问者、无热线新回话，故无草稿进入 E07、无评论发出。
+
+### 复查 Rus Recently Reel 评论区（可见 8/25，未全量）
+- 评论按钮显示 47 条；“查看更多评论”第二批起仍加载失效（与 106–115 轮相同，页面渲染问题，非限流信号），仅读到“最相关”前 8 条：Mika Heart（催更）、Hazel S. Magbanua（术后 12 天）、She Lha（问终身，已有 3 条回复）、Joyce Ann Acob - Cueto（祝贺）、Bubbles-Zoe C. Acosta（问麻醉，已有回复）、Chezcka Elize Tolentino（空评论）、Choco Na Gatas“HM”（第 2 轮 Bertie 已回，嵌套仍“查看1条回复”）、Joyce（祝贺）。可见部分无新增未回提问者；剩余 17 条未加载成，按此前全量核查结论为准，本轮未在该 Reel 发评。
+
+### 本轮结果
+- 发出并核验成功：0 条（无新符合标准目标、无热线新回话；不重复评、不连评第二人）。
+- 合格客资：0。热线待回：Nora、Cutcat、Lily、Leanne、Elmalyn / Princess / Adelaida / Zhakie / Lesner / Ako（旧，均待对方回话）。
+- 异常：无 429、无 226/344，登录全程正常，隧道本轮稳定。群组评论通道已知系统性受限，本轮未试群组。
+- 脚本：~/workspace/fb-ip/hunt-p35-20261128-2124-stage1.py（开号+身份）、stage2.py（通知）、stage3.py（4 组搜索）、stage4.py（Mommy 顶楼全量+嵌套复核）、stage4r.py（Rus 复查）、stage7.py（关号核验）；结果：~/workspace/fb-ip/hunt-p35-20261128-2124-stage*.json（注：stage4.py 的 OUT 文件名为 hunt-p35-20261128-2124-stage4c.json）。
+- 收尾：profile 35 已 close（本轮自开自关，收尾 opened() 核验 35 已不在）。
+
+## 2026-11-28 22:24–22:36 猎手轮（第一百一十七轮）—— 无新目标，0 条发出
+
+- 开局：窗口内（22:24）。health OK（agent v15，/health 一次通过）；开局 profile 35 未开（was_open=False），本轮自行 open（debugging 127.0.0.1:1221）、轮末 close（已核验关闭；收尾 opened() 仅剩 5、32、44、65、67 号其他轮次窗口，未动）。
+- 身份核验：通过。首页发帖框署名 Bertie Harmony，profile.php?id=61591041951030。
+- 通知：无本号帖子下真人评论待回。新增推荐好友 Ruth Hernández（5 小时前，非好友请求，未处理）。其余与 107–116 轮一致：3 天前陌生设备登录提醒与“有人尝试登录、已阻止”各 1 条、快拍自动保存提示（5 天前）、Dr. Qin Hao Eye Rejuvenation 5 天前回复了 Bertie 的评论、热衷粉丝徽章。均无需处理。
+- 搜索：rhinoplasty、nose job、rhinoplasty philippines、rhinoplasty before after，共 4 组。筛掉：One Nadela Medical Group / Doctor Edmund Syjueco / Mark Fernandez MD / Carl Truesdale / Shanghai Du / Doc Pam Tan / Dr.Bu Nose / Doctor's Harry Lou（医生主页/诊所/广告）、Hooked On The Look（术后故事帖）、Rhinoplasty Doc Ruthlyn Babies / Rhinoplasty Research Group / SurgiForm Rhinoplasty PH Support Group 等群组（不加群、不碰）。搜索未找到新的符合标准公开真人求助帖。
+
+### 复查 Mommy Ansel Reel 评论区（41/44“最相关”全量 + 嵌套展开）
+- 计数与可见集合与 107–116 轮完全一致（41/44），无新增顶楼提问者；3 条隐藏评论未读到内容，不猜测。
+- 热线均无新回话：Nora Malibiran（嵌套仍“查看1条回复”，仅 Bertie 的回复，Nora 本人未回）；Cutcat Leeyahoo（两条线程嵌套各“查看1条回复”，Cutcat 本人未回；Bertie 3 天前回 Cutcat 的顶楼回复在列）；Princess Amore Otuiqram（嵌套“查看2条回复”，Bertie 两条回复都在，Princess 本人未回）；Elmalyn / Zhakie / Lesner / Ako（Bertie 回复都在，对方均未回）；Adelaida（Bertie 1 周前回复在，对方未回）。
+- 其余：Michelle Ducay Dumagsa“您花了多少钱，女士？”（3 周前，嵌套已有 1 条回复，非未回提问者，不碰）；Nancy Amor / Daisy Tandang Telebrico / Loisa Marie（均已有回复）、رينا منخفض（楼主已回“120k”）、Gazinie Gazzera“kosmed?”（锚定特定诊所倾向）、AshleyHeart Rojas 只写“KOSMED”、Dhel De Guzman“更新他们。”（2 天前，催更类）、Erika Orofino“Part 2”（催更）、其余均为朋友祝贺，均不碰。
+- 本轮无新提问者、无热线新回话，故无草稿进入 E07、无评论发出。
+
+### 复查 Rus Recently Reel 评论区（可见 8/25，未全量）
+- 评论按钮显示 47 条；“查看更多评论”第二批起仍加载失效（与 106–116 轮相同，页面渲染问题，非限流信号），仅读到“最相关”前 8 条：Mika Heart（催更）、Hazel S. Magbanua（术后 12 天）、She Lha（问终身，已有 3 条回复）、Joyce Ann Acob - Cueto（祝贺）、Bubbles-Zoe C. Acosta（问麻醉，已有回复）、Chezcka Elize Tolentino（空评论）、Choco Na Gatas“HM”（第 2 轮 Bertie 已回，嵌套仍“查看1条回复”）、Joyce（祝贺）。可见部分无新增未回提问者；剩余 17 条未加载成，按此前全量核查结论为准，本轮未在该 Reel 发评。
+
+### 本轮结果
+- 发出并核验成功：0 条（无新符合标准目标、无热线新回话；不重复评、不连评第二人）。
+- 合格客资：0。热线待回：Nora、Cutcat、Lily、Leanne、Elmalyn / Princess / Adelaida / Zhakie / Lesner / Ako（旧，均待对方回话）。
+- 异常：无 429、无 226/344，登录全程正常，隧道本轮稳定。群组评论通道已知系统性受限，本轮未试群组。
+- 脚本：~/workspace/fb-ip/hunt-p35-20261128-2224-stage1.py（开号+身份）、stage2.py（通知）、stage3.py（4 组搜索）、stage4.py（Mommy 顶楼全量+嵌套复核）、stage4r.py（Rus 复查）、stage7.py（关号核验）；结果：~/workspace/fb-ip/hunt-p35-20261128-2224-stage*.json（注：stage4.py 的 OUT 文件名为 hunt-p35-20261128-2224-stage4c.json）。
+- 收尾：profile 35 已 close（本轮自开自关，收尾 opened() 核验 35 已不在）。
+
+## 2026-11-28 23:24–23:32 猎手轮（第一百一十八轮）—— 无新目标，0 条发出
+
+- 开局：窗口内（23:24）。health OK（agent v15，/health 一次通过）；开局 profile 35 未开（was_open=False），本轮自行 open（debugging 127.0.0.1:53723）、轮末 close（已核验关闭；收尾 opened() 仅剩 32、44、65、67、108 号其他轮次窗口，未动）。
+- 身份核验：通过。首页发帖框署名 Bertie Harmony，profile.php?id=61591041951030。
+- 通知：无本号帖子下真人评论待回。新增推荐好友 Ruth Hernández（6 小时前，非好友请求，未处理）。其余与 107–117 轮一致：3 天前陌生设备登录提醒与“有人尝试登录、已阻止”各 1 条、快拍自动保存提示（5 天前）、Dr. Qin Hao Eye Rejuvenation 5 天前回复了 Bertie 的评论、热衷粉丝徽章。均无需处理。
+- 搜索：rhinoplasty、nose job、rhinoplasty philippines、rhinoplasty before after，共 4 组。筛掉：One Nadela Medical Group / Doctor Edmund Syjueco / Mark Fernandez MD（医生/诊所主页）、Carl Truesdale / Shanghai Du（医生/诊所）、Hooked On The Look（术后故事帖）、Dr.Bu Nose / Kosmed Aesthetic Clinic / Doctor's Harry Lou / Jaz Vasquez（医生/诊所主页/广告）、Rhinoplasty Doc Ruthlyn Babies / Rhinoplasty Research Group / SurgiForm Rhinoplasty PH Support Group 等群组（不加群、不碰）、Alaa Lolo（医生前后对比分享）。搜索未找到新的符合标准公开真人求助帖。
+
+### 复查 Mommy Ansel Reel 评论区（41/44“最相关”全量 + 嵌套展开）
+- 计数与可见集合与 107–117 轮完全一致（41/44），无新增顶楼提问者；3 条隐藏评论未读到内容，不猜测。
+- 热线均无新回话：Nora Malibiran（嵌套仍“查看1条回复”，仅 Bertie 19:24 的回复，Nora 本人未回）；Cutcat Leeyahoo（两条线程嵌套各“查看1条回复”，Cutcat 本人未回）；Princess Amore Otuiqram（嵌套“查看2条回复”，Bertie 两条回复都在，Princess 本人未回）；Elmalyn / Zhakie / Lesner / Ako（Bertie 回复都在，对方均未回）；Adelaida（Bertie 1 周前回复在，对方未回）。
+- 其余：Michelle Ducay Dumagsa“您花了多少钱，女士？”（3 周前，嵌套已有 1 条回复，非未回提问者，不碰）；Nancy Amor / Daisy Tandang Telebrico / Loisa Marie（均已有回复）、رينا منخفض（楼主已回“120k”）、Gazinie Gazzera“kosmed?”（锚定特定诊所倾向）、AshleyHeart Rojas 只写“KOSMED”、Dhel De Guzman“更新他们。”（2 天前，催更类）、Erika Orofino“Part 2”（催更）、其余均为朋友祝贺，均不碰。
+- 本轮无新提问者、无热线新回话，故无草稿进入 E07、无评论发出。
+
+### 复查 Rus Recently Reel 评论区（可见 8/25，未全量）
+- 评论按钮显示 47 条；“查看更多评论”第二批起仍加载失效（与 106–117 轮相同，页面渲染问题，非限流信号），仅读到“最相关”前 8 条：Mika Heart（催更）、Hazel S. Magbanua（术后 12 天）、She Lha（问终身，已有 3 条回复）、Joyce Ann Acob - Cueto（祝贺）、Bubbles-Zoe C. Acosta（问麻醉，已有回复）、Chezcka Elize Tolentino（空评论）、Choco Na Gatas“HM”（第 2 轮 Bertie 已回，嵌套仍“查看1条回复”）、Joyce（祝贺）。可见部分无新增未回提问者；剩余 17 条未加载成，按此前全量核查结论为准，本轮未在该 Reel 发评。
+
+### 本轮结果
+- 发出并核验成功：0 条（无新符合标准目标、无热线新回话；不重复评、不连评第二人）。
+- 合格客资：0。热线待回：Nora、Cutcat、Lily、Leanne、Elmalyn / Princess / Adelaida / Zhakie / Lesner / Ako（旧，均待对方回话）。
+- 异常：无 429、无 226/344，登录全程正常，隧道本轮稳定。群组评论通道已知系统性受限，本轮未试群组。
+- 脚本：~/workspace/fb-ip/hunt-p35-20261128-2324-stage1.py（开号+身份）、stage2.py（通知）、stage3.py（4 组搜索）、stage4.py（Mommy 顶楼全量+嵌套复核）、stage4r.py（Rus 复查）、stage7.py（关号核验）；结果：~/workspace/fb-ip/hunt-p35-20261128-2324-stage*.json（注：stage4.py 的 OUT 文件名为 hunt-p35-20261128-2324-stage4c.json）。
+- 收尾：profile 35 已 close（本轮自开自关，收尾 opened() 核验 35 已不在）。
+
+## 2026-11-29 00:24–00:40 猎手轮（第一百一十九轮）—— agent 抖动，开局失败，0 条发出
+
+- 开局：窗口内（00:24）。agent v15 全程抖动，health 时通时断：
+  - 00:24 stage1：health 失败（curl 52）。
+  - 00:26 stage1 重试：health OK，open(35) 失败（curl 52）。
+  - 00:28 stage1 重试：health 失败（curl 52）。
+  - 00:30 探查：health OK、opened() OK（当时 2、5、32、38、44、65、67、108 号在开，均为其他轮次窗口，未动）、is_open(35)=False。
+  - 00:31 stage1 重试：health OK，open(35) 失败（curl 52）。
+  - 00:32 探查：/opened 失败（curl 52）。
+  - 00:36 stage1 重试：health OK，open(35) 失败（curl 52）——累计 3 次 open 失败。
+  - 00:38 探查：opened() 3 次尝试均无返回、90 秒超时（隧道挂起）。
+  - 00:40 close(35) 尝试：失败（curl 52）。
+- **结论：本轮未能开局**——open(35) 连续 3 次 curl 52，属 ixBrowser agent / 隧道侧故障，非 FB 账号信号（无 429、无 226/344；上轮 23:24 登录正常；同期其他 8 个号窗口正常在开，agent 本体未死）。按 11-20 第 14 轮先例：有限重试后停手，不盲重试。
+- **遗留不确定性：profile 35 是否实际已打开无法核验**——3 次 open 均是“响应丢失”（curl 52），按 11-20 第 5 轮经验，响应丢失也可能实际已打开；轮末 opened() 与 close() 均不可达，无法确认也无法关闭。开局时 was_open=False，若确有窗口残留，属本轮自己的尝试、他轮未用；下轮开局先以 opened() 核对，若 35 已在开则直接用、不重复 open。
+- 本轮未执行：身份核验、通知、搜索、E07、发评论、台账核验均未执行（无浏览器可操作）；发出并核验成功 0 条；合格客资 0。
+- 处理：未碰其他 profile，未发任何内容。需用户电脑侧留意 ixBrowser / 隧道状态（如 agent 持续抖动，重启 agent 或检查隧道代理）；下轮先试重开。
+- 脚本：~/workspace/fb-ip/hunt-p35-20261129-0024-stage1.py（3 次开局尝试，均止于 open）；结果：~/workspace/fb-ip/hunt-p35-20261129-0024-stage1.json（各次尝试覆盖写入，仅保留最后一次）。
+- 收尾：profile 35 状态未核验（opened()/close() 均不可达）。
+
+## 2026-11-29 01:24–01:40 猎手轮（第一百二十轮）—— 无新目标，0 条发出
+
+- 开局：窗口内（01:24）。health OK（agent v15，一次通过）；开局 profile 35 未开（was_open=False）——**119 轮遗留的不确定性就此消除**：119 轮 3 次 curl 52 的 open 失败确实没有把 35 打开，无残留窗口。本轮自行 open（debugging 127.0.0.1:36221）、轮末 close（已核验关闭；收尾 opened() 仅剩 2、32、38、44、65 等其他轮次窗口，未动）。
+- 身份核验：通过。首页发帖框署名 Bertie Harmony，profile.php?id=61591041951030。
+- 通知：无本号帖子下真人评论待回。新增推荐好友 Ruth Hernández（8 小时前，非好友请求，未处理）。其余与 107–119 轮一致：3 天前陌生设备登录提醒与“有人尝试登录、已阻止”各 1 条、快拍自动保存提示（5 天前）、Dr. Qin Hao Eye Rejuvenation 6 天前回复了 Bertie 的评论、热衷粉丝徽章。均无需处理。
+- 搜索：rhinoplasty、nose job、rhinoplasty philippines、rhinoplasty before after，共 4 组。筛掉：One Nadela Medical Group / Mark Fernandez MD / Doctor Edmund Syjueco / Doctor's Harry Lou / Carl Truesdale / Clara V Clinic / Dr.Bu Nose / Magallona Plastic Surgery Clinic / Jaz Vasquez 等医生主页/诊所/赞助；Isabel Luche（术后 7 个月展示）、Hooked On The Look（术后故事）、Fin Hogar（术后 1 个月）；Rhinoplasty Research Group / REVISION RHINOPLASTY PHILIPPINES 等群组（不加群、不碰）；**Lily Ella Wrench 土耳其隆鼻求推荐+问价帖（2026-11-18，29 互动）——第 39 轮 Bertie 顶楼评论仍在，Lily 未回，按台账不重复评，未碰**。搜索未找到新的符合标准公开真人求助帖。
+
+### 复查 Mommy Ansel Reel 评论区（41/44“最相关”全量 + 嵌套展开）
+- 计数与可见集合与 107–119 轮完全一致（41/44），无新增顶楼提问者；3 条隐藏评论未读到内容，不猜测。
+- 热线均无新回话：Nora Malibiran（嵌套仍“查看1条回复”，仅 Bertie 的回复，Nora 本人未回）；Cutcat Leeyahoo（两条线程嵌套各“查看1条回复”，Cutcat 本人未回；顶楼可见 Bertie 3 天前给她的回复仍在）；Princess Amore Otuiqram（嵌套“查看2条回复”，Bertie 两条回复都在，Princess 本人未回）；Elmalyn / Zhakie / Lesner / Ako（Bertie 回复都在，对方均未回）；Adelaida（Bertie 回复在，对方未回）。
+- 其余：Michelle Ducay Dumagsa“您花了多少钱，女士？”（3 周前，嵌套已有 1 条回复，非未回提问者，不碰）；Nancy Amor / Daisy Tandang Telebrico / Loisa Marie（均已有回复）、رينا منخفض（楼主已回“120k”）、Gazinie Gazzera“kosmed?”（锚定特定诊所倾向）、AshleyHeart Rojas 只写“KOSMED”、Dhel De Guzman“更新他们。”（2 天前，催更类）、Erika Orofino“Part 2”（催更）、其余均为朋友祝贺，均不碰。
+- 本轮无新提问者、无热线新回话，故无草稿进入 E07、无评论发出。
+
+### 复查 Rus Recently Reel 评论区（可见 8/25，未全量）
+- 评论按钮显示 47 条；“查看更多评论”第二批起仍加载失效（与 106–119 轮相同，页面渲染问题，非限流信号），仅读到“最相关”前 8 条：Mika Heart（催更）、Hazel S. Magbanua（术后 12 天）、She Lha（问终身，已有 3 条回复）、Joyce Ann Acob - Cueto（祝贺）、Bubbles-Zoe C. Acosta（问麻醉，已有回复）、Chezcka Elize Tolentino（空评论）、Choco Na Gatas“HM”（第 2 轮 Bertie 已回，嵌套仍“查看1条回复”）、Joyce（祝贺）。可见部分无新增未回提问者；剩余 17 条未加载成，按此前全量核查结论为准，本轮未在该 Reel 发评。
+
+### 本轮结果
+- 发出并核验成功：0 条（无新符合标准目标、无热线新回话；不重复评、不连评第二人）。
+- 合格客资：0。热线待回：Nora、Cutcat（19:24/20:24 已回待复）、Lily、Leanne、Elmalyn / Princess / Adelaida / Zhakie / Lesner / Ako（旧，均待对方回话）。
+- 异常：无 429、无 226/344，登录全程正常，隧道本轮稳定（119 轮的 agent 抖动已恢复）。群组评论通道已知系统性受限，本轮未试群组。
+- 脚本：~/workspace/fb-ip/hunt-p35-20261129-0124-stage1.py（开号+身份）、stage2.py（通知）、stage3.py（4 组搜索）、stage4.py（Mommy 顶楼全量+嵌套复核）、stage4r.py（Rus 复查）、stage7.py（关号核验）；结果：~/workspace/fb-ip/hunt-p35-20261129-0124-stage*.json（注：stage4.py 的 OUT 文件名为 hunt-p35-20261129-0124-stage4c.json）。
+- 收尾：profile 35 已 close（本轮自开自关，收尾 opened() 核验 35 已不在）。
+
+## 2026-11-29 02:24–02:39 猎手轮（第一百二十一轮）—— 无新目标，0 条发出
+
+- 开局：窗口内（02:24）。stage1 首次执行中途服务重启被打断，未写出 JSON；探查确认该次尝试的 open(35) 实际已成功（响应丢失，02:25:51 已开，属本轮自己的窗口，非他轮占用），改跑 stage1b 只做 check + 身份核验、不重复 open。health OK（agent v15，一次通过）。
+- 身份核验：通过。首页发帖框署名 Bertie Harmony，profile.php?id=61591041951030。
+- 通知：无本号帖子下真人评论待回。推荐好友 Ruth Hernández（9 小时前，非好友请求，未处理）。其余与 107–120 轮一致：3 天前陌生设备登录提醒与“有人尝试登录、已阻止”各 1 条、快拍自动保存提示（5 天前）、Dr. Qin Hao Eye Rejuvenation 6 天前回复了 Bertie 的评论、热衷粉丝徽章。均无需处理。
+- 搜索：rhinoplasty、nose job、rhinoplasty philippines、rhinoplasty before after，共 4 组。筛掉：One Nadela Medical Group / Mark Fernandez MD / Carl Truesdale / Clara V Clinic / Dr.Bu Nose / Doctor's Harry Lou（医生/诊所主页）、Isabel Luche（术后 7 个月展示）、Hooked On The Look（术后故事）、Mar Gie（Rhinoplasty journey 术后展示）、Facelift Support Group 匿名帖（已锚定 Dr. Ross Clevens / Dr. Edward Gross 两位特定医生、已面诊过的验证型帖，不碰）、Rhinoplasty Research Group / REVISION RHINOPLASTY PHILIPPINES / SurgiForm / Rhinoplasty Doc Ruthlyn Babies 等群组（不加群、不碰）、renewmi 赞助广告。搜索未找到新的符合标准公开真人求助帖。
+
+### 复查 Mommy Ansel Reel 评论区（41/44“最相关”全量 + 嵌套展开）
+- 计数与可见集合与 107–120 轮完全一致（41/44），无新增顶楼提问者；3 条隐藏评论未读到内容，不猜测。
+- 热线均无新回话：Nora Malibiran（嵌套仍“查看1条回复”，仅 Bertie 的回复，Nora 本人未回）；Cutcat Leeyahoo（两条线程嵌套各“查看1条回复”，Cutcat 本人未回；Bertie 4 天前给她的顶楼回复仍在）；Princess Amore Otuiqram（嵌套“查看2条回复”，Bertie 两条回复都在，Princess 本人未回）；Elmalyn / Zhakie / Lesner / Ako（Bertie 回复都在，对方均未回）；Adelaida（Bertie 1 周前回复在，对方未回）。
+- 其余：Michelle Ducay Dumagsa“您花了多少钱，女士？”（3 周前，嵌套已有 1 条回复，非未回提问者，不碰）；Nancy Amor / Daisy Tandang Telebrico / Loisa Marie（均已有回复）、رينا منخفض（楼主已回“120k”）、Gazinie Gazzera“kosmed?”（锚定特定诊所倾向）、AshleyHeart Rojas 只写“KOSMED”、Dhel De Guzman“更新他们。”（2 天前，催更类）、Erika Orofino“Part 2”（催更）、其余均为朋友祝贺，均不碰。
+- 本轮无新提问者、无热线新回话，故无草稿进入 E07、无评论发出。
+
+### 复查 Rus Recently Reel 评论区（可见 8/25，未全量）
+- 评论按钮显示 47 条；“查看更多评论”第二批起仍加载失效（与 106–120 轮相同，页面渲染问题，非限流信号），仅读到“最相关”前 8 条：Mika Heart（催更）、Hazel S. Magbanua（术后 12 天）、She Lha（问终身，已有 3 条回复）、Joyce Ann Acob - Cueto（祝贺）、Bubbles-Zoe C. Acosta（问麻醉，已有回复）、Chezcka Elize Tolentino（空评论）、Choco Na Gatas“HM”（第 2 轮 Bertie 已回，嵌套仍“查看1条回复”）、Joyce（祝贺）。可见部分无新增未回提问者；剩余 17 条未加载成，按此前全量核查结论为准，本轮未在该 Reel 发评。
+
+### 本轮结果
+- 发出并核验成功：0 条（无新符合标准目标、无热线新回话；不重复评、不连评第二人）。
+- 合格客资：0。热线待回：Nora、Cutcat、Lily、Leanne、Elmalyn / Princess / Adelaida / Zhakie / Lesner / Ako（旧，均待对方回话）。
+- 异常：无 429、无 226/344，登录全程正常，隧道本轮稳定。群组评论通道已知系统性受限，本轮未试群组。开局 stage1 执行中服务重启一次（执行侧，非 agent/隧道故障），open 响应丢失但窗口实际已开，改 stage1b 续跑、无重复开号。
+- 脚本：~/workspace/fb-ip/hunt-p35-20261129-0224-stage1.py（被服务重启打断）、stage1b.py（check+身份）、stage2.py（通知）、stage3.py（4 组搜索）、stage4.py（Mommy 顶楼全量+嵌套复核）、stage4r.py（Rus 复查）、stage7.py（关号核验）；结果：~/workspace/fb-ip/hunt-p35-20261129-0224-stage*.json（注：stage4.py 的 OUT 文件名为 hunt-p35-20261129-0224-stage4c.json）。
+- 收尾：profile 35 已 close（本轮自开自关，收尾 opened() 核验 35 已不在；32、44、65、108 号其他轮次窗口未动）。
+
+## 2026-11-29 03:24–03:4x 猎手轮（第一百二十二轮）—— 无新目标，0 条发出
+
+- 开局：窗口内（03:24）。health OK（agent v15，一次通过）；开局 profile 35 未开（was_open=False），本轮自行 open（debugging 127.0.0.1:13267）、轮末 close（已核验关闭；收尾 opened() 仅剩 32、44、65、108 号其他轮次窗口，未动）。
+- 身份核验：通过。首页发帖框署名 Bertie Harmony，profile.php?id=61591041951030。
+- 通知：无本号帖子下真人评论待回。新增推荐好友 Ruth Hernández（10 小时前，非好友请求，未处理）。其余与 107–121 轮一致：3 天前陌生设备登录提醒与“有人尝试登录、已阻止”各 1 条、快拍自动保存提示（5 天前）、Dr. Qin Hao Eye Rejuvenation 6 天前回复了 Bertie 的评论、热衷粉丝徽章。均无需处理。
+- 搜索：rhinoplasty、nose job、rhinoplasty philippines、rhinoplasty before after，共 4 组。筛掉：One Nadela Medical Group（诊所，2023 年术后 7 天）、Isabel Luche（术后 7 个月展示）、Mark Fernandez MD（医生主页）；Carl Truesdale（医生）、Hooked On The Look（术后故事）、Clara V Clinic（诊所，术后 1 个月）；Rhinoplasty Research Group / REVISION RHINOPLASTY PHILIPPINES / SurgiForm 等群组（不加群、不碰）、Dr.Bu Nose / Doctor's Harry Lou / Jaz Vasquez（医生/诊所主页/广告）；Rhinoplasty Doc Ruthlyn Babies / Rhinoplasty in Greece 等群组（不加群、不碰）、Facelift Support Group 匿名帖（2026-11-24，鼻梁骨折未修、已面诊 Dr. Ross Clevens 与 Dr. Edward Gross 两位特定医生，锚定特定医生+群组帖，不碰）、匿名互动者 6 年术后分享帖（已术后，群组帖）、Mar Gie Reel（已处理）、Daddies to Three（术后鼻子揭晓展示）。搜索未找到新的符合标准公开真人求助帖。
+
+### 复查 Mommy Ansel Reel 评论区（41/44“最相关”全量 + 嵌套展开）
+- 评论按钮仍显示 86 条，与 107–121 轮一致；可见集合 41/44 与此前完全一致，无新增顶楼提问者；3 条隐藏评论未读到内容，不猜测。
+- 热线均无新回话：Nora Malibiran（嵌套仍“查看1条回复”，仅 Bertie 的回复，Nora 本人未回）；Cutcat Leeyahoo（两条线程嵌套各“查看1条回复”，Cutcat 本人未回；Bertie 4 天前给她的顶楼回复仍在）；Princess Amore Otuiqram（嵌套“查看2条回复”，Bertie 两条回复都在，Princess 本人未回）；Elmalyn / Zhakie / Lesner / Ako（Bertie 回复都在，对方均未回）；Adelaida（Bertie 回复在，对方未回）。
+- 其余：Michelle Ducay Dumagsa“您花了多少钱，女士？”（3 周前，嵌套已有 1 条回复，非未回提问者，不碰）；Nancy Amor / Daisy Tandang Telebrico / Loisa Marie（均已有回复）、رينا منخفض（楼主已回“120k”）、Gazinie Gazzera“kosmed?”（锚定特定诊所倾向）、AshleyHeart Rojas 只写“KOSMED”、Dhel De Guzman“更新他们。”（2 天前，催更类）、Erika Orofino“Part 2”（催更）、其余均为朋友祝贺，均不碰。
+- 本轮无新提问者、无热线新回话，故无草稿进入 E07、无评论发出。
+
+### 复查 Rus Recently Reel 评论区（可见 8/25，未全量）
+- 评论按钮显示 47 条；“查看更多评论”第二批起仍加载失效（与 106–121 轮相同，页面渲染问题，非限流信号），仅读到“最相关”前 8 条：Mika Heart（催更）、Hazel S. Magbanua（术后 12 天）、She Lha（问终身，已有 3 条回复）、Joyce Ann Acob - Cueto（祝贺）、Bubbles-Zoe C. Acosta（问麻醉，已有回复）、Chezcka Elize Tolentino（空评论）、Choco Na Gatas“HM”（第 2 轮 Bertie 已回，嵌套仍“查看1条回复”）、Joyce（祝贺）。可见部分无新增未回提问者；剩余 17 条未加载成，按此前全量核查结论为准，本轮未在该 Reel 发评。
+
+### 本轮结果
+- 发出并核验成功：0 条（无新符合标准目标、无热线新回话；不重复评、不连评第二人）。
+- 合格客资：0。热线待回：Nora、Cutcat、Lily、Leanne、Elmalyn / Princess / Adelaida / Zhakie / Lesner / Ako（旧，均待对方回话）。
+- 异常：无 429、无 226/344，登录全程正常，隧道本轮稳定。群组评论通道已知系统性受限，本轮未试群组。
+- 脚本：~/workspace/fb-ip/hunt-p35-20261129-0324-stage1.py（开号+身份）、stage2.py（通知）、stage3.py（4 组搜索）、stage4.py（Mommy 顶楼全量+嵌套复核）、stage4r.py（Rus 复查）、stage7.py（关号核验）；结果：~/workspace/fb-ip/hunt-p35-20261129-0324-stage*.json（注：stage4.py 的 OUT 文件名为 hunt-p35-20261129-0324-stage4c.json）。
+- 收尾：profile 35 已 close（本轮自开自关，收尾 opened() 核验 35 已不在）。
+
+## 2026-11-29 04:24–04:41 猎手轮（第一百二十三轮）—— 无新目标，0 条发出
+
+- 开局：窗口内（04:24）。health OK（agent v15，一次通过）；开局 profile 35 未开（was_open=False），本轮自行 open（debugging 127.0.0.1:51038）、轮末 close（已核验关闭；收尾 opened() 仅剩 32、44、65、108 号其他轮次窗口，未动）。
+- 身份核验：通过。首页发帖框署名 Bertie Harmony，profile.php?id=61591041951030。
+- 通知：无本号帖子下真人评论待回。推荐好友 Ruth Hernández（11 小时前，非好友请求，未处理）。其余与 107–122 轮一致：3 天前陌生设备登录提醒与“有人尝试登录、已阻止”各 1 条、快拍自动保存提示（5 天前）、Dr. Qin Hao Eye Rejuvenation 6 天前回复了 Bertie 的评论、热衷粉丝徽章。均无需处理。
+- 搜索：rhinoplasty、nose job、rhinoplasty philippines、rhinoplasty before after，共 4 组。筛掉：One Nadela Medical Group / Doctor Edmund Syjueco / Mark Fernandez MD / Doctor's Harry Lou / Carl Truesdale / Clara V Clinic / Dr.Bu Nose / Jaz Vasquez / Kosmed Aesthetic Clinic 等医生主页/诊所/赞助；Isabel Luche（术后 7 个月展示）、Hooked On The Look（术后故事）、Fin Hogar（术后 1 个月）、Mar Gie（Rhinoplasty journey，已处理）；Rhinoplasty Research Group / REVISION RHINOPLASTY PHILIPPINES / SurgiForm / Rhinoplasty Doc Ruthlyn Babies / Rhinoplasty in Greece 等群组（不加群、不碰）；匿名互动者 6 年术后分享帖（已术后，群组 573582492318097 已知受限）。搜索未找到新的符合标准公开真人求助帖。
+
+### 复查 Mommy Ansel Reel 评论区（41/44“最相关”全量 + 嵌套展开）
+- 计数与可见集合与 107–122 轮完全一致（41/44），无新增顶楼提问者；3 条隐藏评论未读到内容，不猜测。
+- 热线均无新回话：Nora Malibiran（嵌套仍“查看1条回复”，仅 Bertie 的回复，Nora 本人未回）；Cutcat Leeyahoo（两条线程嵌套各“查看1条回复”，Cutcat 本人未回；Bertie 4 天前给她的顶楼回复仍在）；Princess Amore Otuiqram（嵌套“查看2条回复”，Bertie 两条回复都在，Princess 本人未回）；Elmalyn / Zhakie / Lesner / Ako（Bertie 回复都在，对方均未回）；Adelaida（Bertie 回复在，对方未回）。
+- 其余：Michelle Ducay Dumagsa“您花了多少钱，女士？”（3 周前，嵌套已有 1 条回复，非未回提问者，不碰）；Nancy Amor / Daisy Tandang Telebrico / Loisa Marie（均已有回复）、رينا منخفض（楼主已回“120k”）、Gazinie Gazzera“kosmed?”（锚定特定诊所倾向）、AshleyHeart Rojas 只写“KOSMED”、Dhel De Guzman“更新他们。”（2 天前，催更类）、Erika Orofino“Part 2”（催更）、其余均为朋友祝贺，均不碰。
+- 本轮无新提问者、无热线新回话，故无草稿进入 E07、无评论发出。
+
+### 复查 Rus Recently Reel 评论区（可见 8/25，未全量）
+- 评论按钮显示 47 条；“查看更多评论”第二批起仍加载失效（与 106–122 轮相同，页面渲染问题，非限流信号），仅读到“最相关”前 8 条：Mika Heart（催更）、Hazel S. Magbanua（术后 12 天）、She Lha（问终身，已有 3 条回复）、Joyce Ann Acob - Cueto（祝贺）、Bubbles-Zoe C. Acosta（问麻醉，已有回复）、Chezcka Elize Tolentino（空评论）、Choco Na Gatas“HM”（第 2 轮 Bertie 已回，嵌套仍“查看1条回复”）、Joyce（祝贺）。可见部分无新增未回提问者；剩余 17 条未加载成，按此前全量核查结论为准，本轮未在该 Reel 发评。
+
+### 本轮结果
+- 发出并核验成功：0 条（无新符合标准目标、无热线新回话；不重复评、不连评第二人）。
+- 合格客资：0。热线待回：Nora、Cutcat、Lily、Leanne、Elmalyn / Princess / Adelaida / Zhakie / Lesner / Ako（旧，均待对方回话）。
+- 异常：无 429、无 226/344，登录全程正常，隧道本轮稳定。群组评论通道已知系统性受限，本轮未试群组。执行侧插曲：stage3 首次执行中途服务重启被打断、未写出 JSON，重跑一次成功（04:27–04:29），属执行侧中断、非 agent/隧道故障。
+- 脚本：~/workspace/fb-ip/hunt-p35-20261129-0424-stage1.py（开号+身份）、stage2.py（通知）、stage3.py（4 组搜索）、stage4.py（Mommy 顶楼全量+嵌套复核）、stage4r.py（Rus 复查）、stage7.py（关号核验）；结果：~/workspace/fb-ip/hunt-p35-20261129-0424-stage*.json（注：stage4.py 的 OUT 文件名为 hunt-p35-20261129-0424-stage4c.json）。
+- 收尾：profile 35 已 close（本轮自开自关，收尾 opened() 核验 35 已不在；32、44、65、108 号其他轮次窗口未动）。
+
+## 2026-11-29 05:24–05:41 猎手轮（第一百二十四轮）—— 无新目标，0 条发出
+
+- 开局：窗口内（05:24）。health OK（agent v15，一次通过）；开局 profile 35 未开（was_open=False），自行 open（debugging 127.0.0.1:43658）、轮末 close（已核验关闭；收尾 opened() 仅剩 32、44、65、108 等其他轮次窗口，未动）。119 轮遗留的不确定性已在 120 轮消除，本轮无残留窗口。
+- 身份核验：通过。首页发帖框署名 Bertie Harmony，profile.php?id=61591041951030。
+- 通知：无本号帖子下真人评论待回。新增推荐好友 Ruth Hernández（12 小时前，非好友请求，未处理）。其余与 107–123 轮一致：3 天前陌生设备登录提醒与“有人尝试登录、已阻止”各 1 条、快拍自动保存提示（5 天前）、Dr. Qin Hao Eye Rejuvenation 6 天前回复了 Bertie 的评论。均无需处理。
+- 搜索：rhinoplasty、nose job、rhinoplasty philippines、rhinoplasty before after，共 4 组。筛掉：One Nadela Medical Group（诊所，术后 7 天）、Isabel Luche（术后 7 个月展示）、Doctor Edmund Syjueco / Carl Truesdale / DrKassir1 / Doctor's Harry Lou / Jaz Vasquez 等医生主页/诊所/赞助；Hooked On The Look（术后故事）、Clara V Clinic（术后 1 个月）、Nazlı Selvi（术后 3 个月）、Holly Fairley（术后 14 天）、Mar Gie“Rhinoplasty journey”（隆鼻日记，术后向）；Rhinoplasty Research Group / REVISION RHINOPLASTY PHILIPPINES / SurgiForm / Rhinoplasty Doc Ruthlyn Babies / Rhinoplasty UK 等群组（不加群、不碰）；renewmi 赞助广告。搜索未找到新的符合标准公开真人求助帖。
+
+### 复查 Mommy Ansel Reel 评论区（41/44“最相关”全量 + 嵌套展开）
+- 计数与可见集合与 107–123 轮完全一致（41/44），无新增顶楼提问者；3 条隐藏评论未读到内容，不猜测。
+- 热线均无新回话：Nora Malibiran（嵌套仍“查看1条回复”，仅 Bertie 的回复，Nora 本人未回）；Cutcat Leeyahoo（两条线程嵌套各“查看1条回复”，Cutcat 本人未回；顶楼可见 Bertie 4 天前给她的回复仍在）；Princess Amore Otuiqram（嵌套“查看2条回复”，Bertie 两条回复都在，Princess 本人未回）；Elmalyn / Zhakie / Lesner / Ako（Bertie 回复都在，对方均未回）；Adelaida（Bertie 回复在，对方未回）。
+- 其余：Michelle Ducay Dumagsa“您花了多少钱，女士？”（3 周前，嵌套已有 1 条回复，非未回提问者，不碰）；Nancy Amor / Daisy Tandang Telebrico / Loisa Marie（均已有回复）、رينا منخفض（楼主已回“120k”）、Gazinie Gazzera“kosmed?”（锚定特定诊所倾向）、AshleyHeart Rojas 只写“KOSMED”、Dhel De Guzman“更新他们。”（2 天前，催更类）、Erika Orofino“Part 2”（催更）、其余均为朋友祝贺，均不碰。
+- 本轮无新提问者、无热线新回话，故无草稿进入 E07、无评论发出。
+
+### 复查 Rus Recently Reel 评论区（可见 8/25，未全量）
+- 评论按钮显示 47 条；“查看更多评论”第二批起仍加载失效（与 106–123 轮相同，页面渲染问题，非限流信号），仅读到“最相关”前 8 条：Mika Heart（催更）、Hazel S. Magbanua（术后 12 天）、She Lha（问终身，已有 3 条回复）、Joyce Ann Acob - Cueto（祝贺）、Bubbles-Zoe C. Acosta（问麻醉，已有回复）、Chezcka Elize Tolentino（空评论）、Choco Na Gatas“HM”（第 2 轮 Bertie 已回，嵌套仍“查看1条回复”）、Joyce（祝贺）。可见部分无新增未回提问者；剩余 17 条未加载成，按此前全量核查结论为准，本轮未在该 Reel 发评。
+
+### 本轮结果
+- 发出并核验成功：0 条（无新符合标准目标、无热线新回话；不重复评、不连评第二人）。
+- 合格客资：0。热线待回：Nora、Cutcat、Lily、Leanne、Elmalyn / Princess / Adelaida / Zhakie / Lesner / Ako（旧，均待对方回话）。
+- 异常：无 429、无 226/344，登录全程正常，隧道本轮稳定。群组评论通道已知系统性受限，本轮未试群组。
+- 脚本：~/workspace/fb-ip/hunt-p35-20261129-0524-stage1.py（开号+身份）、stage2.py（通知）、stage3.py（4 组搜索）、stage4.py（Mommy 顶楼全量+嵌套复核）、stage4r.py（Rus 复查）、stage7.py（关号核验）；结果：~/workspace/fb-ip/hunt-p35-20261129-0524-stage*.json（注：stage4.py 的 OUT 文件名为 hunt-p35-20261129-0524-stage4c.json）。
+- 收尾：profile 35 已 close（本轮自开自关，收尾 opened() 核验 35 已不在；32、44、65、108 号其他轮次窗口未动）。
+- 2026-11-29 06:24 跳过：已过夜里窗口（18:30–次日 06:00），本轮未跑，未开浏览器、未发评论、未碰账号。
+- 2026-11-29 07:24 跳过：已过夜里窗口（18:30–次日 06:00），本轮未跑，未开浏览器、未发评论、未碰账号。
+- 2026-11-29 08:24 CST 跳过：当前时间在夜里窗口（18:30–次日 06:00）之外，本轮直接结束，未开浏览器、未发内容、未碰账号。
+- 2026-11-29 09:24 CST 跳过：当前时间在夜里窗口（18:30–次日 06:00）之外，本轮直接结束，未开浏览器、未发内容、未碰账号。
+- 2026-11-29 10:24 CST 跳过：当前时间在夜里窗口（18:30–次日 06:00）之外，本轮直接结束，未开浏览器、未发内容、未碰账号。
+- 2026-11-29 11:24 CST 跳过：当前时间在夜里窗口（18:30–次日 06:00）之外，本轮直接结束，未开浏览器、未发内容、未碰账号。
+- 2026-11-29 12:24 CST fb-hunt-p35：窗口外（夜里窗口 18:30–次日 06:00），本轮跳过，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 13:24 CST fb-hunt-p35：窗口外（夜里窗口 18:30–次日 06:00），本轮跳过，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 14:24 CST fb-hunt-p35：窗口外（夜里窗口 18:30–次日 06:00），本轮跳过，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 15:24 CST fb-hunt-p35：窗口外（夜里窗口 18:30–次日 06:00），本轮跳过，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 16:24 CST fb-hunt-p35（Bertie p35）窗口外跳过：夜里窗口为 18:30–次日 06:00，当前 16:24，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 17:24 CST fb-hunt-p35（Bertie p35）窗口外跳过：夜里窗口为 18:30–次日 06:00，当前 17:24，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 18:24 CST fb-hunt-p35（Bertie p35）窗口外跳过：夜里窗口为 18:30–次日 06:00，当前 18:24，未开浏览器、未发任何内容、未碰账号。
+
+## 2026-11-29 19:24–19:30 猎手轮（第一百二十五轮）—— 无新目标，0 条发出
+
+- 开局：窗口内（19:24）。health OK（agent v15，一次通过）；开局 profile 35 未开（was_open=False），本轮自行 open（debugging 127.0.0.1:20417）、轮末 close（已核验关闭；收尾 opened() 仅剩 32、44、65、108 号其他轮次窗口，未动）。
+- 身份核验：通过。首页发帖框署名 Bertie Harmony，profile.php?id=61591041951030。
+- 通知：无本号帖子下真人评论待回。新增推荐好友 Stephen Brownlee（53 分钟前，非好友请求，未处理）。其余与 107–124 轮一致：4 天前陌生设备登录提醒与“有人尝试登录、已阻止”各 1 条、快拍自动保存提示（6 天前）、Dr. Qin Hao Eye Rejuvenation 6 天前回复了 Bertie 的评论。均无需处理。
+- 搜索：rhinoplasty、nose job、rhinoplasty philippines、rhinoplasty before after，共 4 组。筛掉：One Nadela Medical Group（诊所，2023 年术后 7 天）、Isabel Luche（术后 7 个月展示）、Dr. Oğuzhan Oğuz（医生主页）；Carl Truesdale（医生）、Hooked On The Look（术后故事）、Clara V Clinic（诊所，术后 1 个月）；Rhinoplasty Research Group / REVISION RHINOPLASTY PHILIPPINES / Rhinoplasty in Greece 等群组（不加群、不碰）、Dr.Bu Nose / Doctor's Harry Lou / Magallona Plastic Surgery Clinic（医生/诊所主页/广告）；Rhinoplasty Doc Ruthlyn Babies 等群组（不加群、不碰）、Facelift Support Group 匿名帖 PurplePenguin6426（2026-11-28，找专做鼻尖整形的医生；群组帖，通道已知受限，未试）。搜索未找到新的符合标准公开真人求助帖。
+
+### 复查 Mommy Ansel Reel 评论区（41/44“最相关”全量 + 嵌套展开）
+- 计数与可见集合与 107–124 轮完全一致（41/44），无新增顶楼提问者；3 条隐藏评论未读到内容，不猜测。
+- 热线均无新回话：Nora Malibiran（嵌套仍“查看1条回复”，仅 Bertie 的回复，Nora 本人未回）；Cutcat Leeyahoo（两条线程嵌套各“查看1条回复”，Cutcat 本人未回）；Princess Amore Otuiqram（嵌套“查看2条回复”，Bertie 两条回复都在，Princess 本人未回）；Elmalyn / Zhakie / Lesner / Ako（Bertie 回复都在，对方均未回）；Adelaida（Bertie 回复在，对方未回）。
+- 其余：Michelle Ducay Dumagsa“您花了多少钱，女士？”（3 周前，嵌套已有 1 条回复，非未回提问者，不碰）；Nancy Amor / Daisy Tandang Telebrico / Loisa Marie（均已有回复）、رينا منخفض（楼主已回“120k”）、Gazinie Gazzera“kosmed?”（锚定特定诊所倾向）、AshleyHeart Rojas 只写“KOSMED”、Dhel De Guzman“更新他们。”（3 天前，催更类）、Erika Orofino“Part 2”（催更）、其余均为朋友祝贺，均不碰。
+- 本轮无新提问者、无热线新回话，故无草稿进入 E07、无评论发出。
+
+### 复查 Rus Recently Reel 评论区（可见 8/25，未全量）
+- 评论按钮显示 47 条；“查看更多评论”第二批起仍加载失效（与 106–124 轮相同，页面渲染问题，非限流信号），仅读到“最相关”前 8 条：Mika Heart（催更）、Hazel S. Magbanua（术后 12 天）、She Lha（问终身，已有 3 条回复）、Joyce Ann Acob - Cueto（祝贺）、Bubbles-Zoe C. Acosta（问麻醉，已有回复）、Chezcka Elize Tolentino（空评论）、Choco Na Gatas“HM”（第 2 轮 Bertie 已回，嵌套仍“查看1条回复”）、Joyce（祝贺）。可见部分无新增未回提问者；剩余 17 条未加载成，按此前全量核查结论为准，本轮未在该 Reel 发评。
+
+### 本轮结果
+- 发出并核验成功：0 条（无新符合标准目标、无热线新回话；不重复评、不连评第二人）。
+- 合格客资：0。热线待回：Nora、Cutcat、Lily、Leanne、Elmalyn / Princess / Adelaida / Zhakie / Lesner / Ako（旧，均待对方回话）。
+- 异常：无 429、无 226/344，登录全程正常，隧道本轮稳定。群组评论通道已知系统性受限，本轮未试群组。
+- 脚本：~/workspace/fb-ip/hunt-p35-20261129-1924-stage1.py（开号+身份）、stage2.py（通知）、stage3.py（4 组搜索）、stage4.py（Mommy 顶楼全量+嵌套复核）、stage4r.py（Rus 复查）、stage7.py（关号核验）；结果：~/workspace/fb-ip/hunt-p35-20261129-1924-stage*.json（注：stage4.py 的 OUT 文件名为 hunt-p35-20261129-1924-stage4c.json）。
+- 收尾：profile 35 已 close（本轮自开自关，收尾 opened() 核验 35 已不在；32、44、65、108 号其他轮次窗口未动）。
+
+## 2026-11-29 20:24–20:31 猎手轮（第一百二十六轮）—— 无新目标，0 条发出
+
+- 开局：窗口内（20:24）。health OK（agent v15，一次通过）；开局 profile 35 未开（was_open=False），本轮自行 open（debugging 127.0.0.1:50620）、轮末 close（已核验关闭；收尾 opened() 仅剩 32、44、65、108 号其他轮次窗口，未动）。
+- 身份核验：通过。首页发帖框署名 Bertie Harmony，profile.php?id=61591041951030。
+- 通知：无本号帖子下真人评论待回。新增推荐好友 Stephen Brownlee（1 小时前，非好友请求，未处理）。其余与 107–125 轮一致：4 天前陌生设备登录提醒与“有人尝试登录、已阻止”各 1 条、快拍自动保存提示（6 天前）、Dr. Qin Hao Eye Rejuvenation 6 天前回复了 Bertie 的评论。均无需处理。
+- 搜索：rhinoplasty、nose job、rhinoplasty philippines、rhinoplasty before after，共 4 组。筛掉：Isabel Luche（术后 7 个月展示）、One Nadela Medical Group（诊所，2023 年术后 7 天）、Dr. Oğuzhan Oğuz（医生主页）；Carl Truesdale（医生）、Hooked On The Look（术后故事）、Clara V Clinic（诊所，术后 1 个月）；Rhinoplasty Research Group / REVISION RHINOPLASTY PHILIPPINES / Rhinoplasty in Greece 等群组（不加群、不碰）、Dr.Bu Nose / Nose Reshaping / Affordable Rhinoplasty / Magallona Plastic Surgery Clinic / Dr. Jewel Pagcu（医生/诊所主页/广告）、Jaz Vasquez（医生推广）、Fin Hogar（术后 1 个月）；Rhinoplasty Doc Ruthlyn Babies 等群组（不加群、不碰）、Ervin Dyrmishi M.D / Doctor's Harry Lou（医生主页）、Alaa Lolo（分享陈博士前后对比案例，同行内容）、Rhinoplasty / African American Rhinoplasty（公共主页）。搜索未找到新的符合标准公开真人求助帖。
+
+### 复查 Mommy Ansel Reel 评论区（41/44“最相关”全量 + 嵌套展开）
+- 计数与可见集合与 107–125 轮完全一致（41/44），无新增顶楼提问者；3 条隐藏评论未读到内容，不猜测。
+- 热线均无新回话：Nora Malibiran（嵌套仍“查看1条回复”，仅 Bertie 的回复，Nora 本人未回）；Cutcat Leeyahoo（两条线程嵌套各“查看1条回复”，Cutcat 本人未回；Bertie 4 天前给她的顶楼回复仍在）；Princess Amore Otuiqram（嵌套“查看2条回复”，Bertie 两条回复都在，Princess 本人未回）；Elmalyn / Zhakie / Lesner / Ako（Bertie 回复都在，对方均未回）；Adelaida（Bertie 回复在，对方未回）。
+- 其余：Michelle Ducay Dumagsa“您花了多少钱，女士？”（3 周前，嵌套已有 1 条回复，非未回提问者，不碰）；Nancy Amor / Daisy Tandang Telebrico / Loisa Marie（均已有回复）、رينا منخفض（楼主已回“120k”）、Gazinie Gazzera“kosmed?”（锚定特定诊所倾向）、AshleyHeart Rojas 只写“KOSMED”、Dhel De Guzman“更新他们。”（3 天前，催更类）、Erika Orofino“Part 2”（催更）、其余均为朋友祝贺，均不碰。
+- 本轮无新提问者、无热线新回话，故无草稿进入 E07、无评论发出。
+
+### 复查 Rus Recently Reel 评论区（可见 8/25，未全量）
+- 评论按钮显示 47 条；“查看更多评论”第二批起仍加载失效（与 106–125 轮相同，页面渲染问题，非限流信号），仅读到“最相关”前 8 条：Mika Heart（催更）、Hazel S. Magbanua（术后 12 天）、She Lha（问终身，已有 3 条回复）、Joyce Ann Acob - Cueto（祝贺）、Bubbles-Zoe C. Acosta（问麻醉，已有回复）、Chezcka Elize Tolentino（空评论）、Choco Na Gatas“HM”（第 2 轮 Bertie 已回，嵌套仍“查看1条回复”）、Joyce（祝贺）。可见部分无新增未回提问者；剩余 17 条未加载成，按此前全量核查结论为准，本轮未在该 Reel 发评。
+
+### 本轮结果
+- 发出并核验成功：0 条（无新符合标准目标、无热线新回话；不重复评、不连评第二人）。
+- 合格客资：0。热线待回：Nora、Cutcat、Lily、Leanne、Elmalyn / Princess / Adelaida / Zhakie / Lesner / Ako（旧，均待对方回话）。
+- 异常：无 429、无 226/344，登录全程正常，隧道本轮稳定。群组评论通道已知系统性受限，本轮未试群组。
+- 脚本：~/workspace/fb-ip/hunt-p35-20261129-2024-stage1.py（开号+身份）、stage2.py（通知）、stage3.py（4 组搜索）、stage4.py（Mommy 顶楼全量+嵌套复核）、stage4r.py（Rus 复查）、stage7.py（关号核验）；结果：~/workspace/fb-ip/hunt-p35-20261129-2024-stage*.json（注：stage4.py 的 OUT 文件名为 hunt-p35-20261129-2024-stage4c.json）。
+- 收尾：profile 35 已 close（本轮自开自关，收尾 opened() 核验 35 已不在；32、44、65、108 号其他轮次窗口未动）。
