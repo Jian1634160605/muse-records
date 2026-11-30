@@ -1,0 +1,22 @@
+{
+  "round": 100,
+  "ts": "2026-11-28 16:49:27 UTC",
+  "steps": {
+    "health": {
+      "ok": false,
+      "err": "调用 GET /health 失败（curl 18）：curl: (18) transfer closed with 55 bytes remaining to read\n"
+    },
+    "url": {
+      "ok": true,
+      "r": "https://www.instagram.com/"
+    },
+    "title": {
+      "ok": false,
+      "err": "调用 POST /eval 失败（curl 52）：curl: (52) Empty reply from server\n"
+    },
+    "body_snippet": {
+      "ok": false,
+      "err": "调用 POST /eval 失败（curl 52）：curl: (52) Empty reply from server\n"
+    }
+  }
+}

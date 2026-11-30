@@ -1,0 +1,100 @@
+{
+  "round": 117,
+  "stage": 7,
+  "opened_before": {
+    "ok": true,
+    "opened": [
+      {
+        "profile_id": 5,
+        "debugging_address": "127.0.0.1:25590",
+        "pid": 8976,
+        "open_time": "2026-11-28 22:32:31"
+      },
+      {
+        "profile_id": 32,
+        "debugging_address": "127.0.0.1:55206",
+        "pid": 17956,
+        "open_time": "2026-11-28 19:13:35"
+      },
+      {
+        "profile_id": 35,
+        "debugging_address": "127.0.0.1:1221",
+        "pid": 35248,
+        "open_time": "2026-11-28 22:25:59"
+      },
+      {
+        "profile_id": 44,
+        "debugging_address": "127.0.0.1:33572",
+        "pid": 32884,
+        "open_time": "2026-11-28 22:22:06"
+      },
+      {
+        "profile_id": 65,
+        "debugging_address": "127.0.0.1:18143",
+        "pid": 42448,
+        "open_time": "2026-11-28 22:22:52"
+      },
+      {
+        "profile_id": 67,
+        "debugging_address": "127.0.0.1:34106",
+        "pid": 36700,
+        "open_time": "2026-11-28 22:22:24"
+      },
+      {
+        "profile_id": 108,
+        "debugging_address": "127.0.0.1:44430",
+        "pid": 44796,
+        "open_time": "2026-11-28 22:31:02"
+      }
+    ],
+    "total": 7
+  },
+  "close": {
+    "ok": true,
+    "profile_id": 35,
+    "closed": true
+  },
+  "opened_after": {
+    "ok": true,
+    "opened": [
+      {
+        "profile_id": 5,
+        "debugging_address": "127.0.0.1:25590",
+        "pid": 8976,
+        "open_time": "2026-11-28 22:32:31"
+      },
+      {
+        "profile_id": 32,
+        "debugging_address": "127.0.0.1:55206",
+        "pid": 17956,
+        "open_time": "2026-11-28 19:13:35"
+      },
+      {
+        "profile_id": 44,
+        "debugging_address": "127.0.0.1:33572",
+        "pid": 32884,
+        "open_time": "2026-11-28 22:22:06"
+      },
+      {
+        "profile_id": 65,
+        "debugging_address": "127.0.0.1:18143",
+        "pid": 42448,
+        "open_time": "2026-11-28 22:22:52"
+      },
+      {
+        "profile_id": 67,
+        "debugging_address": "127.0.0.1:34106",
+        "pid": 36700,
+        "open_time": "2026-11-28 22:22:24"
+      },
+      {
+        "profile_id": 108,
+        "debugging_address": "127.0.0.1:44430",
+        "pid": 44796,
+        "open_time": "2026-11-28 22:31:02"
+      }
+    ],
+    "total": 6
+  },
+  "is_open_after": false
+}

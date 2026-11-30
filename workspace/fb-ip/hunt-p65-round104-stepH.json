@@ -1,0 +1,37 @@
+{
+  "round": 104,
+  "ts": "2026-11-28 20:46:23 UTC",
+  "steps": {
+    "opened_final": {
+      "ok": true,
+      "r": {
+        "ok": true,
+        "opened": [
+          {
+            "profile_id": 32,
+            "debugging_address": "127.0.0.1:22130",
+            "pid": 27216,
+            "open_time": "2026-11-29 00:19:55"
+          },
+          {
+            "profile_id": 65,
+            "debugging_address": "127.0.0.1:38067",
+            "pid": 31276,
+            "open_time": "2026-11-28 23:46:07"
+          },
+          {
+            "profile_id": 108,
+            "debugging_address": "127.0.0.1:44430",
+            "pid": 44796,
+            "open_time": "2026-11-28 22:31:02"
+          }
+        ],
+        "total": 3
+      }
+    },
+    "is_open_65_final": {
+      "ok": true,
+      "r": "True"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+ "ts": "2026-11-28 13:38:55 UTC",
+ "steps": {
+  "close44": {
+   "ok": true,
+   "r": {
+    "ok": true,
+    "profile_id": 44,
+    "closed": true
+   }
+  },
+  "opened_after": {
+   "ok": true,
+   "r": {
+    "ok": true,
+    "opened": [
+     {
+      "profile_id": 5,
+      "debugging_address": "127.0.0.1:2031",
+      "pid": 42256,
+      "open_time": "2026-11-28 21:37:04"
+     },
+     {
+      "profile_id": 32,
+      "debugging_address": "127.0.0.1:55206",
+      "pid": 17956,
+      "open_time": "2026-11-28 19:13:35"
+     }
+    ],
+    "total": 2
+   }
+  },
+  "opened_after_20s": {
+   "ok": true,
+   "r": {
+    "ok": true,
+    "opened": [
+     {
+      "profile_id": 5,
+      "debugging_address": "127.0.0.1:2031",
+      "pid": 42256,
+      "open_time": "2026-11-28 21:37:04"
+     },
+     {
+      "profile_id": 32,
+      "debugging_address": "127.0.0.1:55206",
+      "pid": 17956,
+      "open_time": "2026-11-28 19:13:35"
+     }
+    ],
+    "total": 2
+   }
+  },
+  "is_open_after": {
+   "ok": true,
+   "r": false
+  }
+ }
+}

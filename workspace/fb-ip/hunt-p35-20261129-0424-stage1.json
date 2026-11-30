@@ -1,0 +1,37 @@
+{
+  "round": 123,
+  "stage": 1,
+  "health": {
+    "ok": true,
+    "agent": "ixbrowser-agent",
+    "version": 15
+  },
+  "was_open": false,
+  "open": {
+    "ok": true,
+    "profile_id": 35,
+    "debugging_address": "127.0.0.1:51038"
+  },
+  "check": {
+    "ok": true,
+    "profile_id": 35,
+    "title": "Facebook",
+    "url": "https://www.facebook.com/",
+    "account_name": null,
+    "name_source": null,
+    "page_text_sample": " \n首页\n创建帖子\nBertie Harmony，分享你的新鲜事吧！\n创建快拍\n分享照片、视频或文字\n动态帖子\n在线状态指示标\n在线\nKelly Gowland\n2026年10月25日周日09:35\n10月25日\n \n·\n3\n2\n赞助内容\n开始投放 TikTok 广告！\ngetstarted.tiktok.com\nHG Sports App",
+    "screenshot": "shots/profile_35.png",
+    "debugging_address": "127.0.0.1:51038"
+  },
+  "identity": {
+    "title": "Facebook",
+    "links": [
+      "https://www.facebook.com/profile.php?id=61591041951030",
+      "https://www.facebook.com/profile.php?id=61591041951030",
+      "https://www.facebook.com/profile.php?id=100092618667742&__cft__[0]=AZiobXfNSMLTB1LA7B5RjQvr2PN80BLBbCHq-zFAqTVheYL49R0bMsfe9Gt3WqyGBzpUUhkgdkLANrcse55mq-eZ9cCF5rHWFtg-QVMx--YVOpAOs7GYRtammzYiDW5mEWvLlorNXbhtnyjNrekbMHWJSxrTIIsdQHsO4gOdQllP65IQwilXNeFw5rsh0Bk&__tn__=%3C%3C%2CP-R",
+      "https://www.facebook.com/profile.php?id=100092618667742&__cft__[0]=AZiobXfNSMLTB1LA7B5RjQvr2PN80BLBbCHq-zFAqTVheYL49R0bMsfe9Gt3WqyGBzpUUhkgdkLANrcse55mq-eZ9cCF5rHWFtg-QVMx--YVOpAOs7GYRtammzYiDW5mEWvLlorNXbhtnyjNrekbMHWJSxrTIIsdQHsO4gOdQllP65IQwilXNeFw5rsh0Bk&__tn__=-UC%2CP-R"
+    ],
+    "composer": [],
+    "snippet": " \n首页\n创建帖子\nBertie Harmony，分享你的新鲜事吧！\n创建快拍\n分享照片、视频或文字\n动态帖子\n在线状态指示标\n在线\nKelly Gowland\n2026年10月25日周日09:35\n10月25日\n \n·\n3\n2\n赞助内容\nHG Sports App\n⚡ 告别连线失败！一键直通高速网络\ndownloadnth.com"
+  }
+}

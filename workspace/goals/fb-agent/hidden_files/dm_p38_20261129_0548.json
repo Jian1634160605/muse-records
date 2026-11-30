@@ -1,0 +1,181 @@
+{
+  "profile": 38,
+  "steps": {
+    "health": {
+      "ok": true,
+      "try": 1,
+      "data": {
+        "ok": true,
+        "agent": "ixbrowser-agent",
+        "version": 15
+      }
+    },
+    "open": {
+      "ok": true,
+      "try": 1,
+      "data": {
+        "ok": true,
+        "profile_id": 38,
+        "debugging_address": "127.0.0.1:24816"
+      }
+    },
+    "check": {
+      "ok": true,
+      "try": 1,
+      "data": {
+        "ok": true,
+        "profile_id": 38,
+        "title": "Facebook",
+        "url": "https://www.facebook.com/",
+        "account_name": "Oe",
+        "name_source": "composer",
+        "page_text_sample": null,
+        "screenshot": null,
+        "debugging_address": "127.0.0.1:24816"
+      }
+    },
+    "goto_home": {
+      "ok": true,
+      "try": 1,
+      "data": {
+        "ok": true,
+        "title": "Facebook",
+        "url": "https://www.facebook.com/",
+        "profile_id": 38
+      }
+    },
+    "home_text": {
+      "ok": true,
+      "try": 1,
+      "data": " \nHome\nCreate a post\nWhat's on your mind, Oe?\nStories\nCreate story\nCzx Sayyed\nAbdullah AL Mamun\nBoima F Kiazolu\nMOURKUAU FAME\nChris B Whamah\nBIQ ALAN\nYøung Shøw\nBol Nqor Bol\nManyuon Dhal Anyuat Jok\nBøy Åløñé\nFeed posts\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nYñ Kha Lid\ne͏\nt͏\nd͏\np͏\ns͏\nS͏\no͏\nn͏\nr͏\no͏\nf͏\na͏\n0͏\nu͏\nh͏\n2͏\n1͏\ni͏\n9͏\n1͏\n0͏\nc͏\n9͏\n3͏\n0͏\nf͏\ni͏\ng͏\n0͏\n9͏\n0͏\nh͏\n7͏\n0͏\n4͏\nu͏\nc͏\ni͏\ng͏\n1͏\nf͏\ni͏\n1͏\ni͏\n3͏\nu͏\n1͏\n4͏\n0͏\n6͏\nh͏\nt͏\ng͏\nt͏\n0͏\n6͏\n8͏\n3͏\n1͏\n7͏\n \n·\nBest WhatsApp Group\nStill adding \n Members\n30\n15\n1\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nReels\nReels\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\n﻿People you may know\nGarang Twin Akot\nAdd friend\nAlisto Kenyi\nFollowed by 816\nAdd friend\nDeng Achol Gout\nFollowed by 3K\nAdd friend\nBloods Keat Madeng Nyayoaka\nFollowed by 5.4K\nAdd friend\nJustin Øtf\nFollowed by 2.7K\nAdd friend\nStephen Lat Pur Lam\nAdd friend\nDrip Vøi\nFollowed by 1.6K\nAdd friend\nSee all\nFacebook\nFacebook\nFacebook\nF"
+    },
+    "goto_notif": {
+      "ok": true,
+      "try": 1,
+      "data": {
+        "ok": true,
+        "title": "Notifications | Facebook",
+        "url": "https://www.facebook.com/notifications",
+        "profile_id": 38
+      }
+    },
+    "notif_text": {
+      "ok": true,
+      "try": 1,
+      "data": " \nNotifications\nAll\nUnread\nToday\nUnread\nRhinoplasty in Turkey - real...: \"Good evening \n I'm looking for and I'm still looking for a surgeon who knows how to make fine…\"\n10h\nUnread\nDA Will mentioned you and other followers in a comment.\n9h\nUnread\nDA Will mentioned you and other followers in a comment.\n9h\nUnread\nBWØII WA ÇITY mentioned you and other followers in a comment.\n2h\nUnread\nSV SAVVANY mentioned you and other followers in his comments.\n13h\nUnread\nDidi Nyamut mentioned you and other followers in a comment.\n13h\nUnread\nBlaq Nera mentioned you and other followers in a comment.\n2h\nEarlier\nUnread\nAbdullah Al Montahin added a post: \"কিছু স্মৃতি সময়ের সাথে ঝাপসা হয় না, বরং আরও বেশি…\"\n1d\nUnread\nKabineh M Sheriff mentioned you and other followers in a comment.\n1d\nSee previous notifications"
+    },
+    "goto_friends": {
+      "ok": true,
+      "try": 1,
+      "data": {
+        "ok": true,
+        "title": "Friend requests | Facebook",
+        "url": "https://www.facebook.com/friends/requests",
+        "profile_id": 38
+      }
+    },
+    "friends_text": {
+      "ok": true,
+      "try": 1,
+      "data": " \nFriends\nFriend requests\n1 Friend request\nView sent requests\nAndrea Nadel\n31w\nConfirm\nDelete\nSelect people's names to preview their profile."
+    },
+    "goto_messages": {
+      "ok": true,
+      "try": 1,
+      "data": {
+        "ok": true,
+        "title": "Messenger | Facebook",
+        "url": "https://www.facebook.com/messages/",
+        "profile_id": 38
+      }
+    },
+    "msg_text": {
+      "ok": true,
+      "try": 1,
+      "data": " \nMessenger\nSkip to main content\nSkip to messages\nSkip to compose\nChats\nAll\nUnread\nGroups\nCommunities\nMore\nHuda Hammad\nMessages and calls are secured with end-to-end encryption.\n \n·\n9w\nObaydullah\nMessages and calls are secured with end-to-end encryption.\n \n·\n31w\nNo chats selected\nMessenger. Press Shift and question mark for keyboard shortcuts."
+    },
+    "msg_links": {
+      "ok": true,
+      "try": 1,
+      "data": "[\"/messages/t/ | Chats\",\"/messages/new/ | New message\",\"/messages/e2ee/t/1638182934314877/ | Huda Hammad\\nMessages and calls are secured with end-to-end encryption.\\n \\n·\\n9w\",\"/messages/e2ee/t/933877332971096/ | Obaydullah\\nMessages and calls are secured with end-to-end encryption.\\n \\n·\\n31w\"]"
+    },
+    "msg_unread": {
+      "ok": true,
+      "try": 1,
+      "data": "{\"badge\":null,\"unread_links\":0}"
+    },
+    "goto_huda": {
+      "ok": true,
+      "try": 1,
+      "data": {
+        "ok": true,
+        "title": "Messenger | Facebook",
+        "url": "https://www.facebook.com/messages/e2ee/t/1638182934314877/",
+        "profile_id": 38
+      }
+    },
+    "huda_text": {
+      "ok": true,
+      "try": 1,
+      "data": " \nMessenger\nSkip to main content\nSkip to messages\nSkip to compose\nChats\nAll\nUnread\nGroups\nCommunities\nMore\nHuda Hammad\nMessages and calls are secured with end-to-end encryption.\n \n·\n9w\nObaydullah\nMessages and calls are secured with end-to-end encryption.\n \n·\n31w\nConversation with Huda Hammad\nHuda Hammad\nActive 8h ago\nMessages\nHuda Hammad\n﻿Messages and calls are secured with end-to-end encryption. Only people in this chat can read, listen to, or share them. Learn more\nEnter, Conversation details\nCompose\nWrite to Huda Hammad\n\n\n\n\nAa\nLoading messages"
+    },
+    "close": {
+      "ok": true,
+      "try": 1,
+      "data": {
+        "ok": true,
+        "profile_id": 38,
+        "closed": true
+      }
+    }
+  },
+  "was_open": false,
+  "check": {
+    "ok": true,
+    "profile_id": 38,
+    "title": "Facebook",
+    "url": "https://www.facebook.com/",
+    "account_name": "Oe",
+    "name_source": "composer",
+    "page_text_sample": null,
+    "screenshot": null,
+    "debugging_address": "127.0.0.1:24816"
+  },
+  "home_text": " \nHome\nCreate a post\nWhat's on your mind, Oe?\nStories\nCreate story\nCzx Sayyed\nAbdullah AL Mamun\nBoima F Kiazolu\nMOURKUAU FAME\nChris B Whamah\nBIQ ALAN\nYøung Shøw\nBol Nqor Bol\nManyuon Dhal Anyuat Jok\nBøy Åløñé\nFeed posts\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nYñ Kha Lid\ne͏\nt͏\nd͏\np͏\ns͏\nS͏\no͏\nn͏\nr͏\no͏\nf͏\na͏\n0͏\nu͏\nh͏\n2͏\n1͏\ni͏\n9͏\n1͏\n0͏\nc͏\n9͏\n3͏\n0͏\nf͏\ni͏\ng͏\n0͏\n9͏\n0͏\nh͏\n7͏\n0͏\n4͏\nu͏\nc͏\ni͏\ng͏\n1͏\nf͏\ni͏\n1͏\ni͏\n3͏\nu͏\n1͏\n4͏\n0͏\n6͏\nh͏\nt͏\ng͏\nt͏\n0͏\n6͏\n8͏\n3͏\n1͏\n7͏\n \n·\nBest WhatsApp Group\nStill adding \n Members\n30\n15\n1\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nReels\nReels\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\n﻿People you may know\nGarang Twin Akot\nAdd friend\nAlisto Kenyi\nFollowed by 816\nAdd friend\nDeng Achol Gout\nFollowed by 3K\nAdd friend\nBloods Keat Madeng Nyayoaka\nFollowed by 5.4K\nAdd friend\nJustin Øtf\nFollowed by 2.7K\nAdd friend\nStephen Lat Pur Lam\nAdd friend\nDrip Vøi\nFollowed by 1.6K\nAdd friend\nSee all\nFacebook\nFacebook\nFacebook\nF",
+  "notif_text": " \nNotifications\nAll\nUnread\nToday\nUnread\nRhinoplasty in Turkey - real...: \"Good evening \n I'm looking for and I'm still looking for a surgeon who knows how to make fine…\"\n10h\nUnread\nDA Will mentioned you and other followers in a comment.\n9h\nUnread\nDA Will mentioned you and other followers in a comment.\n9h\nUnread\nBWØII WA ÇITY mentioned you and other followers in a comment.\n2h\nUnread\nSV SAVVANY mentioned you and other followers in his comments.\n13h\nUnread\nDidi Nyamut mentioned you and other followers in a comment.\n13h\nUnread\nBlaq Nera mentioned you and other followers in a comment.\n2h\nEarlier\nUnread\nAbdullah Al Montahin added a post: \"কিছু স্মৃতি সময়ের সাথে ঝাপসা হয় না, বরং আরও বেশি…\"\n1d\nUnread\nKabineh M Sheriff mentioned you and other followers in a comment.\n1d\nSee previous notifications",
+  "friends_text": " \nFriends\nFriend requests\n1 Friend request\nView sent requests\nAndrea Nadel\n31w\nConfirm\nDelete\nSelect people's names to preview their profile.",
+  "msg_text": " \nMessenger\nSkip to main content\nSkip to messages\nSkip to compose\nChats\nAll\nUnread\nGroups\nCommunities\nMore\nHuda Hammad\nMessages and calls are secured with end-to-end encryption.\n \n·\n9w\nObaydullah\nMessages and calls are secured with end-to-end encryption.\n \n·\n31w\nNo chats selected\nMessenger. Press Shift and question mark for keyboard shortcuts.",
+  "msg_links": "[\"/messages/t/ | Chats\",\"/messages/new/ | New message\",\"/messages/e2ee/t/1638182934314877/ | Huda Hammad\\nMessages and calls are secured with end-to-end encryption.\\n \\n·\\n9w\",\"/messages/e2ee/t/933877332971096/ | Obaydullah\\nMessages and calls are secured with end-to-end encryption.\\n \\n·\\n31w\"]",
+  "msg_unread": "{\"badge\":null,\"unread_links\":0}",
+  "huda_text": " \nMessenger\nSkip to main content\nSkip to messages\nSkip to compose\nChats\nAll\nUnread\nGroups\nCommunities\nMore\nHuda Hammad\nMessages and calls are secured with end-to-end encryption.\n \n·\n9w\nObaydullah\nMessages and calls are secured with end-to-end encryption.\n \n·\n31w\nConversation with Huda Hammad\nHuda Hammad\nActive 8h ago\nMessages\nHuda Hammad\n﻿Messages and calls are secured with end-to-end encryption. Only people in this chat can read, listen to, or share them. Learn more\nEnter, Conversation details\nCompose\nWrite to Huda Hammad\n\n\n\n\nAa\nLoading messages",
+  "opened_after": {
+    "ok": true,
+    "opened": [
+      {
+        "profile_id": 32,
+        "debugging_address": "127.0.0.1:22130",
+        "pid": 27216,
+        "open_time": "2026-11-29 00:19:55"
+      },
+      {
+        "profile_id": 65,
+        "debugging_address": "127.0.0.1:38067",
+        "pid": 31276,
+        "open_time": "2026-11-28 23:46:07"
+      },
+      {
+        "profile_id": 67,
+        "debugging_address": "127.0.0.1:55554",
+        "pid": 42172,
+        "open_time": "2026-11-29 05:51:06"
+      },
+      {
+        "profile_id": 108,
+        "debugging_address": "127.0.0.1:44430",
+        "pid": 44796,
+        "open_time": "2026-11-28 22:31:02"
+      }
+    ],
+    "total": 4
+  }
+}

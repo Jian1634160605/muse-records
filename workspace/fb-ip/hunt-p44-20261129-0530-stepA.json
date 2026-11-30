@@ -1,0 +1,55 @@
+{
+  "round": "2026-11-29 05:30",
+  "ts": "2026-11-28 21:27:24 UTC",
+  "steps": {
+    "health": {
+      "ok": true,
+      "r": {
+        "ok": true,
+        "agent": "ixbrowser-agent",
+        "version": 15
+      }
+    },
+    "opened": {
+      "ok": true,
+      "r": {
+        "ok": true,
+        "opened": [
+          {
+            "profile_id": 32,
+            "debugging_address": "127.0.0.1:22130",
+            "pid": 27216,
+            "open_time": "2026-11-29 00:19:55"
+          },
+          {
+            "profile_id": 35,
+            "debugging_address": "127.0.0.1:43658",
+            "pid": 22512,
+            "open_time": "2026-11-29 05:25:37"
+          },
+          {
+            "profile_id": 65,
+            "debugging_address": "127.0.0.1:38067",
+            "pid": 31276,
+            "open_time": "2026-11-28 23:46:07"
+          },
+          {
+            "profile_id": 108,
+            "debugging_address": "127.0.0.1:44430",
+            "pid": 44796,
+            "open_time": "2026-11-28 22:31:02"
+          }
+        ],
+        "total": 4
+      }
+    },
+    "open44_attempts": [
+      {
+        "n": 1,
+        "result": "OK",
+        "r": "{'ok': True, 'profile_id': 44, 'debugging_address': '127.0.0.1:1341'}"
+      }
+    ]
+  },
+  "was_open": false
+}

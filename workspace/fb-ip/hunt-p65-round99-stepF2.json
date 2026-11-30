@@ -1,0 +1,31 @@
+{
+  "round": 99,
+  "ts": "2026-11-28 15:45:50 UTC",
+  "steps": {
+    "goto_notifications": {
+      "ok": true,
+      "r": {
+        "ok": true,
+        "title": "Instagram",
+        "url": "https://www.instagram.com/notifications/",
+        "profile_id": 65
+      }
+    },
+    "notifications_text": {
+      "ok": false,
+      "err": "POST /eval 失败：操作失败：Error: TypeError: Cannot read properties of null (reading 'innerText')\n    at eval (eval at evaluate (:370:30), <anonymous>:1:21)\n    at UtilityScript.evaluate (<anonymous>:377:18)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    },
+    "reel_Df6VpLAMU0y_retry": {
+      "ok": true,
+      "r": "gaga5456\nAI-generated profile\nOriginal audio\ngaga5456\n \n1w\nPost-op taping, day by day — the small steps after rhinoplasty matter as much as the surgery itself. What would you ask before your nose surgery?\n\nMusic: NO LIMITS PHONK — https://www.youtube.com/@nolimits_phonk\ngaga5456\n \n1w\nUsually the tape stays on for about a week after surgery, then Dr. Qin Hao checks the swelling and decides what comes next — it varies a little from nose to nose. As for cost, there's no one-size price since the bridge, tip, and what you'd like changed all shape the plan. Would you want a subtle refinement, or a more defined change?\nReply\ngaga5456\n \n1w\nCurious about rhinoplasty? Tap the WhatsApp link in my bio — happy to answer your questions.\nReply\nsarahcook6809\n \n1w\nJust had my nose done elsewhere and I'm not happy with it. Can you fix a revision? How much would it cost?\nReply\nView all 1 replies\n5\nNovember 18\n"
+    },
+    "reel_DfLlOOsrk": {
+      "ok": true,
+      "r": "gaga5456\nAI-generated profile\nOriginal audio\ngaga5456\n \ngaga5456\n \n1w\nCurious about rhinoplasty? Tap the WhatsApp link in my bio — happy to answer your questions.\nReply\n1\n7 days ago\n"
+    },
+    "reel_Df96NLVMX8g": {
+      "ok": true,
+      "r": "gaga5456\nAI-generated profile\nOriginal audio\ngaga5456\n \ngaga5456\n \n1w\nCurious about rhinoplasty? Tap the WhatsApp link in my bio — happy to answer your questions.\nReply\n1\nNovember 20\n"
+    }
+  }
+}

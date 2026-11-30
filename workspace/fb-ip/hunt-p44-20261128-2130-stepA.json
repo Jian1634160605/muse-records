@@ -1,0 +1,60 @@
+{
+ "ts": "2026-11-28 13:27:06 UTC",
+ "health": {
+  "ok": true,
+  "r": {
+   "ok": true,
+   "agent": "ixbrowser-agent",
+   "version": 15
+  }
+ },
+ "opened": {
+  "ok": true,
+  "r": {
+   "ok": true,
+   "opened": [
+    {
+     "profile_id": 32,
+     "debugging_address": "127.0.0.1:55206",
+     "pid": 17956,
+     "open_time": "2026-11-28 19:13:35"
+    },
+    {
+     "profile_id": 35,
+     "debugging_address": "127.0.0.1:31566",
+     "pid": 13752,
+     "open_time": "2026-11-28 21:25:21"
+    },
+    {
+     "profile_id": 67,
+     "debugging_address": "127.0.0.1:19524",
+     "pid": 18700,
+     "open_time": "2026-11-28 21:25:42"
+    }
+   ],
+   "total": 3
+  }
+ },
+ "was_open": false,
+ "open44": {
+  "ok": true,
+  "r": {
+   "ok": true,
+   "profile_id": 44,
+   "debugging_address": "127.0.0.1:24859"
+  }
+ },
+ "goto_profile": {
+  "ok": true,
+  "r": {
+   "ok": true,
+   "title": "Instagram",
+   "url": "https://www.instagram.com/sarahcook6809/",
+   "profile_id": 44
+  }
+ },
+ "identity_eval": {
+  "ok": true,
+  "r": "{\"h1\":null,\"h2\":\"sarahcook6809\",\"og\":\"Dr. Qin Hao (@sarahcook6809) • Instagram photos and videos\",\"title\":\"Instagram\",\"url\":\"https://www.instagram.com/sarahcook6809/\"}"
+ }
+}

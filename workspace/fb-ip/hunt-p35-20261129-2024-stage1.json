@@ -1,0 +1,37 @@
+{
+  "round": 126,
+  "stage": 1,
+  "health": {
+    "ok": true,
+    "agent": "ixbrowser-agent",
+    "version": 15
+  },
+  "was_open": false,
+  "open": {
+    "ok": true,
+    "profile_id": 35,
+    "debugging_address": "127.0.0.1:50620"
+  },
+  "check": {
+    "ok": true,
+    "profile_id": 35,
+    "title": "Facebook",
+    "url": "https://www.facebook.com/",
+    "account_name": null,
+    "name_source": null,
+    "page_text_sample": " \n首页\n创建帖子\nBertie Harmony，分享你的新鲜事吧！\n创建快拍\n分享照片、视频或文字\n动态帖子\nBertie Harmony\n2026年11月17日周二04:00\n11月17日04:00\n \n·\n分享对象： 公开\nYouthful look relies on tissue repositioning, not just pulling skin tight\n#DrQinHao #MedicalAesthetics #Facelift #FaceliftSurgery #AntiAging #FaceLifting #NaturalFaceli… 展开\n0:09 / 0:11\n",
+    "screenshot": "shots/profile_35.png",
+    "debugging_address": "127.0.0.1:50620"
+  },
+  "identity": {
+    "title": "Facebook",
+    "links": [
+      "https://www.facebook.com/profile.php?id=61591041951030",
+      "https://www.facebook.com/profile.php?id=61591041951030",
+      "https://www.facebook.com/profile.php?id=61591041951030&__cft__[0]=AZjKnjJ2e0DYqP0ksPm5skibP4pQ4aZfdje1H3X_Etdnc-AYxAIoGLrUqxU0OD2zSyi1QPOdO1MMi_AllVxG0XVbcEiiuVgyg8szHUFYi5cpf4QzAKFuc3KB-dNDYPsnJdGPCDuUNDNk7Ac_dcvbBq3usHZmqZ4ocTGDizvhUVH3-GPd0P6_YVJoMEDKcXhchmHnZLXsNUGxiA&__tn__=%3C%3C%2CP-R",
+      "https://www.facebook.com/profile.php?id=61591041951030&__cft__[0]=AZjKnjJ2e0DYqP0ksPm5skibP4pQ4aZfdje1H3X_Etdnc-AYxAIoGLrUqxU0OD2zSyi1QPOdO1MMi_AllVxG0XVbcEiiuVgyg8szHUFYi5cpf4QzAKFuc3KB-dNDYPsnJdGPCDuUNDNk7Ac_dcvbBq3usHZmqZ4ocTGDizvhUVH3-GPd0P6_YVJoMEDKcXhchmHnZLXsNUGxiA&__tn__=-UC%2CP-R"
+    ],
+    "composer": [],
+    "snippet": " \n首页\n创建帖子\nBertie Harmony，分享你的新鲜事吧！\n创建快拍\n分享照片、视频或文字\n动态帖子\nBertie Harmony\n2026年11月17日周二00:46\n11月17日00:46\n \n·\n分享对象： 公开\nSay goodbye to saggy face. Clear facial contour brings great temperament upgrade\n#DrQinHao #MedicalAesthetics #Facelift #FaceliftSurgery #AntiAging #FaceLifting #Natura… 展开\n0:03 / 0:11\n查看成效分析\n赞助内容\nHG Sports App\nVPN07 Dashboard\nvpn07.com"
+  }
+}

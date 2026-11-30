@@ -1,0 +1,18 @@
+{
+  "round": 102,
+  "ts": "2026-11-28 18:43:25 UTC",
+  "steps": {
+    "url": {
+      "ok": true,
+      "r": "https://www.instagram.com/direct/requests/"
+    },
+    "title": {
+      "ok": true,
+      "r": "Message Requests • Messages"
+    },
+    "body_snippet": {
+      "ok": true,
+      "r": "Message requests\nHidden Requests\nChats will appear here after you send or receive a message\nDelete all 0\nMessage requests\nThese messages are from people you've restricted or don't follow. They won't know you viewed their request until you allow them to message you."
+    }
+  }
+}

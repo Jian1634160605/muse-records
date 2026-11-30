@@ -1,0 +1,23 @@
+{
+  "round": 103,
+  "ts": "2026-11-28 19:44:02 UTC",
+  "steps": {
+    "goto_notif": {
+      "ok": true,
+      "r": {
+        "ok": true,
+        "title": "Instagram",
+        "url": "https://www.instagram.com/notifications/",
+        "profile_id": 65
+      }
+    },
+    "url": {
+      "ok": true,
+      "r": "https://www.instagram.com/notifications/"
+    },
+    "notif_text": {
+      "ok": true,
+      "r": "This month\nWe weren't able to confirm your age. If you still want to update your birthday, you can try again in... more Nov 13\nrezazes\n liked your reel. Nov 09\nrezazes\n liked your reel. Nov 08\nrezazes\n liked your reel. Nov 08\nrezazes\n liked your reel. Nov 08\nrezazes\n liked your reel. Nov 08\neleanore.meyer.58\n liked your reel. Nov 07\nYou're now using a Meta Account on Instagram. Nov 05\nEarlier\nMeta Accounts are coming to Instagram. You'll be updated to yours soon. Oct 18\nSuggested for you\nbehnaz__allahyari\nFollowing milad7r\nFollow\nhasanjafari1455\nhasan\nSuggested for you\nFollow\ndonya__ahmadloo\nFollowing milad7r\nFollow\nnaqme_navaie\nNaqme navaie\nFollowing milad7r\nFollow\nali.aydin743017\nali aydin\nSuggested for you\nFollow\neltemas2aa\nآرامش\nSuggested for you\nFollow\nzeynab.falahi1387\nzeynab\nFollowing milad7r\nFollow\ncrab.62872450\ncrab\nFollowing milad7r\nFollow\nim_ko_sa\nK_R\nSuggested for you\nFollow\nrasooldarooo\nrasool\nFollowing milad7r\nFollow\nzoghi.arash\nArash Zoghi\nSuggested for you\nFollow\nfatemehhosna2026\nfatemeh\nFollowing milad7r\nFollow\nmahadesehoseyni\nmahadese hoseyni\nSuggested for you\nFollow\narash_eftkhari\nArash💎\nSuggested for you\nFollow\nmasib.habibi\nmasib.h@\nSuggested for you\nFollow\nfaatosh_nail\nFateme_Abbasi\nSuggested for you\nFollow\nghas.emgholami\nghasem.gholam\nFollowing milad7r\nFollow\nvahid_solati\nvahid solatii\nSuggested for you\nFollow\nshamsrezai009\nشمس\nSuggested for you\nFollow\ngol.laylaaaa\nliyla\nFollowing milad7r\nFollow\nakram__maftahi\nakrammaftahi\nSuggested for you\nFollow\nfarza"
+    }
+  }
+}

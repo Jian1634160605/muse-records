@@ -2208,3 +2208,246 @@
 - **评论发出：0 条。** 无目标帖故无草稿、无 E07 打分（无草稿可打分）、无发帖动作，无客资。**不是执行失败，是搜索/通知两路均无符合目标标准的帖子。**
 - **收尾：** close(67) 返回 closed:true；随后 /opened 复核仅剩 p32，**67 已确认不在列表中**。
 - **下一步建议（留总管）：** 同 11-19/11-20 各轮建议：Ejje 号 FB 搜索连续多轮只返回术后/机构帖，猎手轮在 FB 搜索路线上基本空转，建议给 Ejje 加几个真实患者群再跑群组路线，或改巡已加群组 + 同行爆款帖评论区。
+
+## 2026-11-28 21:48 轮次 — 完成：0 条评论（无可评目标）；无撞号、无限流
+
+- **Agent 状态：** /health 正常（agent v15）；轮次中 1 次 eval 撞 curl 18（373 字节余量截断），重试 2 次后恢复；其余调用正常。无 429/226/344。
+- **占用检查：** 轮次开始时 /opened 只有 p32（19:13 开）、p38（21:49 开）、p65（21:43 开），**67 号未开、无占用**；open(67) 成功（调试口 127.0.0.1:55795）。全程 tabs 仅 1 个标签页，URL 始终跟随本轮导航，无其他进程抢浏览器，无撞号。
+- **身份核验：通过。** check(67) 返回 account_name 'Ejje'（name_source: composer），facebook.com 首页显示 "What's on your mind, Ejje?"；个人号 id 与前几轮一致（61581899105351）。
+- **通知：已读，无新增可回评论。**
+  - 新增好友请求（猎手轮不处理，留待 dm-p67 轮次筛查）：Manoelle Théodore（1h 前，1 个共同好友）、Aftab Khan（5d 前）、Houssenia Sarotra（5d 前）。
+  - Nayan Nayan 邀请加入公开群组 প্রেম করবা?（7h 前）——与医美无关，不处理。
+  - 好友推荐 Eddie Cecilia（18h 前）——仅推荐，无评论可回，不处理。
+  - 通知第二段续读为空；Nayan Nayan 评论本号 reel 的旧条（11-17 已评估，正文为空的纯表情/贴纸类）本轮未再出现，无新增可回评论。
+- **目标搜索：4 个关键词首屏均无可用目标（与 11-19/11-20 各轮一致）。**
+  - rhinoplasty：首条 Bryant Rabia（新加坡）医生推广 reel——"At first, she couldn't quite explain what she wanted to change…"，1.2K 赞、38 评论、18 分享，**同行医生号推广帖，不碰**；次条 345Plasticsurgery 诊所广告（"Ready to start your journey?…"），**同行/机构，不碰**。
+  - facelift：首条 AsiaOne Balestier Market "closes for a facelift"——建筑翻新，无关。
+  - nose job：首条 Alden Huang 术后分享帖——"From a nose that made me self-conscious to one that feels like me…"，378 赞、8 评论，**已术后，不碰**。
+  - deep plane facelift：首条 Rhinoplasty & Aesthetic Surgery by YKJ Medical Center 诊所帖——"1 month post-facelift"，**同行/机构 + 术后，不碰**。
+- **同行爆款评论区巡查（本轮新增尝试，未果）：** 两次尝试点开 Bryant Rabia reel 读 38 条评论找问价者——① 点卡片只重启了视频播放（0:00/0:10），未跳转；② 卡片内 aria-label 只有 "Video player"，无评论按钮可点。更深结果区只有 丽鸥医美整形医生集团 等诊所广告（"Send message"、"Learn More"），**同行/机构，不碰**。搜索页卡片无法直接打开帖子评论区，本轮不再硬闯。
+- **群组路线：未跑。** Ejje 未入土耳其隆鼻群（1151025859914944），11-19 轮次已评估该群无可评目标且 Jusa 评论曾两度被 Admin Assist 拦截，本轮不入群、不硬闯。
+- **评论发出：0 条。** 无目标帖故无草稿、无 E07 打分（无草稿可打分）、无发帖动作，无客资。**不是执行失败，是搜索/通知两路均无符合目标标准的帖子。**
+- **收尾：** close(67) 返回 closed:true；随后 /opened 复核仅剩 p32、p44，**67 已确认不在列表中**。
+- **下一步建议（留总管）：** 同 11-19/11-20 各轮建议：Ejje 号 FB 搜索连续多轮只返回医生/诊所推广帖与无关内容，猎手轮在 FB 搜索路线上基本空转，建议给 Ejje 加几个真实患者群再跑群组路线，或改巡已加群组 + 同行爆款帖评论区。另：搜索页帖子卡片点不开评论区，若要走同行评论区路线，需另找能打开帖子详情的入口（或由总管确认该路线是否值得继续投入）。
+
+## 2026-11-28 22:48 轮次 — 未完成：私信轮次正在占用 profile 67，主动停手（撞号）
+
+- **Agent 状态：** /health 正常（agent v15）；无 429/226/344。
+- **占用检查：** 轮次开始时 /opened 共 6 个 profile（p32 19:13 开、p38 22:49 开、p44 22:22 开、p65 22:22 开、p67 22:22 开、p108 22:31 开），**67 号自 22:22:24 已开着**（pid 36700，调试口 127.0.0.1:34106）——非本轮打开。
+- **撞号证据（决定停手的直接原因）：** tabs(67) 显示仅 1 个标签页，位于 Messenger E2EE 私信线程 `messages/e2ee/t/1152034797473582/`——另一轮次（极可能是 fb-dm-p67 私信轮次，22:22 左右启动）正在实时使用该浏览器。本轮在 tabs 读完后立即停手，**未做任何导航、未跑 check 之外的任何操作、未发任何评论**；脚本在 check 调用前被终止，未对私信轮次的浏览器造成干扰。
+- **身份核验：未完成。** 停手在核验之前（tabs 证据已足够判定占用），本轮未确认显示名/个人号 id。
+- **通知 / 目标搜索 / 评论：均未做。** 无草稿、无 E07 打分、无发帖动作，无客资。
+- **收尾：本轮未关闭 profile**——67 号属于正在使用的私信轮次，关掉会打断对方。
+- **结构性问题（11-17 四轮撞号的重演）：** 21:48 猎手轮次刚干净跑完（0 条评论、无撞号），22:22 私信轮次开号，22:48 猎手轮次即撞上——猎手与私信轮次的启动节拍仍在同一 profile 上重叠。建议总管：① 把 fb-hunt-p67 与 fb-dm-p67 的启动间隔拉到 45 分钟以上，或 ② 两轮共用同一轮次脚本串行跑，或 ③ 猎手轮开始前先查 /opened 与 tabs，确认无占用再动手（本轮已执行并确实探到了占用，探到的结果只能是停手）。
+
+## 2026-11-28 23:48 轮次 — 完成：0 条评论（无可评目标）；无撞号、无限流
+
+- **Agent 状态：** /health 正常（agent v15），全程调用无 curl 18/52 传输故障；无 429/226/344。
+- **占用检查：** 轮次开始时 /opened 只有 p65（23:46 开）、p108（22:31 开），**67 号未开、无占用**；open(67) 成功（调试口 127.0.0.1:44030）。全程 tabs 仅 1 个标签页，URL 始终跟随本轮导航，无其他进程抢浏览器，无撞号。注：22:48 轮次撞上的 dm-p67 轮次（22:22 启动）本轮已结束，67 号已空闲；本轮脚本新增占用判定（已开且 tabs 含 Messenger 即停手、不关闭他人窗口），本轮未触发。
+- **身份核验：通过。** check(67) 返回 account_name 'Ejje'（name_source: composer），facebook.com 首页显示 "What's on your mind, Ejje?"；个人号 id 与前几轮一致（61581899105351）。
+- **通知：已读，无新增可回评论。**
+  - 新增好友请求（猎手轮不处理，留待 dm-p67 轮次筛查）：Justin Aganze（1h 前，1 个共同好友）、Manoelle Théodore（3h 前，1 个共同好友，21:48 轮次已记过）、Aftab Khan（5d 前）。
+  - 系统通知：reel 已发布（1h 前）。
+  - Nayan Nayan 邀请加入公开群组 প্রেম করবা?（9h 前）——与医美无关，不处理。
+  - 好友推荐 Eddie Cecilia（20h 前）——仅推荐，无评论可回，不处理。
+  - Nayan Nayan 评论本号 reel 的旧条（11-17 已评估，正文为空的纯表情/贴纸类）本轮未再出现，无新增可回评论。
+- **目标搜索：4 个关键词首屏均无可用目标（与 11-19/11-20 各轮一致）。**
+  - rhinoplasty：首条 Bryant Rabia（新加坡）医生推广 reel——"At first, she couldn't quite explain what she wanted to change…"，1.2K 赞、38 评论，**同行医生号推广帖，不碰**（21:48 轮次同款首条）。
+  - facelift：首条 Tribecar Users Group 的 Toyota Prius pre-facelift 车评——汽车"翻新"，无关。
+  - nose job：首条 Alden Huang 术后分享帖——"From a nose that made me self-conscious to one that feels like me"，281 赞、7 评论，**已术后，不碰**。
+  - deep plane facelift：首条 Rhinoplasty & Aesthetic Surgery by YKJ Medical Center 诊所帖——"1 month post-facelift"，**同行/机构 + 术后，不碰**。
+- **群组路线：未跑。** Ejje 未入土耳其隆鼻群（1151025859914944），11-19 轮次已评估该群无可评目标且 Jusa 评论曾两度被 Admin Assist 拦截，本轮不入群、不硬闯。
+- **评论发出：0 条。** 无目标帖故无草稿、无 E07 打分（无草稿可打分）、无发帖动作，无客资。**不是执行失败，是搜索/通知两路均无符合目标标准的帖子。**
+- **收尾：** close(67) 返回 closed:true；随后 /opened 复核仅剩 p65、p108，**67 已确认不在列表中**。
+- **下一步建议（留总管）：** 同 11-19/11-20 各轮建议：Ejje 号 FB 搜索连续多轮只返回医生/诊所推广帖与无关内容，猎手轮在 FB 搜索路线上基本空转，建议给 Ejje 加几个真实患者群再跑群组路线，或改巡已加群组 + 同行爆款帖评论区。
+
+## 2026-11-29 00:48 轮次 — 未完成：私信轮次正在占用 profile 67，主动停手（撞号）；agent 传输抖动严重
+
+- **时间窗口：** 北京时间 00:48，夜里窗口内。
+- **Agent 状态：** 传输抖动严重。轮首 /health 连撞 curl 18/52 四次，第 5 次才恢复（agent v15）；随后 /opened 两次 curl 52 后恢复；open(67) 一次 curl 52 后成功；check(67) 一次 curl 52（脚本被主动杀掉时仍在重试）。无 429/226/344。
+- **占用误判经过（本轮关键教训）：** /opened 成功返回的列表里 67 号明明在列（00:13:38 已开，pid 3344，调试口 127.0.0.1:37505），但 a.is_open(67) 返回 False——原因是 is_open 内部又调了一次 /opened，该次调用撞上 curl 52 抛异常，按其"任何异常返回 False"的兜底逻辑误判为未开。脚本因此误以为 67 未开，调 open(67)，返回同一调试口 127.0.0.1:37505（只是 attach 到已开实例，未新开浏览器）。
+- **撞号证据（决定停手的直接原因）：** tabs(67) 显示唯一标签页位于 https://www.facebook.com/messages/（Messenger 聊天列表）——另一轮次（极可能是 fb-dm-p67 私信轮次，00:13 打开）正在实时使用该浏览器。脚本的占用分支只在 was_open 为真时才触发，因误判而跳过；我在脚本调 check 之后、goto 通知之前手动杀掉脚本，阻止了导航抢占。
+- **本轮动作：** 未做任何导航、未发任何内容、未关 profile。唯一发出的写操作是 open(67) attach（返回已开实例，无新开浏览器）；check(67) 仅为只读调用且撞 curl 52 未返回。**未打扰私信轮次。**
+- **事后核验：** 杀脚本后两次只读复核：第一次 tabs 三次 curl 52 失败、is_open(67) 再次误报 False（同一兜底逻辑）；第二次 tabs 成功返回，67 号仍开着、唯一标签页仍在 Messenger，未被本轮导航或关闭。
+- **评论发出：0 条。** 未读通知、未搜目标，无草稿、无 E07 打分、无发帖动作，无客资。
+- **收尾：** 未关闭 profile——私信轮次正在使用，关掉会打断对方。
+- **结构性问题（报总管）：** ① is_open 的"异常即 False"兜底在 agent 抖动时会把"已开"误判成"未开"，进而跳过占用检查、误抢别轮窗口；建议猎手脚本在 open 之前以 /opened 原始列表（字符串比对）为准再核一次占用，或把 tabs 含 messages 的检查提到 was_open 判断之外、作为独立的停手条件。② agent 自 00:48 起传输抖动加重（health/opened/open/check 全撞 curl 52），与 11-19 22:35 的失联模式相似；当时 opened 列表 7 个号并行，若下一轮仍抖动，建议总管查用户电脑端 agent/隧道状态。
+
+## 2026-11-29 01:48 轮次 — 未完成：私信轮次仍在占用 profile 67，主动停手（撞号）
+
+- **时间窗口：** 北京时间 01:48，夜里窗口内。
+- **Agent 状态：** /health 一次即通（agent v15）；/opened、tabs 均一次即通，无 curl 18/52 抖动；无 429/226/344。
+- **占用检查：** 轮首 /opened 共 5 个 profile（p2 00:20 开、p32 00:19 开、p38 00:10 开、p65、p67）；**67 号在列**（pid 3344，调试口 127.0.0.1:37505，open_time 2026-11-29 00:13:38——与 00:48 轮次所见同一实例，尚未关闭）。
+- **撞号证据（决定停手的直接原因）：** tabs(67) 显示唯一标签页位于 https://www.facebook.com/messages/（Messenger 聊天列表）——fb-dm-p67 私信轮次（00:13 启动）仍在实时使用该浏览器，**已持续占用 1 小时 35 分钟**。
+- **本轮动作：** 未做任何导航、未做 check、未发任何内容、未关 profile。只做了只读的 /health、/opened、tabs 三次调用，未打扰私信轮次。
+- **身份核验：未完成。** 停手在核验之前。
+- **通知 / 目标搜索 / 评论：均未做。** 无草稿、无 E07 打分、无发帖动作，无客资。
+- **收尾：** 未关闭 profile——私信轮次正在使用，关掉会打断对方。
+- **结构性问题（报总管，第三次撞号）：** 22:48、00:48、01:48 三轮猎手轮次连续撞上同一私信轮次（00:13 启动至今未结束）；猎手与私信轮次在同一 profile 上的启动节拍仍重叠，且私信轮次单次占用已超 1.5 小时。建议总管：① 把 fb-hunt-p67 与 fb-dm-p67 的启动间隔拉到 45 分钟以上，或 ② 两轮共用同一轮次脚本串行跑，或 ③ 核查 dm-p67 轮次是否卡住未正常结束。
+
+## 2026-11-29 02:48 轮次 — 完成：0 条评论（无可评目标）；撞号 streak 结束，无限流
+
+- **时间窗口：** 北京时间 02:48，夜里窗口内。
+- **Agent 状态：** /health 一次即通（agent v15），全程调用无 curl 18/52 抖动、无 429/226/344（与 00:48 轮次的传输抖动相比已恢复稳定）。
+- **占用检查：** 轮首 /opened 仅 p32、p65、p108，**67 号未开、无占用**——00:13 启动的 dm-p67 私信轮次已结束（02:18 轮 close 后 opened_after [32, 65, 108]）；22:48、00:48、01:48 三轮连续撞号 streak 本轮结束。open(67) 成功（调试口 127.0.0.1:27842）。全程 tabs 仅本轮导航，无其他进程抢浏览器，无撞号。
+- **脚本误停一次（已修复重跑）：** 首跑在身份核验处误判停手——脚本用 `document.title`（首页恒为 "Facebook"）当显示名判据，触发 "显示名不是 Ejje" 假停手并已 close(67)。修正后重跑：身份核验以 check() 的 account_name 为准，document.title 不再当判据。教训已写入脚本注释。
+- **身份核验：通过。** check(67) 返回 account_name 'Ejje'（name_source: composer）；个人号 id 61581899105351，与往轮一致。
+- **通知：已读，无新增可回评论。**
+  - 新增好友请求（猎手轮不处理，留待 dm-p67 轮次筛查）：Justin Aganze（4h 前，1 个共同好友，22:18 DM 轮已筛查）、Manoelle Théodore（6h 前，1 个共同好友，20:18 DM 轮已筛查）。
+  - 系统通知：reel 已发布（4h 前）。
+  - Nayan Nayan 邀请加入公开群组 প্রেম করবা?（12h 前）——与医美无关，不处理。
+  - 好友推荐 Eddie Cecilia（23h 前）——仅推荐，无评论可回，不处理。
+  - 通知页 Messenger 侧栏可见 BaBloo Angal 线程：周六 22:24 👍、凌晨 00:31 👍/"Hello"/"Hi"，**无新消息**；DM 轮次 00:18/01:18/02:18 已评估为纯问候、无医美意向信号、按既定做法未回，本轮无新增动作。
+- **目标搜索：4 个关键词首屏均无可用目标（与 11-19/11-20/11-28 各轮一致）。**
+  - rhinoplasty：首条 Bryant Rabia（新加坡）医生推广 reel——"At first, she couldn't quite explain what she wanted to change…"，1.2K 赞、38 评论，**同行医生号推广帖，不碰**（23:48 轮次同款首条）。
+  - facelift：首条 Song Seng Wun 在 Food Opera, Ion Orchard 的午餐帖——美食广场"新装修"误匹配，**无关**。
+  - nose job：首条 SMRT（新加坡地铁）Depot 4.0 去 Mandai 帖——**完全无关**。
+  - deep plane facelift：首条 Dr. Xiao9D 诊所推广 reel——"Dm CONSULT to get more information on a deep plane facelift!"，**同行/机构推广帖，不碰**。
+- **群组路线：未跑。** Ejje 未入土耳其隆鼻群（1151025859914944），11-19 轮次已评估该群无可评目标且 Jusa 评论曾两度被 Admin Assist 拦截，本轮不入群、不硬闯。
+- **评论发出：0 条。** 无目标帖故无草稿、无 E07 打分（无草稿可打分）、无发帖动作，无客资。**不是执行失败，是搜索/通知两路均无符合目标标准的帖子。**
+- **收尾：** close(67) 返回 closed:true；随后 /opened 复核仅剩 p32、p65、p108，**67 已确认不在列表中**。
+- **下一步建议（留总管）：** ① 撞号 streak 已断，但猎手与私信轮次在同一 profile 上的启动节拍仍重叠（22:48/00:48/01:48 三连撞），仍建议把两轮启动间隔拉到 45 分钟以上或串行跑。② 同 11-19/11-20 各轮建议：Ejje 号 FB 搜索连续多轮只返回医生/诊所推广帖与无关内容，猎手轮在 FB 搜索路线上基本空转，建议给 Ejje 加几个真实患者群再跑群组路线，或改巡已加群组 + 同行爆款帖评论区。
+
+## 2026-11-29 03:48 轮次 — 完成：0 条评论（无可评目标）；无撞号、无限流
+
+- **时间窗口：** 北京时间 03:48，夜里窗口内。
+- **Agent 状态：** /health 一次即通（agent v15），全程调用无 curl 18/52 抖动、无 429/226/344。
+- **占用检查：** 轮首 /opened 共 p32、p38、p65、p108，**67 号未开、无占用**——22:48/00:48/01:48 三连撞号 streak 已在 02:48 轮次结束，本轮继续无撞号；open(67) 成功（调试口 127.0.0.1:16700）。全程 tabs 仅本轮导航，无其他进程抢浏览器，无撞号。
+- **身份核验：通过。** check(67) 返回 account_name 'Ejje'（name_source: composer）；个人号 id 61581899105351，与往轮一致。
+- **通知：已读，无新增可回评论。**
+  - 好友请求（猎手轮不处理，留待 dm-p67 轮次筛查）：Justin Aganze（5h 前，1 个共同好友，02:48 轮次已记、22:18 DM 轮已筛查）、Manoelle Théodore（7h 前，1 个共同好友，02:48 轮次已记、20:18 DM 轮已筛查）。
+  - 系统通知：reel 已发布（5h 前）。
+  - Nayan Nayan 邀请加入公开群组 প্রেম করবা?（13h 前）——与医美无关，不处理。
+  - 好友推荐 Eddie Cecilia（1d 前）——仅推荐，无评论可回，不处理。
+  - 通知页 Messenger 侧栏可见 BaBloo Angal 线程：周六 22:24 👍、凌晨 00:31 👍/"Hello"/"Hi"，**无新消息**；DM 轮次已评估为纯问候、无医美意向信号，本轮无新增动作。
+- **目标搜索：4 个关键词首屏均无可用目标（与 11-19/11-20/11-28/11-29 02:48 各轮一致）。**
+  - rhinoplasty before after：首条 Rhinoplasty & Aesthetic Surgery by YKJ Medical Center 诊所推广帖（孟加拉网红赴泰国做开放式隆鼻）——**同行/机构推广帖，不碰**。
+  - facelift recovery：首条 V.LIF Hospital 诊所推广帖（mini-lift 科普）——**同行/机构推广帖，不碰**。
+  - rhinoplasty Turkey：首条 Op.Dr.Muhammet Dilber（蓝 V 土耳其医生号，伊斯坦布尔）——**同行医生号，不碰**。
+  - deep plane facelift：首条仍是 YKJ Medical Center 诊所帖（术后 1 个月面提 reel）——**同行/机构推广帖，不碰**。
+- **群组路线：未跑。** Ejje 未入土耳其隆鼻群（1151025859914944），11-19 轮次已评估该群无可评目标且 Jusa 评论曾两度被 Admin Assist 拦截，本轮不入群、不硬闯。
+- **评论发出：0 条。** 无目标帖故无草稿、无 E07 打分（无草稿可打分）、无发帖动作，无客资。**不是执行失败，是搜索/通知两路均无符合目标标准的帖子。**
+- **收尾：** close(67) 返回 closed:true；随后 /opened 复核仅剩 p32、p65、p108，**67 已确认不在列表中**（p38 在本轮期间由其自身轮次关闭，非本轮操作）。
+- **下一步建议（留总管）：** 同 02:48 轮次建议：Ejje 号 FB 搜索连续多轮只返回医生/诊所推广帖与无关内容，猎手轮在 FB 搜索路线上基本空转，建议给 Ejje 加几个真实患者群再跑群组路线，或改巡已加群组 + 同行爆款帖评论区。
+
+## 2026-11-29 04:48 轮次 — 完成：0 条评论（无可评目标）；无撞号、无限流；00:48 教训的修复已验证
+
+- **时间窗口：** 北京时间 04:48，夜里窗口内。
+- **Agent 状态：** /health 一次即通（agent v15），全程调用无 curl 18/52 抖动、无 429/226/344。00:48 轮次的严重传输抖动本轮已消失。
+- **占用检查（00:48 教训修复已验证）：** 轮首 /opened 共 p32、p38（04:49:08 开）、p65、p108，**67 号未开、无占用**；本轮脚本改用 /opened 原始列表（字符串比对）核 was_open，`was_open(67): False (is_open: False, in opened list: False)`——两路一致，无误判。open(67) 成功（调试口 127.0.0.1:35525）。tabs 仅 1 个标签页、位于 facebook.com 首页；无条件占用检查（tabs 含 messages 即停）本轮未触发。全程 URL 始终跟随本轮导航，无其他进程抢浏览器，无撞号。
+- **身份核验：通过。** check(67) 返回 account_name 'Ejje'（name_source: composer）；个人号 id 61581899105351，与往轮一致；发帖框署名 "What's on your mind, Ejje?"。
+- **通知：已读，无新增可回评论。**
+  - 好友请求（猎手轮不处理，留待 dm-p67 轮次筛查）：Justin Aganze（6h 前，1 个共同好友，02:48/03:48 轮次已记、DM 轮已筛查）、Manoelle Théodore（8h 前，1 个共同好友，02:48/03:48 轮次已记、DM 轮已筛查）。
+  - 系统通知：reel 已发布（6h 前）。
+  - Nayan Nayan 邀请加入公开群组 প্রেম করবা?（14h 前）——与医美无关，不处理。
+  - 好友推荐 Eddie Cecilia（1d 前）——仅推荐，无评论可回，不处理。
+  - 通知页 Messenger 侧栏可见 BaBloo Angal 线程：周六 22:24 👍、凌晨 00:31 👍/"Hello"/"Hi"，**无新消息**；03:48 轮次已记 DM 轮次评估为纯问候、无医美意向信号，本轮无新增动作。
+- **目标搜索：4 个关键词首屏均无可用目标（与 11-19/11-20/11-28/11-29 各轮一致）。**
+  - rhinoplasty：首条 Bryant Rabia（新加坡）医生推广 reel——"At first, she couldn't quite explain what she wanted to change…"，1.2K 赞、38 评论，**同行医生号推广帖，不碰**（23:48 轮次同款首条）。
+  - facelift：首条 SG Car Rental Kakis 汽车租赁帖（Audi RS 5 出售广告）——**无关**。
+  - nose job：首条 Singapura Channel 新闻帖（Seatrium 裁员 220 人）——**完全无关**。
+  - deep plane facelift：首条 Dr. Xiao9D 诊所推广 reel——"Dm CONSULT to get more information on a deep plane facelift!"，**同行/机构推广帖，不碰**。
+- **群组路线：未跑。** Ejje 未入土耳其隆鼻群（1151025859914944），11-19 轮次已评估该群无可评目标且 Jusa 评论曾两度被 Admin Assist 拦截，本轮不入群、不硬闯。
+- **评论发出：0 条。** 无目标帖故无草稿、无 E07 打分（无草稿可打分）、无发帖动作，无客资。**不是执行失败，是搜索/通知两路均无符合目标标准的帖子。**
+- **收尾：** close(67) 返回 closed:true；随后 /opened 复核仅剩 p32、p65、p108，**67 已确认不在列表中**。
+- **下一步建议（留总管）：** 同 02:48/03:48 轮次建议：Ejje 号 FB 搜索连续多轮只返回医生/诊所推广帖与无关内容，猎手轮在 FB 搜索路线上基本空转，建议给 Ejje 加几个真实患者群再跑群组路线，或改巡已加群组 + 同行爆款帖评论区。另：00:48 轮次提出的 is_open 误判问题，本轮脚本修复已验证有效（两路核对一致），后续轮次沿用此版脚本。
+
+## 2026-11-29 05:48 轮次 — 完成：0 条评论（无可评目标）；无撞号、无限流
+
+- **Agent 状态：** /health 正常（agent v15）；全程调用无 curl 18/52 传输故障；无 429/226/344。**注意：** 首跑脚本因 `txt_slice` 的 JS 字符串后多了一个 `()` 导致文本读取必失败，已在身份核验前主动停掉、修好后重跑；首跑打开的 67 已先 close 干净（closed:true），重跑才重新 open。轮次脚本与输出见 `~/workspace/fb-ip/hunt-p67-20261129-0548.py` / `.out`。
+- **占用检查：** 轮次开始时 /opened 只有 p32（00:19 开）、p38（05:49 开）、p65、p108，**67 号未开、无占用**；open(67) 成功（调试口 127.0.0.1:55554）。全程 tabs 仅 1 个标签页，URL 始终跟随本轮导航，无其他进程抢浏览器，无撞号。
+- **身份核验：通过。** check(67) 返回 account_name 'Ejje'（name_source: composer），facebook.com 首页正常；个人号 id 与前几轮一致（61581899105351）。
+- **通知：已读，无新增可回评论。**
+  - **新增：3 个好友请求（留待 dm-p67 轮次筛查，猎手轮不处理）**——Betilson Btv（23m 前，1 个共同好友）、Justin Aganze（7h 前，1 个共同好友）、Manoelle Théodore（9h 前，1 个共同好友）。
+  - 系统通知：reel 已发布（7h 前）。
+  - Nayan Nayan 邀请加入公开群组 প্রেম করবা?（15h 前）——与医美无关，不处理。
+  - 好友推荐 Eddie Cecilia（1d 前）——仅推荐，不处理。
+  - Nayan Nayan 评论本号 reel（11-17 轮次已评估过，纯表情/贴纸类、无文字）本轮通知前 1200 字符未再出现（已沉到更早通知），无新增。
+- **目标搜索：4 个关键词全部无可用目标（与 11-19/11-20 各轮一致）。**
+  - rhinoplasty before after：首条为自家运营页 Dr. Qin Hao Eye Rejuvenation 的术后胶布护理帖（"Post-op taping, day by day…"）——自家内容，非目标客户，不碰。
+  - facelift recovery：首条为 Xiao Zhongye "From Cuba | Day 1 After Facial Lift"——术后第 1 天患者日记，已术后，不碰。
+  - nose job：首条为 PIONEER Shoalwater Bay 军事训练区帖——无关。
+  - deep plane facelift：首条为 YKJ Medical Center "1 month post-facelift"——机构号术后展示，同行/机构，不碰。
+- **群组路线：未跑。** Ejje 未入土耳其隆鼻群（1151025859914944），20:48 轮次已评估该群无可评目标且 Jusa 评论曾两度被 Admin Assist 拦截，本轮不入群、不硬闯。
+- **附带发现（仅记录，不处理，属私信轮次范围）：** 通知页右侧栏可见 BaBloo Angal 在 00:31 发来私信（👍、Hello、Hi）；猎手轮不碰私信，留待 dm-p67 轮次处理。
+- **评论发出：0 条。** 无目标帖故无草稿、无 E07 打分（无草稿可打分）、无发帖动作，无客资。**不是执行失败，是搜索/通知两路均无符合目标标准的帖子。**
+- **收尾：** close(67) 返回 closed:true；随后 /opened 复核仅剩 p32/p65/p108，**67 已确认不在列表中**。
+- **下一步建议（留总管）：** 同 20:48 轮次建议：Ejje 号 FB 搜索连续多轮返回空/无关结果，猎手轮在 FB 搜索路线上基本空转，建议给 Ejje 加几个真实患者群再跑群组路线，或改巡已加群组 + 同行爆款帖评论区。
+
+## 2026-11-29 06:48 轮次 — 窗口外跳过
+- 触发时间 06:48，已超出夜里窗口（18:30–次日 06:00）48 分钟，按规则直接结束，未开浏览器、未发内容、未碰账号。
+
+## 2026-11-29 07:48 轮次 — 窗口外跳过
+- 触发时间 07:48，已超出夜里窗口（18:30–次日 06:00）1 小时 48 分钟，按规则直接结束，未开浏览器、未发内容、未碰账号。
+- 2026-11-29 08:48 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），本轮未开浏览器、未发任何内容、未碰账号。
+
+- 2026-11-29 09:48 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），本轮未开浏览器、未发任何内容、未碰账号。
+
+- 2026-11-29 10:48 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），本轮未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 11:48 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），本轮未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 12:48 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），本轮未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 13:48 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），本轮未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 14:48 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），本轮未开浏览器、未发任何内容、未碰账号。
+## 2026-11-29 15:48 窗口外跳过：当前北京时间 15:48，不在 18:30–次日 06:00 夜里窗口内，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 16:48 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），本轮未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 17:48 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），本轮未开浏览器、未发任何内容、未碰账号。
+
+## 2026-11-29 18:48 轮次 — 完成：0 条评论（无可评目标）；无撞号、无限流
+
+- **Agent 状态：** /health 正常（agent v15），全程调用无 curl 18/52 传输故障；无 429/226/344。
+- **占用检查：** 轮次开始时 /opened 只有 p32、p38（18:49:19 开）、p65、p108，**67 号未开、无占用**；open(67) 成功（调试口 127.0.0.1:23135）。全程 tabs 仅 1 个标签页，URL 始终跟随本轮导航，无其他进程抢浏览器，无撞号。
+- **身份核验：通过。** check(67) 返回 account_name 'Ejje'（name_source: composer），facebook.com 首页正常；个人号 id 与前几轮一致（61581899105351）。
+- **通知：已读，无新增可回评论。**
+  - **新增好友请求（5 个，均 1 个共同好友，猎手轮不处理，留待 dm-p67 轮次筛查）：** Douglas Sikwela（2h 前）、Zacariascunjuca Zacarias（5h 前）、Betilson Btv（13h 前，05:48 轮次已记过）、Justin Aganze（20h 前，05:48 轮次已记过）、Manoelle Théodore（22h 前，05:48 轮次已记过）。
+  - 系统通知：reel 达 100 播放（11h 前）；reel 已发布（20h 前）。
+  - Nayan Nayan 评论本号 reel——本轮通知前 1200 字符未再出现（已沉到更早通知），无新增；仍是 11-17 轮次已评估过的空正文表情评论，未回评。
+- **目标搜索：4 个关键词全部无可用目标。**
+  - rhinoplasty before after：Pageantry Connexion "Beautiful Awra. Before and After."（选美变身帖，非求医者）；YKJ Medical Center 孟加拉网红赴泰做开放式隆鼻帖——已做完、已锚定特定诊所，不碰。
+  - facelift recovery：Facelift Support Group 内 Nikolai Dimitrov "did anyone struggle emotionally with their appearance during facelift recovery?"——已术后求助，不碰；Xiao Zhongye "Day 1 After Surgery | Dr. Xiao Visits His Patient from Uzbekistan" 医生号术后 reel——同行/术后，不碰。
+  - nose job：Singapura Channel Seatrium 裁员新闻、PIONEER 新加坡首位女狙击手帖——全部无关。
+  - deep plane facelift：Facelift Support Group 匿名帖 "I had deep plane facelift… 11 days post op. Will this improve?"——已术后求助且匿名无跟进入口，不碰；Allie Turner "The day I've been waitting for is finally here the swelling is officially down / Im 54 had a dee…"——术后消肿分享，不碰。
+- **群组路线：未跑。** Ejje 未入土耳其隆鼻群（1151025859914944），20:48 轮次已评估该群无可评目标且 Jusa 评论曾两度被 Admin Assist 拦截，本轮不入群、不硬闯。
+- **附带发现（仅记录，不处理，属私信轮次范围）：** 通知页右侧栏仍可见 BaBloo Angal 私信线程（周六 22:24 与 00:31 的 👍/Hello/Hi），05:48 轮次已记过同一批消息；猎手轮不碰私信。
+- **评论发出：0 条。** 无目标帖故无草稿、无 E07 打分（无草稿可打分）、无发帖动作，无客资。**不是执行失败，是搜索/通知两路均无符合目标标准的帖子。**
+- **收尾：** close(67) 返回 closed:true；紧随其后的 /opened 复核仍列出 67（agent 列表缓存滞后，00:48 轮次有过同款），60 秒后再次复核 /opened 仅剩 p32/p65/p108，is_open(67) 为 False，**67 已确认关闭**。
+- **下一步建议（留总管）：** 同 20:48 轮次建议：Ejje 号 FB 搜索连续多轮返回空/无关/术后帖，猎手轮在 FB 搜索路线上基本空转，建议给 Ejje 加几个真实患者群再跑群组路线，或改巡已加群组 + 同行爆款帖评论区。
+
+## 2026-11-29 19:48 轮次 — 完成：0 条评论（无可评目标）；无撞号、无限流
+
+- **Agent 状态：** /health 正常（agent v15），全程调用无 curl 18/52 传输故障；无 429/226/344。
+- **占用检查：** 轮次开始时 /opened 只有 p2、p32、p65、p108，**67 号未开、无占用**；open(67) 成功（调试口 127.0.0.1:53602）。全程 tabs 仅 1 个标签页，URL 始终跟随本轮导航，无其他进程抢浏览器，无撞号。
+- **身份核验：通过。** check(67) 返回 account_name 'Ejje'（name_source: composer），facebook.com 首页正常；个人号 id 与前几轮一致（61581899105351）。
+- **通知：已读，无新增可回评论。**
+  - **新增好友请求（5 个，均 1 个共同好友，猎手轮不处理，留待 dm-p67 轮次筛查）：** Douglas Sikwela（3h 前）、Zacariascunjuca Zacarias（6h 前）、Betilson Btv（14h 前，18:48 轮次已记过）、Justin Aganze（21h 前，18:48 轮次已记过）、Manoelle Théodore（23h 前，18:48 轮次已记过）。
+  - 系统通知：reel 达 100 播放（12h 前）；reel 已发布（21h 前）。
+  - Nayan Nayan 评论本号 reel——本轮通知前 4000 字符未再出现（已沉到更早通知），无新增；仍是 11-17 轮次已评估过的空正文表情评论，未回评。
+- **目标搜索：4 个关键词全部无可用目标。**
+  - rhinoplasty before after：Line Aesthetics 非手术鼻整形广告帖——机构广告，不碰；dr.harunacipayam 医生号术后 5 个月帖（安塔利亚）——医生号，不碰。
+  - facelift recovery：M-Aesthetic Clinic 诊所广告、DrJie Chen 医生号科普帖、Line Aesthetics 广告、Cleor Clinic Gangnam 广告——全部机构/医生号，不碰。
+  - nose job：Mclinicistanbul 诊所广告、Zhang Yurong 医生号科普、Shanghai Du 诊所客户案例——全部机构/医生号，不碰。
+  - deep plane facelift：Cleor Clinic 广告、Jade Tang/Guoqi Zhang 医生号科普帖（"Can you really get a facelift for 3,000?"）、滚动加载后新增 Lidia Dias/John John 医生号科普帖——全部医生/机构号，不碰。
+- **群组路线：未跑。** Ejje 未入任何患者群；本轮不入群、不硬闯（与 18:48 轮次决定一致；Facelift Support Group 公开 130K 成员、每天 90+ 帖仍是首选入群候选，留总管定）。
+- **附带发现（仅记录，不处理，属私信轮次范围）：** 通知页右侧栏仍可见 BaBloo Angal 私信线程（周六 22:24 与 00:31 的 👍/Hello/Hi），18:48 轮次已记过同一批消息；猎手轮不碰私信。
+- **评论发出：0 条。** 无目标帖故无草稿、无 E07 打分（无草稿可打分）、无发帖动作，无客资。**不是执行失败，是搜索/通知两路均无符合目标标准的帖子。**
+- **收尾：** close(67) 返回 closed:true；随后 /opened 复核仅剩 p32/p65/p108，is_open(67) 为 False，**67 已确认关闭**。
+- **下一步建议（留总管）：** 同 18:48 轮次建议：Ejje 号 FB 搜索连续多轮返回空/无关/医生广告帖，猎手轮在 FB 搜索路线上基本空转，建议给 Ejje 加几个真实患者群再跑群组路线，或改巡已加群组 + 同行爆款帖评论区。
+
+## 2026-11-29 20:48 轮次 — 完成：0 条评论（无可评目标）；无撞号、无限流
+
+- **Agent 状态：** /health 正常（agent v15），全程调用无 curl 18/52 传输故障；无 429/226/344。
+- **占用检查：** 轮次开始时 /opened 只有 p2、p32、p38、p65、p108，**67 号未开、无占用**；open(67) 成功（调试口 127.0.0.1:44577）。全程 tabs 仅 1 个标签页，URL 始终跟随本轮导航，无其他进程抢浏览器，无撞号。dm-p67 20:18 轮次已于本轮开始前结束并关闭 67 号。
+- **身份核验：通过。** check(67) 返回 account_name 'Ejje'（name_source: composer），facebook.com 首页正常；个人号 id 与前几轮一致（61581899105351）。
+- **通知：已读，无新增可回评论。**
+  - **好友请求（5 个，均 1 个共同好友，猎手轮不处理，留待 dm-p67 轮次筛查）：** Douglas Sikwela（4h 前）、Zacariascunjuca Zacarias（7h 前）、Betilson Btv（15h 前，19:48 轮次已记过）、Justin Aganze（22h 前，19:48 轮次已记过）、Manoelle Théodore（1d 前，19:48 轮次已记过）。
+  - 系统通知：reel 达 100 播放（13h 前）；reel 已发布（22h 前）。
+  - Nayan Nayan 评论本号 reel——本轮通知前 4000 字符未再出现（已沉到更早通知），无新增；仍是 11-17 轮次已评估过的空正文表情评论，未回评。
+- **目标搜索：4 个关键词全部无可用目标。**
+  - rhinoplasty before after：Pageantry Connexion 选美变身帖 "Beautiful Awra. Before and After."（非求医者）；YKJ Medical Center 孟加拉网红赴泰做开放式隆鼻帖——已做完、已锚定特定诊所，不碰；Dr. Kang - Korea Beauty Center "DAY 5 — A MORE DEFINED NOSE" 术后 5 天帖——诊所号/术后，不碰；Mizu Aesthetic Sofwave 广告帖——机构广告，不碰。
+  - facelift recovery：V.LIF Hospital mini-lift 营销帖——诊所广告，不碰；Facelift Support Group 内 Nikolai Dimitrov "did anyone struggle emotionally with their appearance during facelift recovery?"——已术后求助，不碰；Xiao Zhongye 医生号 "Day 1 After Surgery | Dr. Xiao Visits His Patient from Uzbekistan" 术后 reel——同行/术后，不碰；Mizu Aesthetic 广告帖——机构广告，不碰。
+  - nose job：Singapura Channel Seatrium 裁员新闻、PIONEER 新加坡首位女狙击手帖、AsiaOne 台湾医生移居新加坡人物故事——全部无关。
+  - deep plane facelift：Facelift Support Group 匿名帖 "I had deep plane facelift… 11 days post op. Will this improve?"——已术后求助且匿名无跟进入口，不碰；Jenny Lynn Ruth "I'm 10 days post op and already love my results! I'm 55…"——术后分享、已锚定 Dr. Pennington，不碰；末尾 Facelift Support Group "Alli…" 帖未及读全，非目标区。
+- **群组路线：未跑。** Ejje 未入任何患者群；本轮不入群、不硬闯（与 19:48 轮次决定一致；Facelift Support Group 公开 130K 成员、每天 90+ 帖仍是首选入群候选，留总管定）。
+- **附带发现（仅记录，不处理，属私信轮次范围）：** 通知页右侧栏仍可见 BaBloo Angal 私信线程（周六 22:24 与 00:31 的 👍/Hello/Hi），19:48 轮次已记过同一批消息；猎手轮不碰私信。
+- **评论发出：0 条。** 无目标帖故无草稿、无 E07 打分（无草稿可打分）、无发帖动作，无客资。**不是执行失败，是搜索/通知两路均无符合目标标准的帖子。**
+- **收尾：** close(67) 返回 closed:true；随后 /opened 复核仅剩 p2、p32、p65、p108，is_open(67) 为 False，**67 已确认关闭**。轮次主体用时 207 秒。
+- **下一步建议（留总管）：** 同 19:48 轮次建议：Ejje 号 FB 搜索连续多轮返回空/无关/医生广告/术后帖，猎手轮在 FB 搜索路线上基本空转，建议给 Ejje 加几个真实患者群再跑群组路线，或改巡已加群组 + 同行爆款帖评论区。

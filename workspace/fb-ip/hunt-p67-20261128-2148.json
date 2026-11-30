@@ -1,0 +1,147 @@
+{
+  "round": "2026-11-28 21:48",
+  "profile": 67,
+  "steps": [
+    {
+      "health": {
+        "ok": true,
+        "agent": "ixbrowser-agent",
+        "version": 15
+      }
+    },
+    {
+      "opened": {
+        "ok": true,
+        "opened": [
+          {
+            "profile_id": 32,
+            "debugging_address": "127.0.0.1:55206",
+            "pid": 17956,
+            "open_time": "2026-11-28 19:13:35"
+          },
+          {
+            "profile_id": 38,
+            "debugging_address": "127.0.0.1:7556",
+            "pid": 30988,
+            "open_time": "2026-11-28 21:49:45"
+          },
+          {
+            "profile_id": 65,
+            "debugging_address": "127.0.0.1:31385",
+            "pid": 37300,
+            "open_time": "2026-11-28 21:43:29"
+          }
+        ],
+        "total": 3
+      }
+    },
+    {
+      "was_open": false
+    },
+    {
+      "open": {
+        "ok": true,
+        "profile_id": 67,
+        "debugging_address": "127.0.0.1:55795"
+      }
+    },
+    {
+      "check": {
+        "ok": true,
+        "profile_id": 67,
+        "title": "(1) Facebook",
+        "url": "https://www.facebook.com/",
+        "account_name": "Ejje",
+        "name_source": "composer",
+        "page_text_sample": null,
+        "screenshot": "shots/profile_67.png",
+        "debugging_address": "127.0.0.1:55795"
+      }
+    },
+    {
+      "tabs": {
+        "ok": true,
+        "tabs": [
+          {
+            "title": "(1) Facebook",
+            "url": "https://www.facebook.com/"
+          }
+        ],
+        "title": "(1) Facebook",
+        "url": "https://www.facebook.com/",
+        "profile_id": 67
+      }
+    },
+    {
+      "home_text_head": " \n1 Unread Chats\n1\nHome\nCreate a post\nWhat's on your mind, Ejje?\nStories\nCreate story\nBabbu Babbu\nJaved Khan\nActive\nSohan Akanda\nGihas Uddin\nAnuvab Roy\nBe Olivier\nBaBloo Angal\nNadeem Vako\nLayon Larckam\nFeed posts\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebo"
+    },
+    {
+      "goto_notif": {
+        "ok": true,
+        "title": "(1) Notifications | Facebook",
+        "url": "https://www.facebook.com/notifications",
+        "profile_id": 67
+      }
+    },
+    {
+      "notif_text": " \n1 Unread Chats\n1\nNotifications\nAll\nUnread\nNew\nUnread\nManoelle Théodore sent you a friend request.\n1h\n1 mutual friend\nConfirm\nDelete\nNew friend requests\nUnread\nAftab Khan sent you a friend request.\n5d\nConfirm\nDelete\nUnread\nHoussenia Sarotra sent you a friend request.\n5d\nConfirm\nDelete\nEarlier\nUnread\nNayan Nayan invited you to join the public group প্রেম করবা?\n7h\nJoin\nDelete\nUnread\nYou have a new friend suggestion: Eddie Cecilia.\n18h\nSee previous notifications"
+    },
+    {
+      "goto_search_rhinoplasty": {
+        "ok": true,
+        "title": "(1) rhinoplasty - Search Results | Facebook",
+        "url": "https://www.facebook.com/search/posts/?q=rhinoplasty",
+        "profile_id": 67
+      }
+    },
+    {
+      "url_after_search_rhinoplasty": "https://www.facebook.com/search/posts/?q=rhinoplasty"
+    },
+    {
+      "search_rhinoplasty": " \n1 Unread Chats\n1\nSearch results for\nrhinoplasty\nFilters\nAll\nPeople\nReels\nMarketplace\nPages\nGroups\nEvents\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nBryant Rabia is in Singapore.\n \n·\nFollow\nd͏\ns͏\nr͏\ne͏\nS͏\nn͏\no͏\nt͏\np͏\no͏\n1͏\n1͏\n0͏\ne͏\n1͏\ne͏\nf͏\n7͏\nl͏\nt͏\n0͏\nc͏\n8͏\ne͏\n8͏\n1͏\ng͏\n8͏\n8͏\nm͏\nm͏\n5͏\nc͏\nS͏\n2͏\nh͏\nb͏\n1͏\na͏\nt͏\nh͏\n4͏\nr͏\n ͏\n1͏\nt͏\n3͏\n9͏\nm͏\n0͏\nt͏\nh͏\nh͏\n1͏\nc͏\n1͏\n2͏\n9͏\np͏\nh͏\n \n·\nAt first, she couldn’t quite explain what she wanted to change.\nShe only knew that something about her face felt different from before.… See more\n0:05 / 0:10\n1.2K\n38\n18\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nEyeCha"
+    },
+    {
+      "goto_search_facelift": {
+        "ok": true,
+        "title": "(1) facelift - Search Results | Facebook",
+        "url": "https://www.facebook.com/search/posts/?q=facelift",
+        "profile_id": 67
+      }
+    },
+    {
+      "url_after_search_facelift": "https://www.facebook.com/search/posts/?q=facelift"
+    },
+    {
+      "search_facelift": " \n1 Unread Chats\n1\nSearch results for\nfacelift\nFilters\nAll\nPeople\nReels\nMarketplace\nPages\nGroups\nEvents\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nAsiaOne\n \nAccounts with a verified badge have been authenticated and can be Meta Verified subscribers or notable persons or brands.\n \n·\nFollow\ne͏\nn͏\ns͏\np͏\nS͏\no͏\no͏\nr͏\nd͏\nt͏\n6͏\nt͏\ne͏\nf͏\nM͏\n8͏\n3͏\n6͏\n9͏\n3͏\nP͏\n0͏\n8͏\n ͏\n6͏\nb͏\n6͏\nv͏\ni͏\nf͏\ne͏\n8͏\nN͏\nm͏\na͏\nu͏\nt͏\no͏\n5͏\n9͏\n2͏\nm͏\n2͏\n ͏\n2͏\n4͏\n1͏\n8͏\nc͏\nf͏\n1͏\n0͏\n ͏\n:͏\n5͏\n3͏\n1͏\nr͏\ng͏\n8͏\n4͏\n8͏\n ͏\n \n·\nMaybe it’s time to squeeze in one last visit before Balestier Market closes for a facelift \n https://asia1.news/4tsn6lm… See more\n93\n15\n11\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\n"
+    },
+    {
+      "goto_search_nose job": {
+        "ok": true,
+        "title": "(1) nose job - Search Results | Facebook",
+        "url": "https://www.facebook.com/search/posts/?q=nose%20job",
+        "profile_id": 67
+      }
+    },
+    {
+      "url_after_search_nose job": "https://www.facebook.com/search/posts/?q=nose%20job"
+    },
+    {
+      "search_nose job": " \n1 Unread Chats\n1\nSearch results for\nnose job\nFilters\nAll\nPeople\nReels\nMarketplace\nPages\nGroups\nEvents\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nAlden Huang\n \n·\nFollow\ns͏\nt͏\nr͏\np͏\no͏\nn͏\nS͏\no͏\nd͏\ne͏\n1͏\na͏\n7͏\na͏\nh͏\nt͏\nm͏\nh͏\nn͏\n6͏\nu͏\nt͏\n0͏\n1͏\n2͏\nu͏\nl͏\nm͏\n3͏\ng͏\nu͏\n6͏\n5͏\n2͏\n7͏\nt͏\nl͏\n0͏\n5͏\ng͏\n9͏\n0͏\n1͏\nf͏\nu͏\nu͏\ng͏\n8͏\n3͏\n0͏\nJ͏\n0͏\nu͏\n1͏\ne͏\nf͏\n ͏\ng͏\nu͏\nu͏\n \n·\nFrom a nose that made me self-conscious to one that feels like me \nThis rhinoplasty journey was all about refinement—no over-the-top changes, just a soft, lifted pro… See more\n0:05 / 0:10\n378\n8\n8\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\n"
+    },
+    {
+      "goto_search_deep plane facelift": {
+        "ok": true,
+        "title": "(1) deep plane facelift - Search Results | Facebook",
+        "url": "https://www.facebook.com/search/posts/?q=deep%20plane%20facelift",
+        "profile_id": 67
+      }
+    },
+    {
+      "url_after_search_deep plane facelift": "https://www.facebook.com/search/posts/?q=deep%20plane%20facelift"
+    },
+    {
+      "search_deep plane facelift": " \n1 Unread Chats\n1\nSearch results for\ndeep plane facelift\nFilters\nAll\nPeople\nReels\nMarketplace\nPages\nGroups\nEvents\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nRhinoplasty & Aesthetic Surgery by YKJ Medical Center\n \n·\nFollow\nn͏\ne͏\np͏\no͏\nr͏\no͏\nS͏\nt͏\ns͏\nd͏\nh͏\nm͏\n0͏\n3͏\nt͏\n9͏\n8͏\n3͏\n2͏\n1͏\ne͏\n6͏\ng͏\ng͏\nr͏\nM͏\n ͏\nP͏\na͏\nh͏\nf͏\ny͏\n5͏\n7͏\nd͏\na͏\n ͏\ne͏\na͏\nt͏\n4͏\nl͏\n:͏\ng͏\nm͏\nm͏\n8͏\n5͏\n0͏\nh͏\nl͏\ns͏\n7͏\nY͏\n ͏\nf͏\ng͏\n1͏\n0͏\n4͏\n \n·\n1 monthpost-facelift #facelift #deeplane #ดึงหน้า  #DeepPlaneFacelift  #รีวิวดึงหน้า\n0:15 / 0:19\n1\n1\n\n\n\n\nWrite a comment…\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nFacebook\nsingapore friends\nDr."
+    }
+  ],
+  "was_open": false
+}

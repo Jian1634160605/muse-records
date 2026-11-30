@@ -1,0 +1,22 @@
+{
+  "round": 100,
+  "ts": "2026-11-28 16:43:33 UTC",
+  "steps": {
+    "health": {
+      "ok": true,
+      "r": {
+        "ok": true,
+        "agent": "ixbrowser-agent",
+        "version": 15
+      }
+    },
+    "opened": {
+      "ok": false,
+      "err": "调用 GET /opened 失败（curl 52）：curl: (52) Empty reply from server\n"
+    },
+    "is_open_65": {
+      "ok": true,
+      "r": "False"
+    }
+  }
+}

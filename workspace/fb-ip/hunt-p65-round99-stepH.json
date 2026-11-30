@@ -1,0 +1,32 @@
+{
+  "round": 99,
+  "ts": "2026-11-28 15:47:51 UTC",
+  "note": "was_open=true at round start (65 opened 22:22:52 by another round); per runbook, NOT closing 65.",
+  "steps": {
+    "opened_after": {
+      "ok": true,
+      "r": {
+        "ok": true,
+        "opened": [
+          {
+            "profile_id": 65,
+            "debugging_address": "127.0.0.1:38067",
+            "pid": 31276,
+            "open_time": "2026-11-28 23:46:07"
+          },
+          {
+            "profile_id": 108,
+            "debugging_address": "127.0.0.1:44430",
+            "pid": 44796,
+            "open_time": "2026-11-28 22:31:02"
+          }
+        ],
+        "total": 2
+      }
+    },
+    "is_open_65_after": {
+      "ok": true,
+      "r": "True"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "round": 122,
+  "stage": 1,
+  "health": {
+    "ok": true,
+    "agent": "ixbrowser-agent",
+    "version": 15
+  },
+  "was_open": false,
+  "open": {
+    "ok": true,
+    "profile_id": 35,
+    "debugging_address": "127.0.0.1:13267"
+  },
+  "check": {
+    "ok": true,
+    "profile_id": 35,
+    "title": "Facebook",
+    "url": "https://www.facebook.com/",
+    "account_name": null,
+    "name_source": null,
+    "page_text_sample": " \n首页\n创建帖子\nBertie Harmony，分享你的新鲜事吧！\n创建快拍\n分享照片、视频或文字\n动态帖子\nKelly Gowland\n6天前\n2026年11月21日周六13:14\n6天\n \n·\n5\n赞助内容\nSaleSmartly全球官方网站：全渠道私域客户沟通工具\napp.salesmartly.com\nHG Sports App",
+    "screenshot": null,
+    "debugging_address": "127.0.0.1:13267"
+  },
+  "identity": {
+    "title": "Facebook",
+    "links": [
+      "https://www.facebook.com/profile.php?id=61591041951030",
+      "https://www.facebook.com/profile.php?id=61591041951030",
+      "https://www.facebook.com/profile.php?id=61591041951030&__cft__[0]=AZi2CMboz0n4BBqwpk0eADOsseJFmKp0k0yviMeqi0sr7tj1tHG5CHqAreD7uByLF5GdHcTeSE25ZEBXdwkfpSOdd3F-u1n7F-VXAs5dIKghuEDQ6iiicGbUx582RPH9MKRjg_kRuXP93WfXgsJ0UUxThduPtzsTT6iYDUpMvg-bpLS7VcGkN55fZW96U74MizarrsQJb1MXow&__tn__=%3C%3C%2CP-R",
+      "https://www.facebook.com/profile.php?id=61591041951030&__cft__[0]=AZi2CMboz0n4BBqwpk0eADOsseJFmKp0k0yviMeqi0sr7tj1tHG5CHqAreD7uByLF5GdHcTeSE25ZEBXdwkfpSOdd3F-u1n7F-VXAs5dIKghuEDQ6iiicGbUx582RPH9MKRjg_kRuXP93WfXgsJ0UUxThduPtzsTT6iYDUpMvg-bpLS7VcGkN55fZW96U74MizarrsQJb1MXow&__tn__=-UC%2CP-R"
+    ],
+    "composer": [],
+    "snippet": " \n首页\n创建帖子\nBertie Harmony，分享你的新鲜事吧！\n创建快拍\n分享照片、视频或文字\n动态帖子\nBertie Harmony\n2026年11月16日周一12:00\n11月16日12:00\n \n·\n分享对象： 公开\nNatural facelift: people notice you look younger, without obvious surgical marks\n#DrQinHao #MedicalAesthetics #Facelift #FaceliftSurgery #AntiAging #FaceLifting #Natura… 展开\n0:04 / 0:11\n查看成效分析\n赞助内容\n万里汇外贸多币种收款账户\nhttps://www.worldfirst.com.cn/\nHG Sports App"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "round": 121,
+  "stage": 1,
+  "health": {
+    "ok": true,
+    "agent": "ixbrowser-agent",
+    "version": 15
+  },
+  "was_open": false,
+  "open": {
+    "ok": true,
+    "profile_id": 35,
+    "debugging_address": "127.0.0.1:43658"
+  },
+  "check": {
+    "ok": true,
+    "profile_id": 35,
+    "title": "Facebook",
+    "url": "https://www.facebook.com/",
+    "account_name": null,
+    "name_source": null,
+    "page_text_sample": " \n首页\n创建帖子\nBertie Harmony，分享你的新鲜事吧！\n创建快拍\n分享照片、视频或文字\n动态帖子\nBertie Harmony\n2026年11月16日周一12:00\n11月16日12:00\n \n·\n分享对象： 公开\nNatural facelift: people notice you look younger, without obvious surgical marks\n#DrQinHao #MedicalAesthetics #Facelift #FaceliftSurgery #AntiAging #FaceLifting #Natura… 展开\n0:08 / 0:11\n",
+    "screenshot": "shots/profile_35.png",
+    "debugging_address": "127.0.0.1:43658"
+  },
+  "identity": {
+    "title": "Facebook",
+    "links": [
+      "https://www.facebook.com/profile.php?id=61591041951030",
+      "https://www.facebook.com/profile.php?id=61591041951030",
+      "https://www.facebook.com/profile.php?id=100092618667742&__cft__[0]=AZjEoUd-zHO5paJrKBFQ3B3VZPD3FnHt3Z6u6Inbrorwfy3pppeAQOUE_tY6Dr1CjZvjsqfYO07O40qcR8GAkN1ZKIVAP0giK5lclKAyN6Q50__6IO4lgJbHlf4d6wjpudbpGcxEOUBHRtziCaH8nqI1UJ8PvTyNjizGGqUe-9neApUvNVECn3gUtZ22CIA&__tn__=%3C%3C%2CP-R",
+      "https://www.facebook.com/profile.php?id=100092618667742&__cft__[0]=AZjEoUd-zHO5paJrKBFQ3B3VZPD3FnHt3Z6u6Inbrorwfy3pppeAQOUE_tY6Dr1CjZvjsqfYO07O40qcR8GAkN1ZKIVAP0giK5lclKAyN6Q50__6IO4lgJbHlf4d6wjpudbpGcxEOUBHRtziCaH8nqI1UJ8PvTyNjizGGqUe-9neApUvNVECn3gUtZ22CIA&__tn__=-UC%2CP-R"
+    ],
+    "composer": [],
+    "snippet": " \n首页\n创建帖子\nBertie Harmony，分享你的新鲜事吧！\n创建快拍\n分享照片、视频或文字\n动态帖子\n在线状态指示标\n在线\nKelly Gowland\n2026年11月21日周六13:14\n11月21日13:14\n \n·\n5\n赞助内容\n【中国区】- 红果\n2027lt.com\n⭐⭐⭐⭐⭐5.0\nhg.ykv8pm.com"
+  }
+}

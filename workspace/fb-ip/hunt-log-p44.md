@@ -1,3 +1,166 @@
+## 2026-11-29 20:30 本轮（fb-hunt-p44）— 完成：读三话题 5 条新帖，0 新目标，未发评论
+
+- agent 健康（v15），Step A/B/B2/D/E/F/G/H 全部 try 1 成功；未见 429/226/344。本轮 20:26 开跑、约 20:40 收尾。
+- 身份核验通过：主页 h2 与 og:title 均为 sarahcook6809 / Dr. Qin Hao，6 条帖子、11 粉丝（与 19:30 轮持平）。opened() 初始为 32、35、65、108（其他轮次在跑，未动）；**44 号轮开始时已关，本轮自己 open(44)（debugging 127.0.0.1:17287），轮末已 close（closed:true），20 秒后复核 opened() 为 32、65、108，is_open(44)=False**（35 在本轮期间由其轮次自行关闭，未动）。
+- 通知：无新增。hair.bycmisha（3d，发型师）待 dm 轮筛查；sevha.ki.divnhi（6d）、moger4123（Nov 21）仍待 dm 轮筛查；ahmed.wakib.79（Nov 20，dm 轮已筛过，无意向）。deb_broadway 最新回复仍是 Nov 20“it's 100% in person.”（已回过），anatomyofthesoul.11（帖主）Nov 20 回复及点赞亦已回过；其余为自家互刷与 gaga。无可回真人评论。
+- 本号六条 Reel 评论区逐条复核：01（Df43_Q8RAC7）自评 + gaga 互刷问视频咨询（计数 3）；02（Df64sepuB6e）自评 1 条，帖子文案已渲染出面提内容（术后 1 个月，含音乐 credit）；03（Df95QHiNj48）自评 1 条，帖子文案仍未渲染出；04（Df-KjQRSqwD）自评 1 条（鼻子文案）；05（DgAg1u7Be09）自评 1 条，帖子文案已渲染出，确为鼻子内容；06（DgAtFuBMEvR）自评 1 条（顾客口吻提问“Listen first, then plan — I like that approach. How do I book a consultation?”），帖子文案仍未渲染出。无真人客户评论。03/06 文案问题仍待发帖轮次核对，猎手轮不改文案。
+- deb_broadway 线：通知页确认 deb 最新回复仍是 Nov 20 那条（已回过），此后未再回，不重复追。
+- 猎手：三话题页滚动后各取 48 条链接，对台账 + 全部既往 newcodes.json 去重后新出 5 条（距 19:30 轮仅 1 小时），全部读成（均 attempt 1），0 目标：
+  - #faceliftrecovery（0 条新）。
+  - #facelift（4 条新）：DfHNfIMkYid（dr.hooman.ganjehkhosravi 4w 波斯语联合提升案例：评论全赞美/同行，无求诊）；DgNPtVnFE1x（dr.fulukasi 2d 马德里 45 岁 ARC 案例：多为 AI/真假质疑与玩笑，jgettz 问地点、mandolinadina 问价均锚定 Dr. Zhu，不碰）；DgJfXETvBqD（onyoops_en 4d 韩国诊所切口科普：0 评论）；DeR8UONDQ0U（drahmadmoukalled 7w 韩国面提线雕推广：全赞美，rowaydafawaz 问是否线雕、marwa_abdelshafyh 索详情、nazringadirli 问价均锚定 Dr. Ahmad，不碰）。
+  - #deepplanefacelift（1 条新）：C6t5POqIo3p（dr.mehmetgencer 133w 2024 年旧帖：0 评论）。
+- 未起草评论、未过 E07、未发任何评论。客资：无（deb 未再回、未留 WhatsApp）。
+- profile 44 已关：close 返回 closed:true；20 秒后复核 opened() 为 32、65、108，is_open(44)=False。
+- 下轮注意：本轮新帖仅 5 条（距上轮仅 1 小时）；问价/提问仍全锚定发帖医生/诊所；deb_broadway 线仍是唯一活对话，下轮优先看她是否回；新关注 hair.bycmisha 待 dm 轮筛查；sarah 03、06 文案仍未渲染、04 鼻子文案请发帖轮次核对。
+
+## 2026-11-29 19:30 本轮（fb-hunt-p44）— 完成：读三话题 16 条新帖，0 新目标，未发评论
+
+- agent 健康（v15），Step A/B/B2/D/E/F/G/H 全部 try 1 成功；未见 429/226/344。本轮 19:26 开跑、约 19:35 收尾。
+- 身份核验通过：主页 h2 与 og:title 均为 sarahcook6809 / Dr. Qin Hao，6 条帖子、11 粉丝（与 18:30 轮持平）。opened() 初始为 32、35、65、108（其他轮次在跑，未动）；**44 号轮开始时已关，本轮自己 open(44)（debugging 127.0.0.1:19183），轮末已 close（closed:true），20 秒后复核 opened() 为 32、65、108，is_open(44)=False**（35 在本轮期间由其轮次自行关闭，未动）。
+- 通知：无新增。hair.bycmisha（3d，发型师）待 dm 轮筛查；sevha.ki.divnhi（6d）、moger4123（Nov 21）仍待 dm 轮筛查；ahmed.wakib.79（Nov 20，dm 轮已筛过，无意向）。deb_broadway 最新回复仍是 Nov 20“it's 100% in person.”（已回过），anatomyofthesoul.11（帖主）Nov 20 回复及点赞亦已回过；其余为自家互刷与 gaga。无可回真人评论。
+- 本号六条 Reel 评论区逐条复核：01（Df43_Q8RAC7）自评 + gaga 互刷问视频咨询（计数 3）；02（Df64sepuB6e）自评 1 条，帖子文案已渲染出面提内容（术后 1 个月，含音乐 credit）；03（Df95QHiNj48）自评 1 条，帖子文案仍未渲染出；04（Df-KjQRSqwD）自评 1 条（鼻子文案）；05（DgAg1u7Be09）自评 1 条，帖子文案已渲染出，确为鼻子内容；06（DgAtFuBMEvR）自评 1 条（顾客口吻提问“Listen first, then plan — I like that approach. How do I book a consultation?”），帖子文案仍未渲染出。无真人客户评论。03/06 文案问题仍待发帖轮次核对，猎手轮不改文案。
+- deb_broadway 线：通知页确认 deb 最新回复仍是 Nov 20 那条（已回过），此后未再回，不重复追。
+- 猎手：三话题页滚动后各取 48 条链接，对台账 + 全部既往 newcodes.json 去重后新出 16 条，全部读成（均 attempt 1），0 目标：
+  - #faceliftrecovery（6 条新）：DgKs15ahRp8（doctor.simmons 3d 恢复期科普：olgakayal 3d 想同时做面提+腹部整形、问帖主组合是否安全，锚定 Dr. Simmons，不碰；islandgirlspraytans 已约咨询，samanthaslavenpublicity 为宣传方，其余为赞美/同行）；DfkFxiGB2-L（drmarclevin 2w 深平面恢复科普：niz04 2w 问价+是否做男士面部，均锚定 Dr. Levin，不碰）；Df3iTjsmpqD（dr.penglift 1w Dr. Peng 3U 案例：0 评论）；De9--nIjZgx（socoplasticsurgery 4w Dr. Kyle Song 恢复期科普：0 评论）；De9ir-nv4-k（infuselifela 4w 术后恢复推广：thelosangelesvibess 仅索帖，非患者）；Df2nQ1moeYd（the_browandsome 1w 面提疤痕遮盖：0 评论）。
+  - #facelift（8 条新）：C9uVJZEpsnj（drbentalei 122w AuraLyft：lizzy_blu3 79w 前“I need this”模糊表态且锚定 Dr. Ben、cha_cha_cha89 与 catesprunk 问切口/疤痕均为锚定该医生的技术提问、gferrazzaofficial 110w 前“买不起”锚定且过旧，其余赞美/挑刺）；Clhycv1rtOy（drkassir 205w 设计师面颈提：anrupaz 23w 前西语问是否无创、anntreska1 203w 前问价，均锚定 Dr. Kassir 且过旧，其余赞美）；Dfvo9VlxjLT（dr_miles_2233 2w Tri-Plane：全 AI/假质疑与玩笑，无求诊，锚定 Dr. Miles）；Dc78y6gB8r3（draldenzhu 12w Diana 土耳其案例：rayana91051 5w 前问价、sara_ariaiee 5w 前自伊朗问术式+费用，均锚定 Dr. Alden Zhu，taniamoraan/nylarasul_786 为“SCULPT44”CTA 回复）；DDQkqsFv8F9（doctor.truesdale 103w：全赞美/吃瓜，锚定 Dr. Truesdale）；DeRm3OKoFUD（dr.zgq_sh 7w 澳洲女士飞上海 Dr. Zhang：0 评论）；CzwYin4rlvV（evelift_official 158w EVELift：uk.alena 1d 前谷歌查价求证、kathyher_77 3d 前问价，均锚定 EVE，其余赞美/AI 质疑）；C76lkDegnYo（5thavenueplasticsurgery 129w Dr. Mascaro：myssy_postop_care 为术后护理商家自推，juli.boruah.5036 91w 前问眉提升总价锚定且过旧，其余赞美）。
+  - #deepplanefacelift（2 条新）：DgMwYRnExXF（nanahospital_eng 3d NANA 韩国深平面推广：0 评论）；DdGrGR5m86L（dr.fulukasi 11w Dr. Zhu ARC 汉堡画家：全赞美/AI 质疑，无求诊）。
+- 未起草评论、未过 E07、未发任何评论。客资：无（deb 未再回、未留 WhatsApp）。
+- profile 44 已关：close 返回 closed:true；20 秒后复核 opened() 为 32、65、108，is_open(44)=False。
+- 下轮注意：本轮新帖 16 条 0 目标、问价/提问仍全锚定发帖医生/诊所；最接近目标的是 doctor.simmons 帖下 olgakayal（3d 前表达想做面提+腹整、问帖主组合安全性），因锚定 Dr. Simmons 未碰——若她后续在别处出现未锚定提问可再评估；deb_broadway 线仍是唯一活对话，下轮优先看她是否回；新关注 hair.bycmisha 待 dm 轮筛查；sarah 03、06 文案仍未渲染、04 鼻子文案请发帖轮次核对。
+
+## 2026-11-29 18:30 本轮（fb-hunt-p44）— 完成：读三话题 24 条新帖，0 新目标，未发评论
+
+- agent 健康（v15），Step A/B/C/C2/F/G/H 全部 try 1 成功；未见 429/226/344。本轮 18:30 开跑、约 18:45 收尾。**Step C 执行中本机执行服务重启了一次**：Step C 已读完 03、04 两帖后被打断，补跑 Step C2 只读 05、06，未重复读 03、04；44 号未受影响。
+- 身份核验通过：主页 h2 与 og:title 均为 sarahcook6809 / Dr. Qin Hao，6 条帖子、11 粉丝（与 05:30 轮持平）。opened() 初始为 32、65、108（其他轮次在跑，未动）；**44 号轮开始时已关，本轮自己 open(44)（debugging 127.0.0.1:1927），轮末已 close（closed:true），20 秒后复核 opened() 为 32、65、108，is_open(44)=False**。
+- 通知：无新增。hair.bycmisha（3d，发型师）待 dm 轮筛查；sevha.ki.divnhi（6d）、moger4123（Nov 21）仍待 dm 轮筛查；ahmed.wakib.79（Nov 20，dm 轮已筛过，无意向）。deb_broadway 最新回复仍是 Nov 20“it's 100% in person.”（已回过），anatomyofthesoul.11（帖主）Nov 20 回复及点赞亦已回过；其余为自家互刷与 gaga。无可回真人评论。
+- 本号六条 Reel 评论区逐条复核：01（Df43_Q8RAC7）自评 + gaga 互刷问视频咨询（计数 3）；02（Df64sepuB6e）自评 1 条，帖子文案已渲染出面提内容（术后 1 个月，含音乐 credit）；03（Df95QHiNj48）自评 1 条，帖子文案仍未渲染出；04（Df-KjQRSqwD）自评 1 条（鼻子文案）；05（DgAg1u7Be09）自评 1 条，帖子文案已渲染出，确为鼻子内容；06（DgAtFuBMEvR）自评 1 条（顾客口吻提问“Listen first, then plan — I like that approach. How do I book a consultation?”），帖子文案仍未渲染出。无真人客户评论。03/06 文案问题仍待发帖轮次核对，猎手轮不改文案。
+- deb_broadway 线：通知页确认 deb 最新回复仍是 Nov 20 那条（已回过），此后未再回，不重复追。
+- 猎手：三话题页滚动后各取 48 条链接，对台账全文 + 既往 new.json 去重后新出 24 条（本轮距 05:30 轮已 13 小时，积累较多），全部读成（均 attempt 1），0 目标：
+  - #faceliftrecovery（9 条新）：DN9GB4pD6zz（peggylynnmarchetti 65w 恢复期怪感自帖：评论者全已术后，val_loves_coffee 想做 ponytail lift 为 60w 前锚定帖主旅程的表态，不碰）；Deuobw6RTMb（ky_mom_79 5w 术后近 1 年：evelyne.vonderhouse 问主刀医生是谁、锚定帖主医生，ohs.hush 周一手术已约，均不碰）；DLAnx6vpx0m（bernyisright 75w 术后第 7 天：_kat.crawford_ 已约 Dr Saltz，katiafernandezre 72w 前“在考虑”锚定帖主医生，margaret_duggan 爱尔兰、只说梦想，均不碰）；DZ3i4l2O7v9（kathleenlisson 22w 恢复期科普：评论者全已术后分享，besttc100 问 Dr Karam 锚定该医生，不碰）；DaYDqG6Cnv9（mustehsanbashir 21w 巴基斯坦诊所恢复科普：0 评论）；DgJWnQOki45（vipps.kr 4d 神经损伤科普：tsukimaro2 17 分钟前“很想做面提、怕做坏”最接近目标，但她在谢 VIP 的医生、锚定 VIP 韩国诊所，按既往口径不碰；其余 francis_tanaka 为 VIP 证言、enriquedeladickey 问 GBS 亦锚定 VIP）；DaCNI8pSVvM（destinationbeautyclinic 22w Jodie 术后 1 年：nikkitimmins75、agringasabe 1w 前问主刀医生是谁、锚定 Dr NJ，不碰）；DgI2BqnThk3（revealplasticsurgery 4d Dr Maser 术后 8 天：bethany.mckenzie“Sign me up!”、lindaelanker“My turn!”均为锚定 Dr Maser 的玩笑/表态，不碰）；DbbZGZ7SV1N（dr.gouldplasticsurgery 17w 恢复真相：评论者全已术后分享，nannieof1 问校车司机需休多久为 17w 前锚定 Dr Gould 的提问，不碰）。
+  - #facelift（7 条新）：DdoWqnXFP5a（drasaria 9w 拒做 40 岁面提长文：helgadathe“以后会去你诊所”锚定 Dr Asaria，marilynegagne 技术提问亦锚定，不碰）；DgQb1pFFCnx（dr.miles99 1d 巴西设计师飞上海：sneha_3000 质疑真假、jamielichtenberg 问“中国？”均锚定 Dr Miles，不碰）；Dft3kn3m-mE（dr.miles99 2w Tri-Plane：avli8789、lisa_maria_teresa_n 问价均锚定 Dr Miles，不碰）；DgPE0AxmxMP（dr.miles_aesthetic 2d 男士面提：全 AI 质疑/玩笑，scartezini“Shut up and take my money”系玩笑，不碰）；De15_FpIuvo（dr.narongdej 5w 泰国面提旅程：0 评论）；DerHtWCG2iL（dr.fulukasi 5w Dr Zhu ARC 56 岁 CEO：仅 1 条赞美）；DKrekvQxTCn（beautybrokerofficial 76w 术后 6 周：padraigan_de_barra 54w 前问价、francisherman86 问是否东海岸，均锚定该经纪方且过旧，不碰）。
+  - #deepplanefacelift（8 条新）：DPkXDLlEgmN（drandrewfrankel 59w 师徒情帖：全同行/赞美，无求诊）；DfUPyhBm4ZP（dr.fulukasi 3w Dr Zhu ARC 39 岁纽约女士：blessed_child505 单词“Interested”锚定 Dr Zhu，tr33ce/loona_hamilton 为 AI 质疑，不碰）；DZ-g5IeD_rv（drthomaswalker 22w 亚特兰大深平面问答：danyolgman、michelemeow、be_happy_4ever25 三人“I need this!”、kyleekreator 问分期、glasscanvas 问局麻，均锚定 Dr Walker，不碰）；DO5yjC9gB_l（beautynurseatx/niptuckclub 61w Dr Ariel Rad 案例：全赞美）；DYdac-Jjapj（careycampbellmd 27w 患者更新照：shoppingwithstormy“This will be me”仅模糊向往、锚定 Dr Campbell，不碰）；Db3EAi4I2Uo（drsametsendur 15w 土耳其 Mayclinik 深平面：adventures_of_little_one、konstantinowna0949、serelsdil、nzmye1972、annastarr.43、lastresort05 六人问价均锚定该土耳其诊所，不碰）；DXskRlgGEdm（eosbeverlyhills/drkeonparsa 30w 男士术后 4 个月：全赞美/同行）；Df_ydaDm9rO（dr.guo99 1w Dr Zhu ARC 温哥华 39 岁：仅 1 条表情赞美）。
+- 未起草评论、未过 E07、未发任何评论。客资：无（deb 未再回、未留 WhatsApp）。
+- profile 44 已关：close 返回 closed:true；20 秒后复核 opened() 为 32、65、108，is_open(44)=False。
+- 下轮注意：本轮新帖 24 条 0 目标、问价/提问仍全锚定发帖医生/诊所；最接近目标的是 vipps.kr 帖下 tsukimaro2（17 分钟前表达想做又怕做坏），因锚定 VIP 未碰——若她后续在别处出现未锚定提问可再评估；deb_broadway 线仍是唯一活对话，下轮优先看她是否回；新关注 hair.bycmisha 待 dm 轮筛查；sarah 03、06 文案仍未渲染、04 鼻子文案请发帖轮次核对。
+
+## 2026-11-29 05:30 本轮（fb-hunt-p44）— 完成：读三话题 8 条新帖，0 新目标，未发评论
+
+- agent 健康（v15），Step A/B/B2/D/E/F/G/H 全部 try 1 成功；未见 429/226/344。本轮 05:27 开跑、约 05:34 收尾。
+- 身份核验通过：主页 h2 与 og:title 均为 sarahcook6809 / Dr. Qin Hao。opened() 初始为 32、35、65、108（其他轮次在跑，未动）；**44 号轮开始时已关，本轮自己 open(44)（debugging 127.0.0.1:1341），轮末已 close（closed:true），20 秒后复核 opened() 为 32、65、108，is_open(44)=False**（35 在本轮期间由其轮次自行关闭，未动）。
+- 通知：无新增。hair.bycmisha（3d，发型师）待 dm 轮筛查；sevha.ki.divnhi（5d）、moger4123（6d）仍待 dm 轮筛查；ahmed.wakib.79（Nov 20，dm 轮已筛过，无意向）。deb_broadway 最新回复仍是 Nov 20“it's 100% in person.”（已回过），anatomyofthesoul.11（帖主）Nov 20 回复及点赞亦已回过；其余为自家互刷与 gaga。无可回真人评论。
+- 本号六条 Reel 评论区逐条复核：01（Df43_Q8RAC7）自评 + gaga 互刷问视频咨询（计数 3）；02（Df64sepuB6e）自评 1 条，帖子文案已渲染出面提内容（术后 1 个月，含音乐 credit）；03（Df95QHiNj48）自评 1 条，帖子文案仍未渲染出；04（Df-KjQRSqwD）自评 1 条（鼻子文案）；05（DgAg1u7Be09）自评 1 条，帖子文案已渲染出，确为鼻子内容；06（DgAtFuBMEvR）自评 1 条（顾客口吻提问“Listen first, then plan — I like that approach. How do I book a consultation?”），帖子文案仍未渲染出。无真人客户评论。03/06 文案问题仍待发帖轮次核对，猎手轮不改文案。
+- deb_broadway 线：通知页确认 deb 最新回复仍是 Nov 20 那条（已回过），此后未再回，不重复追。
+- 猎手：三话题页滚动后各取 48 条链接，对台账 + 全部既往 newcodes.json 去重后新出 8 条，全部读成（均 attempt 1），0 目标：
+  - #faceliftrecovery（4 条新）：Df4O-8_T2Dh（dr.alden66 1w 46 岁微创面提恢复：0 评论）；Df2uQsAmL7t（facialrecoverynurse 1w 术后乘机科普：仅 beyond_the_lift 表情赞美）；DUJVQ9MEZMk（aeris.plasticsurgery 43w 面提术后恢复 5 要点：无可见评论）；DevI6k7HVQj（dr.anooprastogi 5w Meloplasty 恢复分期科普：0 评论，评论已限制）。
+  - #facelift（2 条新）：CmIVnTzrbei（drjacono 206w 旧帖：全赞美/吃瓜，锚定 Dr. Jacono）；DPd90oEDPx3（drgulcankayaaydin 59w 内窥镜颞部面提+猫眼：无可见评论）。
+  - #deepplanefacelift（2 条新）：DdD13OkG6E8（draldenzhu 11w 67 岁深平面：0 评论）；Co-4fkGL62c（drsamrizk 196w 旧帖：全赞美，thetraceytour 问眉提升为 182w 前锚定 Dr. Rizk 的验证型提问，另有推广号刷屏，不碰）。
+- 未起草评论、未过 E07、未发任何评论。客资：无（deb 未再回、未留 WhatsApp）。
+- profile 44 已关：close 返回 closed:true；20 秒后复核 opened() 为 32、65、108，is_open(44)=False。
+- 下轮注意：本轮新帖 8 条（与 04:30 轮持平）；问价仍全锚定发帖医生/诊所或为 0 评论；deb_broadway 线仍是唯一活对话，下轮优先看她是否回；新关注 hair.bycmisha 待 dm 轮筛查；sarah 03、06 文案仍未渲染出，请发帖轮次核对。
+
+## 2026-11-29 04:30 本轮（fb-hunt-p44）— 完成：读三话题 8 条新帖，0 新目标，未发评论
+
+- agent 健康（v15），Step A/D/E/F/G/H 全部 try 1 成功；未见 429/226/344。本轮 04:28 开跑、约 04:50 收尾。
+- 身份核验通过：主页 h2 与 og:title 均为 sarahcook6809 / Dr. Qin Hao。opened() 初始为 32、35、65、108（其他轮次在跑，未动）；**44 号轮开始时已关，本轮自己 open(44)（debugging 127.0.0.1:59724），轮末已 close（closed:true），20 秒后复核 opened() 为 32、65、108，is_open(44)=False**（35 在本轮期间由其轮次自行关闭，未动）。
+- 通知：无新增。hair.bycmisha（3d，发型师）待 dm 轮筛查；sevha.ki.divnhi（5d）、moger4123（6d）仍待 dm 轮筛查；ahmed.wakib.79（Nov 20，dm 轮已筛过，无意向）。deb_broadway 最新回复仍是 Nov 20“it's 100% in person.”（已回过），anatomyofthesoul.11（帖主）Nov 20 回复及点赞亦已回过；其余为自家互刷与 gaga。无可回真人评论。
+- 本号六条 Reel 评论区逐条复核：01（Df43_Q8RAC7）自评 + gaga 互刷问视频咨询（计数 3）；02（Df64sepuB6e）自评 1 条，帖子文案已渲染出面提内容（术后 1 个月面提，含音乐 credit）；03（Df95QHiNj48）自评 1 条，帖子文案仍未渲染出；04（Df-KjQRSqwD）自评 1 条（鼻子文案）；05（DgAg1u7Be09）自评 1 条，帖子文案已渲染出，确为鼻子内容；06（DgAtFuBMEvR）自评 1 条（顾客口吻提问“Listen first, then plan — I like that approach. How do I book a consultation?”），帖子文案仍未渲染出。无真人客户评论。03/06 文案问题仍待发帖轮次核对，猎手轮不改文案。
+- deb_broadway 线：通知页确认 deb 最新回复仍是 Nov 20 那条（已回过），此后未再回，不重复追。
+- 猎手：三话题页滚动后各取 48 条链接，对台账 + 全部既往 newcodes.json 去重后新出 8 条，全部读成（均 attempt 1），0 目标：
+  - #faceliftrecovery（1 条新）：DfUg57wiR6B（evelift_official 3w 佛州 EVELift 诊所 53 岁术后 1 年：全赞美，the_pam_g 问是否不上提以减法令纹为锚定该诊所的技术提问，不碰）。
+  - #facelift（5 条新）：DZaXFMCljZ0（brittanyannbarnes 24w 40 岁面提自帖：kcgators913、abbyally10 称在考虑/看了一年想做，均为 24w 前且锚定帖主旅程与 Dr. Farahmand，不碰）；DceWp3hDh69（dr.jesus.gonzalez 13w 巴塞罗那深平面科普：多条“Consulta”为锚定该医生的 CTA 回复，nurinuri1970 本人已做深平面、seoane_style_peluqueria 仅感慨变老，均不碰）；DbGaFXxjlcS（medistanbuleste 18w 伊斯坦布尔诊所 2 年后案例：仅 1 条非英语赞美）；CRlk4bQMES8（beautyanalyzed 279w 2021 年旧帖：0 评论）；DX7GvJ3CDx5（internationalplasticsurgery916 29w Dr. Lanlan 面提前后对比：全赞美/吃瓜，andreea_qt、shalimarwoods 问“医生是谁”均锚定 Dr. Lanlan 且 26w 前，不碰）。
+  - #deepplanefacelift（2 条新）：DOrScbbD0qG（palmbeachfacialsurgery 62w Dr. Azzi 术式科普：0 评论）；DQ1Jfz_jDCJ（drclaudeaharoni 54w 巴黎深平面术后 60 天：全赞美表情）。
+- 未起草评论、未过 E07、未发任何评论。客资：无（deb 未再回、未留 WhatsApp）。
+- profile 44 已关：close 返回 closed:true；20 秒后复核 opened() 为 32、65、108，is_open(44)=False。
+- 下轮注意：本轮新帖仅 8 条（话题页刷新继续放缓）；问价仍全锚定发帖医生/诊所；deb_broadway 线仍是唯一活对话，下轮优先看她是否回；新关注 hair.bycmisha 待 dm 轮筛查；sarah 03、06 文案未渲染、04 鼻子文案请发帖轮次核对。
+
+## 2026-11-29 03:30 本轮（fb-hunt-p44）— 完成：读三话题 11 条新帖，0 新目标，未发评论
+
+- agent 健康（v15），Step A/D/E/F/G/H 全部 try 1 成功；未见 429/226/344。本轮 03:28 开跑、约 03:47 收尾。
+- 身份核验通过：主页 h2 与 og:title 均为 sarahcook6809 / Dr. Qin Hao。opened() 初始为 32、35、65、108（其他轮次在跑，未动）；**44 号轮开始时已关，本轮自己 open(44)（debugging 127.0.0.1:16546），轮末已 close（closed:true），20 秒后复核 opened() 为 32、65、108，is_open(44)=False**（35 在本轮期间由其轮次自行关闭，未动）。
+- 通知：无新增。hair.bycmisha（3d，发型师）待 dm 轮筛查；sevha.ki.divnhi（5d）、moger4123（6d）仍待 dm 轮筛查；ahmed.wakib.79（Nov 20，dm 轮已筛过，无意向）。deb_broadway 最新回复仍是 Nov 20“it's 100% in person.”（已回过），anatomyofthesoul.11（帖主）Nov 20 回复及点赞亦已回过；其余为自家互刷与 gaga。无可回真人评论。
+- 本号六条 Reel 评论区逐条复核：01（Df43_Q8RAC7）自评 + gaga 互刷问视频咨询（计数 3）；02（Df64sepuB6e）自评 1 条，帖子文案已渲染出面提内容（术后 1 个月面提，含音乐 credit）；03（Df95QHiNj48）自评 1 条，帖子文案仍未渲染出；04（Df-KjQRSqwD）自评 1 条（鼻子文案）；05（DgAg1u7Be09）自评 1 条，帖子文案已渲染出，确为鼻子内容；06（DgAtFuBMEvR）自评 1 条（顾客口吻提问“Listen first, then plan — I like that approach. How do I book a consultation?”），本轮 goto 正常落到帖子页，帖子文案仍未渲染出。无真人客户评论。03/06 文案问题仍待发帖轮次核对，猎手轮不改文案。
+- deb_broadway 线：通知页确认 deb 最新回复仍是 Nov 20 那条（已回过），此后未再回，不重复追。
+- 猎手：三话题页滚动后各取 48 条链接，对台账 + 全部既往 newcodes.json 去重后新出 11 条，全部读成（均 attempt 1），0 目标：
+  - #faceliftrecovery（3 条新）：DfxQHd6iuQx（dr.ramygenaid 1w 阿语恢复指南：仅表情赞美）；Dal84DQkyCM（urbanps.en 20w 首尔诊所恢复时间线：0 评论）；Df8QK47p3bI（restoraaustin_dr.reid 1w Peggy 67 岁 MyEllevate 术后 6 周：0 评论）。
+  - #facelift（2 条新）：DJPHphbI6sG（dr.mehmetgencer 81w CNN 专题旧帖：无可见提问）；DfluelwG0tV（dr.miles_aesthetic 2w Tri-Plane：全 AI/假质疑与玩笑，无求诊，锚定 Dr. Miles）。
+  - #deepplanefacelift（6 条新）：ClKK0NWpgkf（drjacono 209w 伊斯坦布尔旧帖：全赞美/@人，锚定 Dr. Jacono）；DcJUKwxRmwF（austinplasticsurgeon 14w 深平面面提 vs 颈提科普：全赞美/收藏，无提问，锚定该诊所）；DB-CHEfyNs9（drandrewfrankel 107w 旧帖：全赞美，问年龄者 107w 前且锚定该医生）；DfeqIb9NmMU（docamiri_aesthetics 2w 德语直播预告：0 评论）；DfSXXmxlAQv（funtaesthetics 3w 深平面+脂肪+四睑案例：全赞美）；DgIbChJjfDN（drardakucukguven 4d 伦敦/安卡拉全脸面提术后 4 周：全赞美，问年龄者锚定该医生）。
+- 未起草评论、未过 E07、未发任何评论。客资：无（deb 未再回、未留 WhatsApp）。
+- profile 44 已关：close 返回 closed:true；20 秒后复核 opened() 为 32、65、108，is_open(44)=False。
+- 下轮注意：本轮新帖 11 条（与 02:30 轮 9 条持平）；问价仍全锚定发帖医生/诊所；deb_broadway 线仍是唯一活对话，下轮优先看她是否回；新关注 hair.bycmisha 待 dm 轮筛查；sarah 03、06 文案未渲染、04 鼻子文案请发帖轮次核对。
+
+## 2026-11-29 02:30 本轮（fb-hunt-p44）— 完成：读三话题 9 条新帖，0 新目标，未发评论
+
+- agent 健康（v15），Step A/D/E/F/G/H 全部 try 1 成功；未见 429/226/344。本轮 02:26 开跑、约 02:45 收尾。
+- 身份核验通过：主页 h2 与 og:title 均为 sarahcook6809 / Dr. Qin Hao。opened() 初始为 32、35、65、108（其他轮次在跑，未动）；**44 号轮开始时已关，本轮自己 open(44)（debugging 127.0.0.1:51199），轮末已 close（closed:true），20 秒后复核 opened() 为 32、65、108，is_open(44)=False**（35 在本轮期间由其轮次自行关闭、108 在本轮期间由其轮次自行打开，均未动）。
+- 通知：无新增。hair.bycmisha（3d，发型师）待 dm 轮筛查；sevha.ki.divnhi（5d）、moger4123（6d）仍待 dm 轮筛查；ahmed.wakib.79（Nov 20，dm 轮已筛过，无意向）。deb_broadway 最新回复仍是 Nov 20“it's 100% in person.”（已回过），anatomyofthesoul.11（帖主）Nov 20 回复及点赞亦已回过；其余为自家互刷与 gaga。无可回真人评论。
+- 本号六条 Reel 评论区逐条复核：01（Df43_Q8RAC7）自评 + gaga 互刷问视频咨询（计数 3）；02（Df64sepuB6e）自评 1 条，帖子文案已渲染出面提内容（术后 1 个月面提，含音乐 credit）；03（Df95QHiNj48）自评 1 条，帖子文案仍未渲染出；04（Df-KjQRSqwD）自评 1 条（鼻子文案）；05（DgAg1u7Be09）自评 1 条，帖子文案已渲染出，确为鼻子内容；06（DgAtFuBMEvR）自评 1 条（顾客口吻提问“Listen first, then plan — I like that approach. How do I book a consultation?”），帖子文案仍未渲染出。无真人客户评论。03/06 文案问题仍待发帖轮次核对，猎手轮不改文案。
+- deb_broadway 线：通知页确认 deb 最新回复仍是 Nov 20 那条（已回过），此后未再回，不重复追。
+- 猎手：三话题页滚动后各取 48 条链接，对台账 + 全部既往 newcodes.json 去重后新出 9 条，全部读成（均 attempt 1），0 目标：
+  - #faceliftrecovery（4 条新）：DgSY4_DB_Vy（dr.zhang778 4h 面提术后第 2 天换药：0 评论）；DgSbJ8VTScI（aesthetiqfacelift 4h Dr. Wang EDP 面提恢复科普：0 评论）；DXkuK66jTQ_（strongstillme 30w 术后 86 天肿胀日记：elvia_elvia_321 问麻木、已术后，锚定帖主旅程）；DgGunCWhDZs（valeriemehlman 2d 71 岁术后卖备术课程：0 评论）。
+  - #facelift（2 条新）：DVXb-kNEuW-（destinationbeautyclinic 38w 泰国面提旅程：全赞美）；DgFX3RgG38E（dr_miles77 5d Tri-Plane 方案帖：“Plan”CTA 回复 4 条均锚定 Dr. Miles，angeldeharo 问是否 AI、其余玩笑）。
+  - #deepplanefacelift（3 条新）：DL0J-ScTNBi（drphilipjmiller 72w 术后 2 个月案例：sarp033 问微拉皮区别、holly.althouse 问眼下肿块，均 72w 前、锚定 Dr. Miller）；Cz4D349qDql（drmirzafirat 157w 2023 年旧帖：问价者 89–96w 前、均锚定 Dr. Firat）；DgGMbADIxAt（leongplasticsurgery 4d 匹兹堡广告牌案例：全赞美/同行，lovepeace_gg 问激光为锚定 Dr. Leong 的技术提问）。
+- 未起草评论、未过 E07、未发任何评论。客资：无（deb 未再回、未留 WhatsApp）。
+- profile 44 已关：close 返回 closed:true；20 秒后复核 opened() 为 32、65、108，is_open(44)=False。
+- 下轮注意：本轮新帖仅 9 条（话题页刷新放缓）；问价仍全锚定发帖医生/诊所；deb_broadway 线仍是唯一活对话，下轮优先看她是否回；新关注 hair.bycmisha 待 dm 轮筛查；sarah 03、06 文案未渲染、04 鼻子文案请发帖轮次核对。
+
+## 2026-11-29 01:30 本轮（fb-hunt-p44）— 完成：读三话题 4 条新帖，0 新目标，未发评论
+
+- agent 健康（v15），Step A/D/E/F/G/H 全部 try 1 成功，隧道全程稳定；未见 429/226/344。本轮 01:26 开跑、约 01:47 收尾。
+- 身份核验通过：主页 h2 与 og:title 均为 sarahcook6809 / Dr. Qin Hao。opened() 初始为 2、32、35、38、65、67、108（其他轮次在跑，未动）；**44 号轮开始时已关，本轮自己 open(44)（debugging 127.0.0.1:43036），轮末已 close（closed:true），20 秒后复核 opened() 为 2、32、38、65、67、108，is_open(44)=False**（35 在本轮期间由其轮次自行关闭，未动）。
+- 通知：无新增。hair.bycmisha（3d，发型师）待 dm 轮筛查；sevha.ki.divnhi（5d）、moger4123（6d）仍待 dm 轮筛查；ahmed.wakib.79（Nov 20，dm 轮已筛过，无意向）。deb_broadway 最新回复仍是 Nov 20“it's 100% in person.”（已回过），anatomyofthesoul.11（帖主）Nov 20 回复及点赞亦已回过；其余为自家互刷与 gaga。无可回真人评论。
+- 本号六条 Reel 评论区逐条复核：01（Df43_Q8RAC7）自评 + gaga 互刷问视频咨询（计数 3）；02（Df64sepuB6e）自评 1 条，帖子文案已渲染出面提内容（术后 1 个月面提，含音乐 credit）；03（Df95QHiNj48）自评 1 条，帖子文案仍未渲染出；04（Df-KjQRSqwD）自评 1 条（鼻子文案）；05（DgAg1u7Be09）自评 1 条，帖子文案已渲染出，确为鼻子内容；06（DgAtFuBMEvR）自评 1 条（顾客口吻提问“Listen first, then plan — I like that approach. How do I book a consultation?”），本轮 goto 正常落到帖子页（上轮 3 次跳回首页已恢复），帖子文案仍未渲染出。无真人客户评论。03/06 文案问题仍待发帖轮次核对，猎手轮不改文案。
+- deb_broadway 线：通知页确认 deb 最新回复仍是 Nov 20 那条（已回过），此后未再回，不重复追。
+- 猎手：三话题页滚动后各取 48 条链接，对台账 + 全部既往 newcodes.json 去重后新出 4 条，全部读成（均 attempt 1），0 目标：
+  - #faceliftrecovery（0 条新）。
+  - #facelift（2 条新）：DbX1CQaEsVR（vipps.kr 17w 韩国面提费用科普：lazar2449s 问能否内窥镜深平面免全麻、lucero.gonzalez1 索信息、jessie_guru 问是否为美元价、gull13756 问价、cecilialumen 问韩国最佳医生做女儿乳房再手术+自己深平面，均锚定 VIP 韩国诊所；sentimentalandmental 称澳洲已报价 $75k）；DfHHVA0HEcg（curorichina 4w 中国面提 $3,300 限时推广：0 评论）。
+  - #deepplanefacelift（2 条新）：DXsTd53AZdJ（realdrworldwide 30w Dr. Agullo 德州电视特写：outlawvivi 21w 前问 Dr. Agullo 是否做 Ponytail Lift 及价格、锚定该医生；其余全赞美）；DMi5jzdxwWq（drjacono 70w 2025 年 7 月旧帖：caseycolorcreations 问下垂嘴角能否处理、锚定 Dr. Jacono 且过旧；其余全赞美/同行）。
+- 未起草评论、未过 E07、未发任何评论。客资：无（deb 未再回、未留 WhatsApp）。
+- profile 44 已关：close 返回 closed:true；20 秒后复核 opened() 为 2、32、38、65、67、108，is_open(44)=False。
+- 下轮注意：本轮新帖仅 4 条（话题页刷新明显放缓）；问价仍全锚定发帖医生/诊所；deb_broadway 线仍是唯一活对话，下轮优先看她是否回；新关注 hair.bycmisha 待 dm 轮筛查；sarah 03、06 文案未渲染、04 鼻子文案请发帖轮次核对。
+
+## 2026-11-29 00:30 本轮（fb-hunt-p44）— 完成：读三话题 10 条新帖，0 新目标，未发评论
+
+- agent 健康（v15），但本轮隧道全程抖动（curl 52/18 反复）：Step A 首跑被执行服务重启打断（未写 JSON，但 44 号已由该次尝试于 00:28:44 打开，pid 30736）；Step A 重跑时 /opened 连败 2 次后恢复；Step D 首跑 goto/eval 3 次重试全败 curl 52，90 秒后重跑成功；Step E 首跑 14 分钟未完成被手动终止（grep 管道无输出、无法看进度），重跑约 5 分钟完成；Step F/G 各有 1–2 次 curl 18/52 重试后成功。未见 429/226/344。
+- 身份核验通过：主页 h2 与 og:title 均为 sarahcook6809 / Dr. Qin Hao。44 号由本轮中断的首跑打开（debugging 127.0.0.1:21180，pid 30736），属本轮自开，轮末已 close（closed:true），20 秒后复核 opened() 无 44，is_open(44)=False。注意：中途一次 is_open(44) 曾误报 False（隧道抖动时读数不可靠），后以完整 opened() 列表核实 44 一直开着（同 pid/同调试地址）；以后 is_open 误报时以 opened() 全列表为准。
+- 通知：无新增。hair.bycmisha（3d，发型师）待 dm 轮筛查；sevha.ki.divnhi（5d）、moger4123（6d）仍待 dm 轮筛查；ahmed.wakib.79（Nov 20，dm 轮已筛过，无意向）。deb_broadway 最新回复仍是 Nov 20“it's 100% in person.”（已回过），anatomyofthesoul.11（帖主）Nov 20 回复及点赞亦已回过；其余为自家互刷与 gaga。无可回真人评论。
+- 本号六条 Reel 评论区：01（Df43_Q8RAC7）自评 + gaga 互刷；02（Df64sepuB6e）自评 1 条，文案已渲染出（术后 1 个月面提，含音乐 credit）；03（Df95QHiNj48）自评 1 条，文案仍未渲染出；04（Df-KjQRSqwD）自评 1 条（鼻子文案）；05（DgAg1u7Be09）自评 1 条，文案已渲染出（鼻子内容）；06（DgAtFuBMEvR）**本轮 3 次 goto 均未落到帖子页**（两次读到首页信息流、一次读到 direct/inbox，goto 返回 OK 但 location.href 为 instagram.com 或 direct/general），未读到评论区；以通知页无新增为准判定无新增真人评论，03/06 文案问题仍待发帖轮次核对，猎手轮不改文案。DM 收件箱本轮顺带读到为空（与 dm 00:00 轮一致）。
+- 猎手：三话题页滚动后各取 48 条链接，对台账 + 全部既往 newcodes.json 去重后新出 10 条，全部读成，0 目标：
+  - #faceliftrecovery（5 条新）：DcqvNjAldpl（racheluchitelnyc 12w 术后恢复好物：评论者全为要产品清单的“Products”，已术后）；Dc_fbx-DLVG（dr.novis 11w CURRENT Lift：仅赞美，锚定 Dr. Novis）；DgG1nGrTRyJ（dr.alden66 4d：0 评论）；DaPSfV7EQ3t（ekip.kang3 21w 印尼诊所：全赞美/AI 质疑，flowerchild1967“ How long does last”为 18w 前泛问、锚定该诊所）；DWQ9YLviPjf（leeds_privatehospital 35w Dr. Arshad 术后 3 个月：susie_jane73、fern_and_foxglove_interiors、val_wilford、kellyannekornjaca4213、juliemariegibson、saulitisv 六人问价，均问发帖医生本人的价格、且 34–35w 前，不碰）。
+  - #facelift（3 条新）：DdS9MIrFEn7（dr.miles_aesthetic 10w：全 AI 质疑/玩笑，houdadahouk 3d 前阿语问眼睑手术费用、tugce.tozcuu 2d 前土语问法令纹，均锚定 Dr. Miles，不碰）；Ddn-Ve_mjs6（doctor.xiaoxiao 9w Dr. Xi：0 评论）；DeeOagYm3u7（dr.fulukasi 6w Dr. Zhu 纽约 43 岁：全 AI/假质疑，katya_blidar“It's possible make this in Norway?”问能否在挪威做、锚定 Dr. Zhu 且求本地，不碰）。
+  - #deepplanefacelift（2 条新）：DfhTIarG-ng（dr.fulukasi 2w Dr. Zhu 迈阿密 56 岁男士：全 AI/假质疑，mariosroom 问具体术式为验证型、锚定 Dr. Zhu）；DSdKVyQgSeX（drjacono 49w 2025 年 12 月旧帖：全赞美，kerenorcosmetics 41w 前问 Dr. Jacono 在哪做手术、锚定且过旧）。
+- 未起草评论、未过 E07、未发任何评论。客资：无（deb 未再回、未留 WhatsApp）。
+- 下轮注意：三话题新帖 10 条（与 23:30 轮持平）；问价仍全锚定发帖医生/诊所；deb_broadway 线仍是唯一活对话，下轮优先看她是否回；新关注 hair.bycmisha 待 dm 轮筛查；06 帖子页连续 goto 跳回首页，下轮复核能否正常打开；隧道抖动时 is_open 可能误报，以 opened() 全列表为准。
+
+## 2026-11-28 23:30 本轮（fb-hunt-p44）— 完成：读三话题 10 条新帖，0 新目标，未发评论
+
+- agent 健康（v15），Step A/B/B2/D/E/F/G 全部 try 1 成功；未见 429/226/344。本轮 23:30 开跑、约 23:47 收尾。
+- 身份核验通过：主页 h2 与 og:title 均为 sarahcook6809 / Dr. Qin Hao，6 条帖子、11 粉丝（与 22:30 轮持平）。opened() 初始为 32、35、44、65、67、108（其他轮次在跑，未动）；**44 号轮开始时已开（debugging 127.0.0.1:33572，pid 32884，22:22:06 由 dm-p44 22:00 轮打开），本轮只用未开未关——轮末复核 opened() 仍含 44（同 pid/同调试地址），is_open(44)=True，留给 dm 轮继续用**（35 在本轮期间由其轮次自行关闭，未动）。
+- 通知：无新增。hair.bycmisha（3d，发型师）待 dm 轮筛查；sevha.ki.divnhi（5d）、moger4123（6d）仍待 dm 轮筛查；ahmed.wakib.79（Nov 20，dm 轮已筛过，无意向）。deb_broadway 最新回复仍是 Nov 20“it's 100% in person.”（已回过），anatomyofthesoul.11（帖主）Nov 20 回复及点赞亦已回过；其余为自家互刷与 gaga。无可回真人评论。
+- 本号六条 Reel 评论区逐条复核：01（Df43_Q8RAC7）自评 + gaga 互刷问视频咨询（计数 3）；02（Df64sepuB6e）自评 1 条，帖子文案已渲染出面提内容（术后 1 个月面提，含音乐 credit）；03（Df95QHiNj48）自评 1 条，帖子文案仍未渲染出；04（Df-KjQRSqwD）自评 1 条（鼻子文案）；05（DgAg1u7Be09）自评 1 条，帖子文案已渲染出，确为鼻子内容；06（DgAtFuBMEvR）自评 1 条（顾客口吻提问“Listen first, then plan — I like that approach. How do I book a consultation?”），帖子文案仍未渲染出。无真人客户评论。03/06 文案问题仍待发帖轮次核对，猎手轮不改文案。
+- deb_broadway 线：通知页确认 deb 最新回复仍是 Nov 20 那条（已回过），此后未再回，不重复追。
+- 猎手：三话题页滚动后各取 48 条链接，对台账全文子串去重后新出 10 条，全部读成（均 attempt 1），0 目标：
+  - #faceliftrecovery（2 条新）：DdHt9PtJyrX（a.facelift.journey 11w 术后第 1 天日记：评论者全已术后分享/鼓励/赞美，锚定其本人旅程）；DfC5HmevlHv（luxeskinestheticss 4w 前后对比：tassiahanna、tinalouise65、picassofp 三人均问“医生是谁/去哪做的”，均锚定该发帖方，不碰）。
+  - #facelift（3 条新）：DcG0NewiqW4（estecityistanbul 14w Abel 术后 1 年迷你面提：全赞美/AI 质疑，jasonpmonico 14w 前“Where is this. How much”锚定该伊斯坦布尔诊所且过旧）；DfjUCYIGw8i（dr.miles_aesthetic 2w Tri-Plane：玩笑/赞美，yitaointl 为英国美容批发业务想对接、非患者）；DgAQKYklEg2（dr_miles77 1w 男士面提：全 AI 质疑/玩笑/赞美，thedenverdandy 仅发表意见、无求诊）。
+  - #deepplanefacelift（5 条新）：DKfNOaOsMZ8（dr.abraham_isaac 77w 深平面迷你面提：仅 umzayed355 60w 前“How much this”，锚定 Dr. Abraham Isaac 且过旧）；DdWqMK4vS1b（manyfacesofchicago 10w “深平面多少钱”科普帖：jasm1na.bloom、sharonsinardi、rosesfiestasalsa、joymahanaart 问价，tracyfalkson 想约诊、lexjstreck 称生完孩子再做、cassilian/florencia_carmina8 问术式选择，均锚定发帖医生本人；keetstreet84 贴伯明翰本地报价、已在美国本地比价，不碰）；Df-NAR6nTWQ（galleryofcosmeticsurgery/drkevinsadati 1w Rachel 51 岁深平面+CO₂：全赞美/同行，human__flag“60 岁怎么办”仅修辞）；DeERuE-Gizm（dr.xiaohusu 7w Dr. Xiao 深平面科普：0 评论）；DbWnghrjgCT（deepplanebydrd/drdemetri 17w 56 岁术后 5 周：全赞美，skyame2523 问唇提升亦锚定 Dr. Demetri）。
+- 未起草评论、未过 E07、未发任何评论。客资：无（deb 未再回、未留 WhatsApp）。
+- profile 44 未关（轮开始时已由 dm 轮打开，仍在用；复核同 pid/同调试地址仍在列表）。
+- 下轮注意：本轮新帖仅 10 条（话题页刷新放缓）；问价仍全锚定发帖医生/诊所；deb_broadway 线仍是唯一活对话，下轮优先看她是否回；新关注 hair.bycmisha 待 dm 轮筛查；sarah 03、06 文案未渲染、04 鼻子文案请发帖轮次核对。
+
+## 2026-11-28 22:30 本轮（fb-hunt-p44）— 完成：读三话题 9 条新帖，0 新目标，未发评论
+
+- agent 健康（v15），Step A/B/B2/D/E/F/G 全部 try 1 成功；未见 429/226/344。本轮 22:30 开跑、约 22:45 收尾。
+- 身份核验通过：主页 h2 与 og:title 均为 sarahcook6809 / Dr. Qin Hao，6 条帖子、11 粉丝（与 19:30 轮持平）。opened() 初始为 32、35、44、65、67（其他轮次在跑，未动）；**44 号轮开始时已开（debugging 127.0.0.1:33572，pid 32884，22:22:06 由 dm-p44 22:00 轮打开），本轮只用未开未关——轮末复核 opened() 仍含 44（同 pid/同调试地址），is_open(44)=True，留给 dm 轮继续用**（35、5、108 在本轮期间由其轮次自行开关，均未动）。
+- 通知：无新增。hair.bycmisha（2d，发型师）待 dm 轮筛查；sevha.ki.divnhi（5d）、moger4123（6d）仍待 dm 轮筛查；ahmed.wakib.79（Nov 20，dm 轮已筛过，无意向）。deb_broadway 最新回复仍是 Nov 20“it's 100% in person.”（已回过），anatomyofthesoul.11（帖主）Nov 20 回复及点赞亦已回过；其余为自家互刷与 gaga。无可回真人评论。
+- 本号六条 Reel 评论区逐条复核：01（Df43_Q8RAC7）自评 + gaga 互刷问视频咨询（计数 3）；02（Df64sepuB6e）自评 1 条，帖子文案已渲染出面提内容（术后 1 个月面提，含音乐 credit）；03（Df95QHiNj48）自评 1 条，帖子文案仍未渲染出；04（Df-KjQRSqwD）自评 1 条（鼻子文案）；05（DgAg1u7Be09）自评 1 条，帖子文案已渲染出，确为鼻子内容；06（DgAtFuBMEvR）自评 1 条（顾客口吻提问“Listen first, then plan — I like that approach. How do I book a consultation?”），帖子文案仍未渲染出。无真人客户评论。03/06 文案问题仍待发帖轮次核对，猎手轮不改文案。
+- deb_broadway 线：通知页确认 deb 最新回复仍是 Nov 20 那条（已回过），此后未再回，不重复追。
+- 猎手：三话题页滚动后各取 48 条链接（#deepplanefacelift 只取到 27 条），对台账全文子串去重后新出 9 条，全部读成（均 attempt 1），0 目标：
+  - #faceliftrecovery（5 条新）：Df7TJPJG4T-（dr.xiuyuye.cases 1w Dr. Ye Tri-Vector Lift 上海：0 评论，锚定 Dr. Ye）；Ddjbua-jM8M（charlesthornemd 9w 深平面恢复科普：0 评论）；DeE8MY5IAvY（justjayneagain 7w 术后恢复自帖：评论者全已术后分享恢复经历，锚定其本人旅程）；DJqGfwCpgjD（thedanaliz 80w 颈部淋巴引流旧帖：评论者全已术后/问理疗师，锚定帖主旅程）；Df3z9cDn2Zi（ilchiplasticsurgery 1w 首尔 Dr. Moon 术后护理：仅 trissmango 问何时能滑雪，无求诊）。
+  - #facelift（4 条新）：DfTcmf8G-6S（draldenzhu 3w Maya 46 岁韧带提升：habiba 与 sakina52945 问价均锚定 Dr. Alden Zhu）；CL4I89crccv（carloswolfmd 299w 17 年随访旧帖：monialas3895 280w 前想约诊锚定 Dr. Wolf 且过旧）；DgK6L6KNazX（hodgetwins 2d 转 Dr. Levin 61 岁 $45,000 面提：评论全玩笑/比价/吃瓜，无人问在哪约、均锚定 Dr. Levin 案例）；DYrJxJxFKjK（drbentalei 27w 东京案例：全赞美/同行，锚定 Dr. Bentalei）。
+  - #deepplanefacelift（0 条新）。
+- 未起草评论、未过 E07、未发任何评论。客资：无（deb 未再回、未留 WhatsApp）。
+- profile 44 未关（轮开始时已由 dm 轮打开，仍在用；复核同 pid/同调试地址仍在列表）。
+- 下轮注意：本轮新帖仅 9 条（话题页刷新放缓，#deepplanefacelift 只取到 27 条链接）；问价仍全锚定发帖医生/诊所；deb_broadway 线仍是唯一活对话，下轮优先看她是否回；新关注 hair.bycmisha 待 dm 轮筛查；sarah 03、06 文案未渲染、04 鼻子文案请发帖轮次核对。
+
 ## 2026-11-28 19:30 本轮（fb-hunt-p44）— 完成：读三话题 21 条新帖，0 新目标，未发评论
 
 - agent 健康（v15），Step A/D/E/F/G/H 全部 try 1 成功；未见 429/226/344。本轮 19:26 开跑、约 19:38 收尾。
@@ -1703,3 +1866,33 @@
   - **本轮去重修正**：stepF 存的是裸 code、不是 /p/ 链接，18:30 版去重脚本的正则匹配不到、会误报 0 条新帖；已改写为裸 code 去重，并额外对既往各轮 newcodes.json 去重（19:30 轮的台账条目缺失、其 22 条已读帖只在 JSON 里，只对台账去重会重读）。下轮沿用修正版脚本 hunt_p44_1128_2030_dedupe.py。
 - 未起草评论、未过 E07、未发任何评论。客资：无（deb 未再回、未留 WhatsApp）。
 - 下轮注意：三话题新帖本轮仅 8 条（较 19:30 轮 22 条、01:30 轮 24 条明显减少），问价仍几乎全锚定发帖医生；deb_broadway 线仍是唯一活对话，下轮优先看她是否回；新关注 hair.bycmisha 待 dm 轮筛查；sarah 03、06 文案仍未渲染出，请发帖轮次核对。
+
+## 2026-11-28 21:30 本轮（fb-hunt-p44）— 完成：读三话题 11 条新帖，0 新目标，未发评论
+
+- agent 健康（v15），Step A/D/E/F/G/H 全部 try 1 成功；本轮隧道稳定，未见 429/226/344。本轮 21:30 开跑、约 22:05 收尾。
+- 身份核验通过：主页 h2 与 og:title 均为 sarahcook6809 / Dr. Qin Hao。opened() 初始为 32、35、67（其他轮次在跑，未动）；44 号轮开始时已关，本轮自己 open(44)（debugging 127.0.0.1:24859），轮末已 close（closed:true），20 秒后复核 opened() 仅剩 5、32（他轮，未动），is_open(44)=False。
+- 通知：无新增。hair.bycmisha（2d，美发业务号）待 dm 轮筛查；sevha.ki.divnhi（5d）、moger4123（6d）仍待 dm 轮筛查；ahmed.wakib.79（Nov 20，dm 轮已筛过，无意向）。deb_broadway 最新回复仍是 11 月 20 日“it's 100% in person.”（已回过），anatomyofthesoul.11（帖主）11 月 20 日回复及点赞亦已回过；其余为自家互刷与 gaga。无可回真人评论。
+- 本号六条 Reel 评论区逐条复核：01（Df43_Q8RAC7）自评 + gaga 互刷问视频咨询；02（Df64sepuB6e）自评 1 条，帖子文案已渲染出面提内容（术后 1 个月，含音乐 credit）；03（Df95QHiNj48）自评 1 条，帖子文案仍未渲染出；04（Df-KjQRSqwD）自评 1 条（鼻子文案）；05（DgAg1u7Be09）自评 1 条，帖子文案已渲染出，确为鼻子内容；06（DgAtFuBMEvR）自评 1 条（顾客口吻提问），帖子文案仍未渲染出。无真人客户评论。03/06 文案问题仍待发帖轮次核对，猎手轮不改文案。
+- 猎手：三话题页滚动后各取 48 条链接，对台账 + 既往各轮 newcodes.json 去重后新出 11 条，全部读成，0 目标：
+  - #faceliftrecovery（4 条新）：DZE1ivFgliQ（drbertoelbrandt 安特卫普诊所 25w：全赞美/已术后）；DW9RtmdjZOa（strongstillme 33w 患者自帖：mariasmith050 问该帖主医生与价格、jm.savage1 问医生地点、roxannemargadonna/janeroberti 问术式细节，均锚定帖主旅程的患者间对话，按既往口径不碰）；De2Sni_gket（drbrackup 5w：仅赞美）；Dd90TgiySVn（snatchedbh Sofwave 8w：itsactuallykayla/mare_bear94 问 Sofwave/Xerf 费用、somegirljillian 问填充物影响，均锚定发帖诊所的非手术项目）。
+  - #facelift（5 条新）：CmcXdFFPt_q（utahfacialplastics 205w 旧帖：marciar1031 问价、锚定 Dr. Thompson 且过旧）；DgMWPgOmMtG（ignite_53 2d 病毒新闻转载 Helen 4.5 万美元面提：仅赞美）；DgDIHSXjDAi（aestheticmedistanbul 5d：全 AI/假质疑，natiya0 问颈部为验证型、锚定诊所）；DQ599k2ESRc（dr.zhe666666 54w：0 评论）；DgMm7B2m7Ez（dr.xiuyuye.cases Dr. Ye 2d：全“Fake”质疑）。
+  - #deepplanefacelift（2 条新）：DfC7bAIGb2X（admireplasticsurgery Dr. Admire 4w：全赞美/同行，kathiemdunning 为已术后患者致谢）；DdOnadUgLPC（opdrsonerkaraali 10w 男性面提：and_bmcr 担心疤痕为验证型、锚定 Dr. Karaali；其余赞美）。
+- 未起草评论、未过 E07、未发任何评论。客资：无（deb 未再回、未留 WhatsApp）。
+- 下轮注意：三话题新帖本轮 11 条（较 20:30 轮 8 条略多，仍少）；问价仍几乎全锚定发帖医生/诊所；最接近目标的 strongstillme 线评论者均锚定帖主本人，不碰；deb_broadway 线仍是唯一活对话，下轮优先看她是否回；新关注 hair.bycmisha 待 dm 轮筛查；sarah 03、06 文案仍未渲染出，请发帖轮次核对。
+- 2026-11-29 06:26（窗口外跳过）：北京时间 06:26，已过夜里窗口 18:30–次日 06:00，本轮直接结束；未开浏览器、未发任何内容、未碰账号。
+
+## 2026-11-29 07:26 跳过
+- 定时触发 07:30（CST），当前 07:25，已超出夜里窗口 18:30–次日 06:00；按任务体直接结束本轮，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 08:26 fb-hunt-p44 跳过：当前时间在夜里窗口（18:30–次日 06:00）之外，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 09:26 fb-hunt-p44 跳过：当前时间在夜里窗口（18:30–次日 06:00）之外，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 10:26 fb-hunt-p44 跳过：当前时间在夜里窗口（18:30–次日 06:00）之外，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 11:30 CST fb-hunt-p44：窗口外跳过（夜里窗口 18:30–次日 06:00，当前 11:26 CST），未开浏览器、未发任何内容、未碰账号。
+2026-11-29 12:26 窗口外跳过（18:30–06:00 夜里窗口外），未开浏览器、未发评论。
+- 2026-11-29 13:30 CST fb-hunt-p44：窗口外跳过（夜里窗口 18:30–次日 06:00，当前 13:25 CST），未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 14:30 CST fb-hunt-p44：窗口外跳过（夜里窗口 18:30–次日 06:00，当前 14:25 CST），未开浏览器、未发任何内容、未碰账号。
+
+- 2026-11-29 15:25 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 16:26 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+
+## 2026-11-29 17:25 CST 跳过
+- 本轮定时 17:30，当前 17:25，窗口外（窗口 18:30–次日 06:00）。未开浏览器、未发任何内容、未碰账号。

@@ -1,0 +1,37 @@
+{
+  "round": 116,
+  "stage": 1,
+  "health": {
+    "ok": true,
+    "agent": "ixbrowser-agent",
+    "version": 15
+  },
+  "was_open": false,
+  "open": {
+    "ok": true,
+    "profile_id": 35,
+    "debugging_address": "127.0.0.1:31566"
+  },
+  "check": {
+    "ok": true,
+    "profile_id": 35,
+    "title": "Facebook",
+    "url": "https://www.facebook.com/",
+    "account_name": null,
+    "name_source": null,
+    "page_text_sample": " \n首页\n创建帖子\nBertie Harmony，分享你的新鲜事吧！\n创建快拍\n分享照片、视频或文字\n动态帖子\nKelly Gowland\n6天前\n2026年11月21日周六13:14\n6天\n \n·\n5\n赞助内容\n开始投放 TikTok 广告！\ngetstarted.tiktok.com\n红果体育\ngdfsmskj.com",
+    "screenshot": "shots/profile_35.png",
+    "debugging_address": "127.0.0.1:31566"
+  },
+  "identity": {
+    "title": "Facebook",
+    "links": [
+      "https://www.facebook.com/profile.php?id=61591041951030",
+      "https://www.facebook.com/profile.php?id=61591041951030",
+      "https://www.facebook.com/profile.php?id=100092618667742&__cft__[0]=AZjhhnvBNqFopU5UAKaUoq2crESWgqq3O_Ft6vjx9AEHshqRDN5IYrkGP6m8ZN8bu2oXrDBkpuwRB3aqsdSN-AINHvI3JBBlFoEFiatMch2HDYEdTv3OP3TjHg9QxeLYagLfkvO1P0r4t4h9lt-aziOwW73wj0avLj_A9vWlKfslB8bKZR87C4Iv4jZEE1A&__tn__=%3C%3C%2CP-R",
+      "https://www.facebook.com/profile.php?id=100092618667742&__cft__[0]=AZjhhnvBNqFopU5UAKaUoq2crESWgqq3O_Ft6vjx9AEHshqRDN5IYrkGP6m8ZN8bu2oXrDBkpuwRB3aqsdSN-AINHvI3JBBlFoEFiatMch2HDYEdTv3OP3TjHg9QxeLYagLfkvO1P0r4t4h9lt-aziOwW73wj0avLj_A9vWlKfslB8bKZR87C4Iv4jZEE1A&__tn__=-UC%2CP-R"
+    ],
+    "composer": [],
+    "snippet": " \n首页\n创建帖子\nBertie Harmony，分享你的新鲜事吧！\n创建快拍\n分享照片、视频或文字\n动态帖子\nKelly Gowland\n6天前\n2026年11月21日周六13:14\n6天\n \n·\n5\n赞助内容\n红果体育\ngdfsmskj.com\nSaleSmartly全球官方网站：全渠道私域客户沟通工具\napp.salesmartly.com"
+  }
+}

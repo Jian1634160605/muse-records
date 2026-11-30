@@ -1,0 +1,10 @@
+{
+  "health": {
+    "ok": true,
+    "agent": "ixbrowser-agent",
+    "version": 15
+  },
+  "opened_count": 5,
+  "p32_entry": null,
+  "was_open": false
+}

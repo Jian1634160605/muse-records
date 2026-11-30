@@ -1426,3 +1426,181 @@
 - 结论：本轮 4 次主搜索 + 两群动态扫读，**无符合标准的可评目标**（未定+未锚定+真人个人号+非群组帖），**0 条评论发出，无草稿产生、故无 E07 打分**。猎手渠道问题仍待总管定（转非群组公开帖、养号提信任度、或暂停 Jusa 猎手评论），本轮不擅自改道。
 - 异常：本轮 agent 全程稳定，无 curl 52/18、无 429/226/344。
 - 动作：发 0 条；0 客资。轮次结束关 profile 5 成功（close ok）。原始读数：~/workspace/ixbrowser-driver/flows/hunt_p5_20261128_2006_stepA.log、hunt_p5_20261128_2006_stepB.log、hunt_p5_20261128_2006_stepC.log。
+
+## 2026-11-28 21:06 轮次（fb-hunt-p5）
+
+- agent 稳定：/health 首探即通（v15），全程无 curl 52/18、无 429/226/344。
+- 轮开始时 profile 5 未开（was_open False），本轮自行 open（debugging_address 127.0.0.1:12694），轮末 close 成功（closed true），opened() 复核已开列表仅剩 32 号（属其他轮次，未动）。未调 check() 关后复核。
+- 身份核验通过：check 返回 account_name "Dr. Qin Hao Eye Rejuvenation"；首页发帖框 "What's on your mind, Dr. Qin Hao Eye Rejuvenation?"，个人资料链接 profile.php?id=61595765429611（与台账一致）。
+- 通知：仅系统通知（Reel 400 播放里程碑 10h 前——Jusa Reel 仍为 400 播放；Reel 300 播放 6d 前；Reel 就绪×3）；无真人评论可回。
+- FB 搜索 looking for rhinoplasty surgeon：Beverly Hills Rhinoplasty Center: Deepak Dugar 医生页（不碰）；Omar Rene Guevara / Sanaz Harirchian 医生页（不碰）；Louli5920（新群内帖，求土耳其最佳隆鼻医生，19:06 轮已记档，群评论通道已证实封死，不重试）；Anonymous（新群内帖，2027 年 1 月迈阿密飞土耳其初鼻、列 Dr. Tamer Şakrak / Dr. Serkan Sabancıoğlu——锚定，不碰）；TurquoiseGoose7170（功能性鼻问题求医，03:06 轮已判新群内帖，不重试）；Bora Ok 医生页（不碰）；Mustafa Kamal（Dr Ibrar 粉丝帖，不碰）；Lynn Bensen（"Tijuana Plastic Surgery & Medical Tourism" 群内帖，找女性 ENT 修鼻中隔——未加群的群内帖，按 11-17 教训只记下来、不直接评；且为功能性+蒂华纳线，非本号土耳其鼻子线）；Kyle Sharameta（新群内帖，男士鼻求推荐，03:06 轮已判，不重试）；DynamicLizard9457（"Rhinoplasty and Revision Rhinoplasty" 群 573582492318097 内帖，求宽/圆鼻尖细化、要自然女性化效果，未点名医生——符合求助画像，但属未加群的群内帖，只记下来、不直接评）。无可评的非群组目标。
+- FB 搜索 rhinoplasty before after：Linda Williams（旧群内帖，文本混淆字符无法读）；Anonymous 厚皮翻修帖（11-17 轮已评、E07 94、评论被拒，不重复）；Dr. Nima 医生页（不碰）；Beatriz Esp（Dr. Serkan Bariskan 术后 1 月 15 日分享，术后+锚定，不碰）；Surgery Turkey Forum 机构帖（不碰）；Chanelle Lopez Galloway（新群内帖，术后 16 天，不碰）；Bella Defrancesco（新群内帖，刚拆石膏晒鼻，术后，不碰）；Carl Truesdale 医生页（不碰）；Dominic Armiel Delaney（翻修历程术后分享，不碰）。无目标。
+- FB 搜索 nose job：Surgery Turkey Forum 机构帖（不碰）；CapableArugula8934（新群内帖，10 年前隆鼻不满意、正在研究翻修，03:06/05:06 轮已记档，群内帖不重试）；Bright Side 明星鼻前后对比（非求助者，不碰）；Babess Samm（旧群内帖，03:06 轮已判：术后 1 周 + 锚定 Dr. Dogukan Aydeniz Öz，不碰）；Jessica Tawil（术后晒成果，不碰）；Dr. Gary Motykie 医生页（不碰）；Isabella Adriana（新群内帖，术后 11 天，不碰）；Kathy（新群内帖，术后 5 个月 21 天、Dr. Enis Yalcin，术后+锚定，不碰）；Clara V Clinic 诊所帖（不碰）；Ben Bao《The best nose tweak is the one that still looks like you》（已评 E07 97，不重复）。无目标。
+- FB 搜索 rhinoplasty：Elle Pol（已评 E07 94、评论被拒，不重复）；Anonymous "Revision rhinoplasty – I need your help"（新群内帖，术后 9 个月求翻修，术后求助+群内帖，不碰）；CapableArugula8934（同上，群内帖）；Aykut Çakır 医生页（术后 1 周拆石膏，不碰）；Ed Uy（"ILONG REVEAL"，非求助者，不碰）；Hao Loren 非手术隆鼻学术帖（医生/学术，不碰）；NoseNatural "HAS ANYBODY HAD SURGERY WITH HIM?"（新群内帖，锚定特定医生验证帖+群内帖，不碰）；Lara Devgan 医生页（不碰）；Dominic Armiel Delaney（翻修术后分享，不碰）。无目标。
+- 两群动态扫读（只看不评）：旧群 1151025859914944——Den Donohoe（450cc 丰胸术后 7 周分享，非鼻子+术后，不碰）；Ahmed Saeed 耳鼻喉科临床病例手册（医生教材/推广，不碰）；PlayfulAsparagus5561 问 Dr. Mustafa Sağıt 经历（锚定，不碰）。新群 604041441428373——Brave Hummingbird37 问鼻托佩戴时长与晨起肿胀（术后求助，19:06/20:06 轮已判，不碰）；CherryLady1725（1 月独自去伊斯坦布尔初鼻、求独自出行经验——已定行程、问旅行经验非选医生，19:06 轮已记档，不重试）；Anonymous 问 Vepa Silapov 医生与牙贴面（锚定，不碰）；Hannah McKinney（2025 年 10 月 Dr. Selim Turan 鼻中隔成形翻修分享，术后+锚定，不碰）；Anonymous 问鼻翼切口 8 周术后开裂（术后求助，不碰）。两群页均显示 Joined，仍是成员。群评论通道仍被证实封死，本轮未在群里重试。
+- 结论：本轮 4 次主搜索（含滚动重读）+ 两群动态扫读，**无符合标准的可评目标**（未定+未锚定+真人个人号+非群组帖），**0 条评论发出，无草稿产生、故无 E07 打分**。新增记档的两名未加群求助者（Lynn Bensen、DynamicLizard9457）均按 11-17 教训只记下来、不直接评。猎手渠道问题仍待总管定（转非群组公开帖、养号提信任度、或暂停 Jusa 猎手评论），本轮不擅自改道。
+- 异常：本轮 agent 全程稳定，无 curl 52/18、无 429/226/344。
+- 动作：发 0 条；0 客资。轮次结束关 profile 5 成功（close ok）。原始读数：~/workspace/ixbrowser-driver/flows/hunt_p5_20261128_2106_stepA.log、hunt_p5_20261128_2106_stepB.log、hunt_p5_20261128_2106_stepC.log。
+
+## 2026-11-28 22:06 轮次（fb-hunt-p5）
+
+- agent 稳定：/health 首探即通（v15），全程无 curl 52/18、无 429/226/344。
+- 轮开始时 profile 5 未开（was_open False），本轮自行 open（debugging_address 127.0.0.1:8385），轮末 close 成功（closed true），opened() 复核已开列表仅剩 32 号（属其他轮次，未动）。未调 check() 关后复核。
+- 身份核验通过：check 返回 account_name "Dr. Qin Hao Eye Rejuvenation"；首页发帖框 "What's on your mind, Dr. Qin Hao Eye Rejuvenation?"，个人资料链接 profile.php?id=61595765429611（与台账一致）。
+- 通知：仅系统通知（Reel 400 播放里程碑 11h 前——Jusa Reel 仍为 400 播放；Reel 300 播放 6d 前；Reel 就绪×3）；无真人评论可回。
+- FB 搜索 looking for rhinoplasty surgeon：HopefulTulip8303（新群内帖，第三次隆鼻、复杂翻修+肋软骨求推荐——符合求助画像，但属群内帖，群评论通道已证实封死，只记下来、不重试）；Stepanyan Surgical Arts Center / Bora Ok / Paul Louis / Dr Kian 医生页（不碰）；Chase Cooper（Dr. Kapil Saigal 术后 10 个月分享，术后+锚定，不碰）；Plastic Surgery of Short Hills 医生页（不碰）。无可评的非群组目标。
+- FB 搜索 rhinoplasty before after：Linda Williams（旧群内帖，文本混淆字符无法读）；Anonymous 厚皮翻修帖（11-17 轮已评、E07 94、评论被拒，不重复）；Jusa 本号帖（不碰）；Porsha Brooks（问 Dr. Harun Acipayam 意见，锚定，不碰）；Hanna El（术后 4 个月 Dr. Alican Çoktur，术后+锚定，不碰）；Bella Defrancesco（新群内帖，刚拆石膏晒鼻，术后，不碰）；Christopher JH 医生页（不碰）；Surgery Turkey Forum 机构帖（不碰）；Beatriz Esp（Dr. Serkan Bariskan 术后 1 月 15 日分享，术后+锚定，不碰）；Ben Bao《What makes a natural-looking nose?》（已评 E07 97，不重复）。无目标。
+- FB 搜索 nose job：Ben Bao（已评，不重复）；Nicole Spriggs（术后 365 天 + 锚定 Dr. Dilber，不碰）；Bora Ok / dr.resitburakkayan / Dr. Gary Motykie 医生页（不碰）；Anonymous 男士 5 个月前土耳其 Dr. Dogan Pinar 术后分享（术后+锚定，不碰）；Rubs Pacs（新群内帖，翻修求问、已看中 Dr. Muhammed Fatih Evcimik，锚定+群内帖，不碰）。无目标。
+- FB 搜索 rhinoplasty：Linda Williams（旧群内帖）；Anonymous 厚皮翻修帖（已评被拒，不重复）；Devyn Slowik / Providence Facial Plastic 医生页（不碰）；Rex Banquito（已定诊所，不碰）；GiftedCrocodile5813（新群内帖，求民族隆鼻推荐，未点名医生——符合求助画像，但属群内帖，只记下来、不重试）；Ellena Mrt（新群内帖，问 Dr. Kadir Tasasız 评价，锚定，不碰）；Ana-Maria Hăbăşescu（术后 1 个月 Dr. Aykut Çakır，术后+锚定，不碰）；Elisabeth Payne（"Tijuana Plastic Surgery & Medical Tourism" 群内帖，问蒂华纳隆鼻医生/价格/住宿——未加群的群内帖，按 11-17 教训只记下来、不直接评；且为蒂华纳线非本号土耳其鼻子线）；Rhinoplasty Dr Saadat 医生页（不碰）；Ed Uy（非求助者，不碰）；Dr. Gary Motykie 医生页（不碰）。无目标。
+- 两群动态扫读（只看不评）：旧群 1151025859914944——Den Donohoe（450cc 丰胸术后 7 周分享，非鼻子+术后，不碰）；Ahmed Saeed 耳鼻喉科临床病例手册（医生教材/推广，不碰）；PlayfulAsparagus5561 问 Dr. Mustafa Sağıt 经历（锚定，不碰）。新群 604041441428373——Brave Hummingbird37 问鼻托佩戴时长与晨起肿胀（术后求助，不碰）；CherryLady1725（1 月独自去伊斯坦布尔初鼻、求独自出行经验——已定行程、问旅行经验非选医生，19:06 轮已记档，不重试）；Anonymous 问 Vepa Silapov 医生与牙贴面（锚定，不碰）；Hannah McKinney（2025 年 10 月 Dr. Selim Turan 鼻中隔成形翻修分享，术后+锚定，不碰）；Anonymous 问鼻翼切口 8 周术后开裂（术后求助，不碰）。两群页均显示 Joined，仍是成员。群评论通道仍被证实封死，本轮未在群里重试。注：新群首读时页面一度落在 facebook.com/reels/create（未做任何上传操作），重跑 goto 后正常读到群动态。
+- 结论：本轮 4 次主搜索（含滚动重读）+ 两群动态扫读，**无符合标准的可评目标**（未定+未锚定+真人个人号+非群组帖），**0 条评论发出，无草稿产生、故无 E07 打分**。新增记档的群内求助者（HopefulTulip8303、GiftedCrocodile5813、Elisabeth Payne）均因群评论通道封死/未加群无法触达。猎手渠道问题仍待总管定（转非群组公开帖、养号提信任度、或暂停 Jusa 猎手评论），本轮不擅自改道。
+- 异常：本轮 agent 全程稳定，无 curl 52/18、无 429/226/344。
+- 动作：发 0 条；0 客资。轮次结束关 profile 5 成功（close ok）。原始读数：~/workspace/ixbrowser-driver/flows/hunt_p5_20261128_2206_stepA.log、hunt_p5_20261128_2206_stepB.log、hunt_p5_20261128_2206_stepC.log、hunt_p5_20261128_2206_stepC2.log。
+
+## 2026-11-28 23:06 轮次（fb-hunt-p5）
+
+- 身份核验通过：check 返回 account_name "Dr. Qin Hao Eye Rejuvenation"；首页发帖框 "What's on your mind, Dr. Qin Hao Eye Rejuvenation?"，个人资料链接 profile.php?id=61595765429611（与台账一致）。
+- 轮开始时 profile 5 未开（was_open False），本轮自行 open（debugging_address 127.0.0.1:17182），轮末 close 成功（closed true），opened() 复核已开列表仅剩 32/44/65/67/108（属其他轮次，未动）。未调 check() 关后复核。
+- 通知：仅系统通知（Reel 400 播放里程碑 12h 前——Jusa Reel 已从 300 涨到 400 播放；Reel 300 播放 6d/1w 前；Reel 就绪×3）；无真人评论可回。
+- FB 搜索 looking for rhinoplasty surgeon：Dr. Gary Motykie / Dr. Ken Romero 医生页（不碰）；Louli5920（新群内帖，求土耳其最佳隆鼻医生、要自然女性化效果、未点名医生——符合求助画像，**但属群内帖，群评论通道已证实封死，只记下来、不重试**）；TurquoiseGoose7170（新群内帖，鼻中隔偏曲+鼻刺功能性求医，03:06 轮已判群内帖，不重试）；Lynn Bensen（"Tijuana Plastic Surgery & Medical Tourism" 群内帖，找女性 ENT 隆鼻医生、修鼻中隔——未加群的群内帖，按 11-17 教训只记下来、不直接评；且为蒂华纳线非本号土耳其鼻子线）；WarmTangerine5090（新群内帖，14–15 年前美国初鼻不满意、单侧下垂不对称、鼻梁歪斜扁平、上鼻梁疑似瘢痕组织，求翻修推荐——未点名医生、符合求助画像，**但属群内帖，只记下来、不重试**）；The Block-Wheeler Clinic 医生页（不碰）。无可评的非群组目标。
+- FB 搜索 rhinoplasty before after：Linda Williams（旧群内帖，文本混淆字符无法读）；Anonymous 厚皮翻修帖（11-17 轮已评、E07 94、评论被 Admin Assist 拒，不重复）；drnima_md 医生页（不碰）；Surgery Turkey Forum 机构帖（不碰）；Beatriz Esp（Dr. Serkan Bariskan 术后 1 月 15 日分享，术后+锚定，不碰）；Julia Pape（Dr. Mehmet Akif Yildirim 术后 4 个月分享，术后+锚定，不碰）；Hanna El（Dr. Alican Çoktur 术后 4 个月分享，术后+锚定，不碰）；Bella Defrancesco（刚拆石膏晒鼻，术后，不碰）；Sa FoisyTremblay（新群内帖，morph 图问能否实现、要自然不要猪鼻子——属群内帖，群评论通道已证实封死，不重试）；Dominic Armiel Delaney（翻修术后历程分享，不碰）；Khryztian Balingit（前后对比晒图，术后，不碰）。无目标。
+- FB 搜索 nose job：Anonymous 问 Dr. Ali Murat Akkuş 经历（锚定特定医生验证帖，不碰）；Dr. Gary Motykie 医生页（不碰）；Anonymous 男士 5 个月前土耳其 Dr. Dogan Pinar 术后分享（术后+锚定，不碰）；Lily Louise Robson（问某医生隆鼻经历，锚定验证帖，不碰）；Margrita Kassarjian（问有无人在某医生处做过隆鼻，锚定验证帖，不碰）；Kathy（Dr. Enis Yalcin 术后 5 个月 21 天分享，术后+锚定，不碰）；Rubs Pacs（新群内帖，翻修求问、已看中 Dr. Muhammed Fatih Evcimik，锚定+群内帖，不碰）。无目标。
+- FB 搜索 rhinoplasty：Elle Pol（已评 E07 94、评论被 Admin Assist 拒，不重复）；Linda Williams（旧群内帖）；Anonymous 厚皮翻修帖（已评被拒，不重复）；Rex Banquito（已定诊所，不碰）；Tingsong Lim（医生讲座帖，不碰）；Hao Loren（医生学术帖，不碰）；Samantha Reese（鼻中隔成形术后 6 个月分享，术后，不碰）；Dominic Armiel Delaney（术后，不碰）；dr.resitburakkayan 医生页（不碰）；Ben Bao《What makes a natural-looking nose?》（已评 E07 97，不重复）。无目标。
+- 两群动态扫读（只看不评）：旧群 1151025859914944——Den Donohoe（450cc 隆胸术后 7 周分享，非鼻子+术后，不碰）；Ahmed Saeed 耳鼻喉科临床病例手册（医生教材/推广，不碰）；PlayfulAsparagus5561 问 Dr. Mustafa Sağıt 经历（锚定，不碰）。新群 604041441428373——Brave Hummingbird37 问鼻托佩戴时长与晨起肿胀（术后求助，不碰）；CherryLady1725（1 月独自去伊斯坦布尔初鼻、求独自出行经验——已定行程、问旅行经验非选医生，19:06 轮已记档，不重试）；Anonymous 问 Vepa Silapov 医生与牙贴面（锚定，不碰）；Hannah McKinney（2025 年 10 月 Dr. Selim Turan 鼻中隔成形翻修分享，术后+锚定，不碰）；Anonymous 问鼻翼切口 8 周术后开裂（术后求助，不碰）。两群页均显示 Joined，仍是成员。群评论通道仍被证实封死，本轮未在群里重试。
+- 结论：本轮 4 次主搜索（含滚动重读）+ 两群动态扫读，**无符合标准的可评目标**（未定+未锚定+真人个人号+非群组帖），**0 条评论发出，无草稿产生、故无 E07 打分**。新增记档的群内求助者（Louli5920、WarmTangerine5090、Lynn Bensen）均因群评论通道封死/未加群无法触达。猎手渠道问题仍待总管定（转非群组公开帖、养号提信任度、或暂停 Jusa 猎手评论），本轮不擅自改道。
+- 异常：本轮 ixBrowser agent 全程稳定（v15，/health、/opened、/goto、/eval 均一次通过；Step B 脚本因 exec 回显超时被转后台，但正常跑完、日志完整），无 curl 52/18、无 429/226/344。
+- 动作：发 0 条；0 客资。轮次结束关 profile 5 成功（close ok）。原始读数：~/workspace/ixbrowser-driver/flows/hunt_p5_20261128_2306_stepA.log、hunt_p5_20261128_2306_stepB.log、hunt_p5_20261128_2306_stepC.log。
+
+## 2026-11-29 00:06 轮次（fb-hunt-p5）——部分未完成（agent 全程严重抖动）
+
+- agent 严重抖动：/health 首探即通（v15），但 /open、/check、/goto、/eval、/opened 全程反复 curl 52 空回复 / curl 18 传输截断；中途运行环境重启一次，stepB2 脚本无确认结果（exec-log 为 0 字节，无日志落盘；搜索均为只读操作，无副作用，可安全重跑）。未撞 429/226/344。
+- 轮开始时 profile 5 未开（was_open False），本轮自行 open（open 首调报 curl 52，但实际已开；check 随后返回 debugging_address 127.0.0.1:31722，pid 39080，open_time 2026-11-29 00:08:23）。
+- 身份核验通过：check 返回 account_name "Dr. Qin Hao Eye Rejuvenation"；首页发帖框 "What's on your mind, Dr. Qin Hao Eye Rejuvenation?"，个人资料链接 profile.php?id=61595765429611（与台账一致）。
+- 通知：仅系统通知（Reel 400 播放里程碑 13h 前——Jusa Reel 仍为 400 播放；Reel 300 播放 6d 前；Reel 就绪×3）；无真人评论可回。
+- FB 搜索 rhinoplasty（B3 唯一读通的一次）：Elle Pol（已评 E07 94、评论被 Admin Assist 拒，不重复）；Hannah McKinney（Dr. Selim Turan 翻修术后分享，术后+锚定，不碰）；Anonymous 问美国人赴土耳其隆鼻经验（99% 已定某医生，锚定，不碰）；滚动后 Rex Banquito（已定诊所，不碰）；Linda Williams（旧群内帖，文本混淆字符无法读）；Anonymous 厚皮翻修帖（11-17 轮已评、E07 94、评论被拒，不重复）；Anonymous 术后 8 个月额面鼻仍大求助（术后求助，不碰）；Jenn Fuentes（术后 3.5 个月晒前后对比，术后，不碰）。无新目标。
+- FB 搜索 rhinoplasty before after（B4 read2 读通）：Linda Williams（旧群内帖）；Anonymous 厚皮翻修帖（已评被拒，不重复）；Dr. Lieth Momani 医生页（不碰）；Surgery Turkey Forum / Beatriz Esp（Dr. Serkan Bariskan 术后 1 月 15 日分享，术后+锚定，不碰）。无新目标。
+- FB 搜索 looking for rhinoplasty surgeon（B4）：goto 成功但读数错位（read1 落回首页 feed，read2 落到 /friends/requests“目前暂无此内容”），未读到可用搜索结果。
+- FB 搜索 nose job（B3/B4 两轮）：goto 成功但全部读数失败（curl 52/18），未读到内容。
+- 两群动态扫读：旧群 1151025859914944 与新群 604041441428373 的 goto 各失败 3 次（curl 52），均未读到群动态。群评论通道仍被证实封死，本轮未在群里重试。
+- 结论：本轮可读的 2 次搜索均**无符合标准的可评目标**（未定+未锚定+真人个人号+非群组帖），另 2 次搜索与两群动态均因 agent 抖动未读到内容（非“无目标”的结论，是读数缺失）；**0 条评论发出，无草稿产生、故无 E07 打分**。猎手渠道问题仍待总管定（转非群组公开帖、养号提信任度、或暂停 Jusa 猎手评论），本轮不擅自改道。
+- 异常：本轮 agent 抖动为近期最严重一档（11-19 22:06 轮、11-26/27 断连 44.5 小时之后又一次）；stepB2 因运行环境重启无确认结果；close 返回 ok/closed:true，但 opened() 复核当时连续 3 次失败；00:56 补查 opened() 成功，确认 profile 5 已不在已开列表中（2、32、38、44、65、67、108 正被其他轮次占用，未动）。未调 check() 关后复核（会拉起已关 profile）。
+- 动作：发 0 条；0 客资。轮次结束关 profile 5 成功（close ok + opened() 复核确认）。原始读数：~/workspace/ixbrowser-driver/flows/hunt_p5_20261129_0006_stepA.log、hunt_p5_20261129_0006_retryA.log、hunt_p5_20261129_0006_idcheck.log、hunt_p5_20261129_0006_stepB.log、hunt_p5_20261129_0006_stepB3.log、hunt_p5_20261129_0006_stepB4.log、hunt_p5_20261129_0006_stepC2.log、hunt_p5_20261129_0006_close2.log。
+
+## 2026-11-29 01:06 轮次（fb-hunt-p5）
+
+- 轮开始时 profile 5 未开（was_open False），本轮自行 open（debugging_address 127.0.0.1:43945），轮末 close 成功（closed true），opened() 复核 profile 5 已不在已开列表（其余 2、32、38、44、65、67、108 属其他轮次，未动）。未调 check() 关后复核。
+- 身份核验通过：check 返回 account_name "Dr. Qin Hao Eye Rejuvenation"；首页发帖框 "What's on your mind, Dr. Qin Hao Eye Rejuvenation?"，个人资料链接 profile.php?id=61595765429611（与台账一致）。
+- 通知：仅系统通知（Reel 400 播放里程碑 14h 前——Jusa Reel 仍为 400 播放；Reel 300 播放 6d/1w 前；Reel 就绪×3）；无真人评论可回。
+- FB 搜索 looking for rhinoplasty surgeon：Beverly Hills Rhinoplasty Center: Deepak Dugar / Ali Sajjadian 医生页（不碰）；Louli5920（新群内帖，求土耳其最佳隆鼻医生、要自然女性化效果、未点名医生——符合求助画像，**但属群内帖，群评论通道已证实封死，23:06 轮已记档，不重试**）；EnthusiasticElk4979（新群内帖，找经验丰富翻修隆鼻医生、价格不限——符合求助画像，**但属群内帖，只记下来、不重试**）；Houda BN（新群内帖，翻修隆鼻、纠正鼻孔不对称与鼻底问题、不知从何下手——符合求助画像，**但属群内帖，只记下来、不重试**）；PurpleKale6271（问 Dr. Berkay Caytemel，锚定，不碰）；Nantia Ntakou（问某医生评价、价格便宜，锚定验证帖，不碰）；Em Leana（新群内帖，混血民族鼻求推荐、要自然不要芭比鼻——符合求助画像，**但属群内帖，只记下来、不重试**）。无可评的非群组目标。
+- FB 搜索 rhinoplasty before after：Linda Williams（旧群内帖，文本混淆字符无法读）；Anonymous 厚皮翻修帖（11-17 轮已评、E07 94、评论被 Admin Assist 拒，不重复）；Dr. Lieth Momani 医生页（不碰）；Surgery Turkey Forum / Beatriz Esp（Dr. Serkan Bariskan 术后 1 月 15 日分享，术后+锚定，不碰）；Babess Samm（群内帖，30 岁、18–19 岁鼻中隔成形术后考虑翻修的个人经历分享——群内帖，不碰）；Porsha Brooks（问 Dr. Harun Acipayam 意见，锚定，不碰）；Nohaila No（术后 3 个月晒前后对比，术后，不碰）；Hanna El（Dr. Alican Çoktur 术后 4 个月分享，术后+锚定，不碰）；Dominic Armiel Delaney（翻修术后历程分享，不碰）；Eleonora Parente（Dr. Erdogan Umut 术后 3 个月分享，术后，不碰）；Dr. Mehmet Yıldıran 医生页（不碰）。无目标。
+- FB 搜索 nose job：Rachel Macgregor（新群内帖，求推荐让鼻子变小变自然的最佳医生——符合求助画像，**但属群内帖，只记下来、不重试**）；dr.resitburakkayan 医生页（不碰）；Surgery Turkey Forum / Anonymous 男士 5 个月前土耳其 Dr. Dogan Pinar 术后分享（术后+锚定，不碰）；Aleksandra Nadrowska（新群内帖，将做翻修、求最佳选择——符合求助画像，**但属群内帖，只记下来、不重试**）；Lily Louise Robson（问某医生隆鼻经历，锚定验证帖，不碰）；Anonymous（新群内帖，求翻修医生推荐、鼻短上翘想变自然修长——符合求助画像，**但属群内帖，只记下来、不重试**）；Margrita Kassarjian（问有无人在某医生处做过隆鼻，锚定验证帖，不碰）；Bryana Grace（下月已定某医生做隆鼻、问评价，锚定+已定，不碰）。无目标。
+- FB 搜索 rhinoplasty：Elle Pol（已评 E07 94、评论被 Admin Assist 拒，不重复）；Hannah McKinney（Dr. Selim Turan 翻修术后分享，术后+锚定，不碰）；CapableArugula8934（新群内帖，10 年前隆鼻、鼻根植骨后鼻子显壮、求翻修——符合求助画像，**但属群内帖，只记下来、不重试**）；Rex Banquito（已定诊所，不碰）；Linda Williams（旧群内帖）；Anonymous 厚皮翻修帖（已评被拒，不重复）；Jenn Fuentes（术后 3.5 个月晒前后对比，术后，不碰）；Samantha Reese（鼻中隔成形术后 6 个月分享，术后，不碰）。无目标。
+- 两群动态扫读（只看不评）：旧群 1151025859914944——Den Donohoe（450cc 隆胸术后 7 周分享，非鼻子+术后，不碰）；Ahmed Saeed 耳鼻喉科临床病例手册（医生教材/推广，不碰）；PlayfulAsparagus5561 问 Dr. Mustafa Sağıt 经历（锚定，不碰）。新群 604041441428373——Brave Hummingbird37 问鼻托佩戴时长与晨起肿胀（术后求助，不碰）；CherryLady1725（1 月独自去伊斯坦布尔初鼻、求独自出行经验——已定行程、问旅行经验非选医生，19:06 轮已记档，不重试）；Anonymous 问 Vepa Silapov 医生与牙贴面（锚定，不碰）；Hannah McKinney（2025 年 10 月 Dr. Selim Turan 鼻中隔成形翻修分享，术后+锚定，不碰）；Anonymous 问鼻翼切口 8 周术后开裂（术后求助，不碰）。两群页均显示 Joined，仍是成员。群评论通道仍被证实封死，本轮未在群里重试。
+- 结论：本轮 4 次主搜索（含滚动重读）+ 两群动态扫读，**无符合标准的可评目标**（未定+未锚定+真人个人号+非群组帖），**0 条评论发出，无草稿产生、故无 E07 打分**。新增记档的群内求助者（EnthusiasticElk4979、Houda BN、Em Leana、Rachel Macgregor、Aleksandra Nadrowska、Anonymous 短翘鼻翻修、CapableArugula8934）均因群评论通道封死无法触达。猎手渠道问题仍待总管定（转非群组公开帖、养号提信任度、或暂停 Jusa 猎手评论），本轮不擅自改道。
+- 异常：本轮 agent 全程稳定（v15，/health、/open、/check、/goto、/eval、/opened 均一次通过），与 00:06 轮的严重抖动（curl 52/18 反复）形成对比——抖动已自行恢复，无 429/226/344。
+- 动作：发 0 条；0 客资。轮次结束关 profile 5 成功（close ok + opened() 复核确认）。原始读数：~/workspace/ixbrowser-driver/flows/hunt_p5_20261129_0106_stepA.log、hunt_p5_20261129_0106_stepB3.log、hunt_p5_20261129_0106_stepC2.log、hunt_p5_20261129_0106_close2.log。
+
+## 2026-11-29 02:06 轮次（fb-hunt-p5）
+
+- 轮开始时 profile 5 未开（was_open False），本轮自行 open（debugging_address 127.0.0.1:36864，pid 37484，open_time 2026-11-29 02:07:54），轮末 close 成功（closed true），opened() 复核 profile 5 已不在已开列表（其余 32/65/108 属其他轮次，未动）。未调 check() 关后复核。
+- 身份核验通过：本轮界面为中文，check 返回 account_name null（name_source null，属界面语言导致的读数差异）；eval 读到个人资料链接 profile.php?id=61595765429611（与台账一致），首页文案“秦昊医生，您在考虑眼部年轻化吗？”，各帖评论框署名均为“Comment as Dr. Qin Hao Eye Rejuvenation”。按手册以个人资料链接为准，身份确认无误。
+- 通知：仅系统通知（Reel 400 播放里程碑 15h 前——Jusa Reel 仍为 400 播放；Reel 300 播放 6d/1w 前；Reel 就绪×3）；无真人评论可回。
+- FB 搜索 looking for rhinoplasty surgeon：Louli5920（新群内帖，求土耳其最佳隆鼻医生、要自然女性化效果——符合求助画像，**但属群内帖，群评论通道已证实封死，23:06 轮已记档，不重试**）；Beverly Hills Rhinoplasty Center: Deepak Dugar 医生页（不碰）；Houda BN（新群内帖，翻修隆鼻纠正鼻孔不对称与鼻底问题，01:06 轮已记档，不重试）；Nantia Ntakou（问某医生评价、价格便宜，锚定验证帖，不碰）；Pahhip America（翻修咨询推广帖，不碰）；EnthusiasticElk4979（新群内帖，找经验丰富翻修隆鼻医生、价格不限，01:06 轮已记档，不重试）；TurquoiseGoose7170（新群内帖，鼻中隔偏曲+鼻刺功能性求医，已记档，不重试）；Gabrielle Ilioi（正在与 Dr. Furkan Ozer 接洽、问其近期手术经历，锚定特定医生，不碰）；Drmiles Good 医生页（不碰）；Ellaf Al-Tamimi（分享自己如何选隆鼻医生的经历，已做完、非求助者，不碰）。无可评的非群组目标。
+- FB 搜索 rhinoplasty before after：Linda Williams（旧群内帖，文本混淆字符无法读）；Anonymous 厚皮翻修帖（11-17 轮已评、E07 94、评论被拒，不重复）；drnima_md 医生页（“Only people who follow this Page for more than 24 hours can comment”，不碰）；Surgery Turkey Forum / Beatriz Esp（Dr. Serkan Bariskan 术后 1 月 15 日分享，术后+锚定，不碰）；Carl Truesdale, M.D. 医生页（不碰）；Sa FoisyTremblay（新群内帖，morph 图问能否实现、要自然不要猪鼻子，23:06 轮已记档，不重试）；Babess Samm（群内帖，30 岁、18–19 岁鼻中隔成形术后考虑翻修的个人经历分享，01:06 轮已记档，不碰）；Porsha Brooks（问 Dr. Harun Acipayam 意见，锚定，不碰）；Eleonora Parente（Dr. Erdogan Umut 术后 3 个月分享，术后，不碰）；Ben Bao《What makes a natural-looking nose?》（已评 E07 97，不重复）。无目标。
+- FB 搜索 nose job：Aleksandra Nadrowska（新群内帖，将做翻修、求最佳选择，01:06 轮已记档，不重试）；Dr. Lieth Momani 医生页（不碰）；Anonymous 男士 5 个月前土耳其 Dr. Dogan Pinar 术后分享（术后+锚定，不碰）；Hannah Conway（肋软骨隆鼻术后经验分享，术后，不碰）；Thesculptdiary（趋势贴，非求助者，不碰）；Nicole Chanelle（“Having my nose done changed my life”术后分享，不碰）；dr.resitburakkayan 医生页（不碰）；Ben Bao《The best nose tweak is the one that still looks like you》（创作者科普帖，非求助者，不碰）；Hannah Mae（术后 1 年 10 个月分享，术后，不碰）。无目标。
+- FB 搜索 rhinoplasty：Elle Pol（已评 E07 94、评论被 Admin Assist 拒，不重复）；Nader Sabo 医生推广页（不碰）；Rex Banquito（已定诊所，不碰）；Linda Williams（旧群内帖）；Anonymous 厚皮翻修帖（已评被拒，不重复）；Jenn Fuentes（术后 3.5 个月晒芭比鼻前后对比，术后，不碰）；Dr Vladimir Grigoryants 医生页（不碰）；Isabella Adriana（术后 11 天分享，术后，不碰）；Charlotte Knight（趋势贴，非求助者，不碰）。无目标。
+- 两群动态扫读（只看不评）：旧群 1151025859914944——Den Donohoe（450cc 隆胸术后 7 周分享，非鼻子+术后，不碰）；Ahmed Saeed 耳鼻喉科临床病例手册（医生教材/推广，不碰）；PlayfulAsparagus5561 问 Dr. Mustafa Sağıt 经历（锚定，不碰）。新群 604041441428373——Brave Hummingbird37 问鼻托佩戴时长与晨起肿胀（术后求助，不碰）；CherryLady1725（1 月独自去伊斯坦布尔初鼻、求独自出行经验——已定行程、问旅行经验非选医生，19:06 轮已记档，不重试）；Anonymous 问 Vepa Silapov 医生与牙贴面（锚定，不碰）；Hannah McKinney（2025 年 10 月 Dr. Selim Turan 鼻中隔成形翻修分享，术后+锚定，不碰）；Anonymous 问鼻翼切口 8 周术后开裂（术后求助，不碰）。两群页均显示 Joined，仍是成员。群评论通道仍被证实封死，本轮未在群里重试。
+- 结论：本轮 4 次主搜索（含滚动重读）+ 两群动态扫读，**无符合标准的可评目标**（未定+未锚定+真人个人号+非群组帖），**0 条评论发出，无草稿产生、故无 E07 打分**。本轮新见求助画像均为群内帖或锚定帖（Gabrielle Ilioi 锚定 Dr. Furkan Ozer；Ellaf Al-Tamimi 为已做完的经验分享者），均不碰。猎手渠道问题仍待总管定（转非群组公开帖、养号提信任度、或暂停 Jusa 猎手评论），本轮不擅自改道。
+- 异常：本轮 agent 全程稳定（v15，/health、/open、/check、/goto、/eval、/opened 均一次通过），与 00:06 轮的严重抖动（curl 52/18 反复）形成对比——抖动已自行恢复，无 429/226/344。
+- 动作：发 0 条；0 客资。轮次结束关 profile 5 成功（close ok + opened() 复核确认）。原始读数：~/workspace/ixbrowser-driver/flows/hunt_p5_20261129_0206_stepA.log、hunt_p5_20261129_0206_stepB3.log、hunt_p5_20261129_0206_stepC2.log、hunt_p5_20261129_0206_close2.log。
+
+## 2026-11-29 03:06 轮次（fb-hunt-p5）
+
+- 轮开始时 profile 5 未开（was_open False），本轮自行 open（debugging_address 127.0.0.1:40424，pid 16896，open_time 2026-11-29 03:08:41），轮末 close 成功（close ok/closed:true；opened() 首查列表滞后仍显示在列，补关一次报 code=1009 Process not found——首关实际已杀进程，opened() 复核确认 profile 5 已不在已开列表中，32/65/108 属其他轮次，未动）。未调 check() 关后复核（会拉起已关 profile）。
+- 身份核验通过：check 返回 account_name null（中文界面导致，与 02:06 轮相同）；eval 读到个人资料链接 profile.php?id=61595765429611（与台账一致），首页文案“秦昊医生，您在考虑眼部年轻化吗？”。按手册以个人资料链接为准，身份确认无误。
+- 通知：仅系统通知（Reel 400 播放里程碑 16h 前——Jusa Reel 仍为 400 播放；Reel 300 播放 6d 前；Reel 就绪×3）；无真人评论可回。
+- FB 搜索 looking for rhinoplasty surgeon：Beverly Hills Rhinoplasty Center: Deepak Dugar / Omar Rene Guevara / Sanaz Harirchian / Drmathew Pc / Jacob Gerzenshtein / Dr zhang wang / Vijay Kumar Khatri / West London ENT 医生页（不碰）；Houda BN（新群内帖，翻修隆鼻纠正鼻孔不对称与鼻底问题，01:06 轮已记档，群评论通道已证实封死，不重试）；Kyle Sharameta（新群内帖，男士鼻求推荐，03:06 轮已判群内帖，不重试）。无可评的非群组目标。
+- FB 搜索 rhinoplasty before after：Linda Williams（旧群内帖，文本混淆字符无法读）；Anonymous 厚皮翻修帖（11-17 轮已评、E07 94、评论被拒，不重复）；Dr. Gary Motykie / Carl Truesdale 医生页（不碰）；Kamala Aljanova（旧群内帖，术后分享，群内帖，不碰）；Nohaila No（新群内帖，术后 3 个月晒前后对比，术后+群内帖，不碰）；Porsha Brooks（新群内帖，问 Dr. Harun Acipayam 意见，锚定，不碰）；LoyalCelery2957（新群内帖，术后 2 个月求反馈，术后求助+群内帖，不碰）；Nicole Canarias（术后 3 周分享，术后，不碰）；Eleonora Parente（新群内帖，Dr. Erdogan Umut 术后 3 个月，术后+锚定，不碰）；Dominic Armiel Delaney（翻修术后历程分享，术后，不碰）。无目标。
+- FB 搜索 nose job：Aleksandra Nadrowska（新群内帖，将做翻修、求最佳选择，01:06 轮已记档，群内帖不重试）；Dr. Gary Motykie 医生页（不碰）；Babess Samm（旧群内帖，03:06 轮已判：术后 1 周 + 锚定 Dr. Dogukan Aydeniz Öz，不碰）；Ben Bao《The best nose tweak is the one that still looks like you》（已评 E07 97，不重复）；Hannah Mae（术后 1 年 10 个月分享，术后，不碰）；Nicole Chanelle（术后分享，不碰）；Rhinoplasty with Dr Mehmet 医生页（不碰）；Rubs Pacs（新群内帖，翻修求问、已看中 Dr. Muhammed Fatih Evcimik，锚定+群内帖，不碰）；Isabella Adriana（新群内帖，术后 11 天晒鼻，术后，不碰）；Surgery Turkey Forum / Anonymous（阿尔巴尼亚医生帖，属新群内帖、锚定特定医生，不碰）；Hannah Conway（肋软骨隆鼻术后经验分享，术后，不碰）。无目标。
+- FB 搜索 rhinoplasty：Elle Pol（旧群内帖，已评 E07 94、评论被拒，不重复）；Hannah McKinney（新群内帖，Dr. Selim Turan 翻修术后分享，术后+锚定，不碰）；Natural Glow Organic Skin Care（术后 6 天分享，术后，不碰）；Matt May / Park & Rebowe Clinic / Rahul Gogoi / Devyn Slowik / Lucas Bryant 医生页（不碰）；Caitlin Lyndon（术后 2 周分享，术后，不碰）；Nicole Lynn（新群内帖，术后 3 个月翻修分享，术后，不碰）；The Block-Wheeler Clinic 医生页（不碰）；Olivia Maree Granter（新群内帖，Dr. Mehmet Erdil 术后 3 周，术后+锚定，不碰）。无目标。
+- 两群动态扫读（只看不评）：旧群 1151025859914944——Den Donohoe（450cc 隆胸术后 7 周分享，非鼻子+术后，不碰）；Ahmed Saeed 耳鼻喉科临床病例手册（医生教材/推广，不碰）；PlayfulAsparagus5561 问 Dr. Mustafa Sağıt 经历（锚定，不碰）。新群 604041441428373（成员 59.5K，页顶显示 Joined，仍是成员）——BraveHummingbird37 问鼻托佩戴时长与晨起肿胀（术后求助，不碰）；CherryLady1725（1 月独自去伊斯坦布尔初鼻、求独自出行经验——已定行程、问旅行经验非选医生，19:06 轮已记档，不重试）；Hannah McKinney（2025 年 10 月 Dr. Selim Turan 鼻中隔成形翻修分享，术后+锚定，不碰）；Anonymous 问鼻翼切口 8 周术后开裂（术后求助，不碰）。群评论通道仍被证实封死，本轮未在群里重试。
+- 结论：本轮 4 次主搜索（含滚动重读）+ 两群动态扫读，**无符合标准的可评目标**（未定+未锚定+真人个人号+非群组帖），**0 条评论发出，无草稿产生、故无 E07 打分**。本轮未见新的群内求助者。猎手渠道问题仍待总管定（转非群组公开帖、养号提信任度、或暂停 Jusa 猎手评论），本轮不擅自改道。
+- 异常：本轮 agent 全程稳定（v15，/health、/open、/check、/goto、/eval 均一次通过），无 curl 52/18、无 429/226/344；唯一小异常是 close 后 opened() 首查列表滞后（首关已生效，补关报 Process not found，二次复核确认已关）。
+- 动作：发 0 条；0 客资。轮次结束关 profile 5 成功（close ok + opened() 复核确认）。原始读数：~/workspace/ixbrowser-driver/flows/hunt_p5_20261129_0306_stepA.log、hunt_p5_20261129_0306_stepB3.log、hunt_p5_20261129_0306_stepC2.log、hunt_p5_20261129_0306_close2.log。
+
+## 2026-11-29 04:06 轮次（fb-hunt-p5）
+
+- agent 稳定：/health 首探即通（v15），全程无 curl 52/18、无 429/226/344。
+- 轮开始时 profile 5 未开（was_open False），本轮自行 open（debugging_address 127.0.0.1:48198，pid 4944，open_time 2026-11-29 04:08:10），轮末 close 成功（closed true），opened() 复核 profile 5 已不在已开列表（其余 32/65/108 属其他轮次，未动）。未调 check() 关后复核。
+- 身份核验通过：check 返回 account_name "Dr. Qin Hao Eye Rejuvenation"；首页发帖框 "What's on your mind, Dr. Qin Hao Eye Rejuvenation?"，个人资料链接 profile.php?id=61595765429611（与台账一致）。
+- 通知：仅系统通知（Reel 400 播放里程碑 17h 前——Jusa Reel 仍为 400 播放；Reel 300 播放 6d 前；Reel 就绪×3）；无真人评论可回。
+- FB 搜索 looking for rhinoplasty surgeon：Beverly Hills Rhinoplasty Center: Deepak Dugar / Omaha Face / Dr zhang wang / David Phillips M.D. 医生页（不碰）；Houda BN（新群内帖，翻修鼻孔不对称，01:06 轮已记档，群评论通道已证实封死，不重试）；EnthusiasticElk4979（新群内帖，找经验丰富翻修医生、价格不限，01:06 轮已记档，不重试）；Nantia Ntakou（新群内帖，问某医生评价、价格便宜，锚定验证帖，不碰）；PurpleKale6271（新群内帖，问 Dr. Berkay Caytemel，锚定，不碰）；Bellora Beauty 诊所页（不碰）；Ben Bao《The best nose tweak is the one that still looks like you》（已评 E07 97，不重复）。无可评的非群组目标。
+- FB 搜索 rhinoplasty before after：Linda Williams（旧群内帖，文本混淆字符无法读）；Anonymous 厚皮翻修帖（11-17 轮已评、E07 94、评论被拒，不重复）；Dr. Lieth Momani 医生页（不碰）；Surgery Turkey Forum 机构帖（不碰）；Beatriz Esp（Dr. Serkan Bariskan 术后 1 月 15 日分享，术后+锚定，不碰）；Hanna El（Dr. Alican Çoktur 术后 4 个月分享，术后+锚定，不碰）；Nohaila No（新群内帖，术后 3 个月晒前后对比，术后+群内帖，不碰）；Babess Samm（群内帖，03:06 轮已判：术后 1 周 + 锚定 Dr. Dogukan Aydeniz Öz，不碰）；Porsha Brooks（问 Dr. Harun Acipayam 意见，锚定，不碰）；Dominic Armiel Delaney（翻修术后历程分享，术后，不碰）；Eleonora Parente（Dr. Erdogan Umut 术后 3 个月分享，术后+锚定，不碰）。无目标。
+- FB 搜索 nose job：Dr. Gary Motykie / Dr. Lieth Momani 医生页（不碰）；Babess Samm（群内帖，已判，不碰）；Martin Thompson 医生页（不碰）；Hannah McKinney（Dr. Selim Turan 翻修术后分享，术后+锚定，不碰）；Rhinoplasty with Dr Mehmet 医生页（不碰）；Surgery Turkey Forum 机构帖（不碰）；CapableArugula8934（新群内帖，10 年前隆鼻求翻修，01:06 轮已记档，群内帖不重试）；Hannah Mae（术后 1 年 10 个月分享，术后，不碰）。无目标。
+- FB 搜索 rhinoplasty：Linda Williams（旧群内帖）；Anonymous 厚皮翻修帖（已评被拒，不重复）；Hannah McKinney（术后+锚定，不碰）；Natural Glow Organic Skin Care（术后 6 天拆石膏分享，术后，不碰）；Charlotte Knight（趋势贴，非求助者，不碰）；Rex Banquito（已定诊所，不碰）；Dr. Aishin Akiyama 医生页（术后 1 年，不碰）；Nicole Spriggs（术后 365 天 + 锚定 Dr. Dilber，不碰）；Junell Aian NC（术后 14 天 + 锚定 Dr. Arvin Roy Reyes，不碰）；Bora Ok 医生页（不碰）。无目标。
+- 两群动态扫读（只看不评）：旧群 1151025859914944——Den Donohoe（450cc 隆胸术后 7 周分享，非鼻子+术后，不碰）；Ahmed Saeed 耳鼻喉科临床病例手册（医生教材/推广，不碰）；PlayfulAsparagus5561 问 Dr. Mustafa Sağıt 经历（锚定，不碰）。新群 604041441428373（成员 59.5K，页顶显示 Joined，仍是成员）——BraveHummingbird37 问鼻托佩戴时长与晨起肿胀（术后求助，不碰）；CherryLady1725（1 月独自去伊斯坦布尔初鼻、求独自出行经验——已定行程、问旅行经验非选医生，19:06 轮已记档，不重试）；Hannah McKinney（2025 年 10 月 Dr. Selim Turan 鼻中隔成形翻修分享，术后+锚定，不碰）；Anonymous 问鼻翼切口 8 周术后开裂（术后求助，不碰）。群评论通道仍被证实封死，本轮未在群里重试。
+- 结论：本轮 4 次主搜索（含滚动重读）+ 两群动态扫读，**无符合标准的可评目标**（未定+未锚定+真人个人号+非群组帖），**0 条评论发出，无草稿产生、故无 E07 打分**。本轮未见新的群内求助者。猎手渠道问题仍待总管定（转非群组公开帖、养号提信任度、或暂停 Jusa 猎手评论），本轮不擅自改道。
+- 异常：本轮 agent 全程稳定（v15，/health、/open、/check、/goto、/eval、/opened 均一次通过），无 curl 52/18、无 429/226/344。
+- 动作：发 0 条；0 客资。轮次结束关 profile 5 成功（close ok + opened() 复核确认）。原始读数：~/workspace/ixbrowser-driver/flows/hunt_p5_20261129_0406_stepA.log、hunt_p5_20261129_0406_stepB3.log、hunt_p5_20261129_0406_stepC2.log、hunt_p5_20261129_0406_close2.log。
+
+## 2026-11-29 05:06 轮次（fb-hunt-p5）
+
+- agent 稳定：/health 首探即通（v15），全程无 curl 52/18、无 429/226/344。
+- 轮开始时 profile 5 未开（was_open False），本轮自行 open（debugging_address 127.0.0.1:19271，pid 41188，open_time 2026-11-29 05:07:59），轮末 close 成功（closed true），opened() 复核 profile 5 已不在已开列表（其余 32/65/108 属其他轮次，未动）。未调 check() 关后复核。
+- 身份核验通过：check 返回 account_name null（中文界面导致，与 02:06/03:06 轮相同）；eval 读到个人资料链接 profile.php?id=61595765429611（与台账一致），首页文案“秦昊医生，您在考虑眼部年轻化吗？”。按手册以个人资料链接为准，身份确认无误。
+- 通知：仅系统通知（Reel 400 播放里程碑 18h 前——Jusa Reel 仍为 400 播放；Reel 300 播放 6d 前；Reel 就绪×3）；无真人评论可回。
+- FB 搜索 looking for rhinoplasty surgeon：Beverly Hills Rhinoplasty Center: Deepak Dugar / Richard Enrique ENTMD / Shah Aesthetic Surgery / Drmathew Pc / Toma Rhinoplasty Center / Dr zhang wang 医生页（不碰）；Houda BN（新群内帖，翻修鼻孔不对称，01:06 轮已记档，群评论通道已证实封死，不重试）；PurpleKale6271（新群内帖，问 Dr. Berkay Caytemel 经历，锚定，不碰）；Kyle Sharameta（新群内帖，男士鼻求推荐，03:06 轮已判群内帖，不重试）；ThoughtfulLynx6009（新群内帖，问某医生翻修经历，锚定验证帖，不碰）。无可评的非群组目标。
+- FB 搜索 rhinoplasty before after：Carl Truesdale / Naderi Center 医生页（不碰）；Eleonora Parente（Dr. Erdogan Umut 术后 3 个月分享，术后+锚定，不碰）；“revision rhinoplasty journey”翻修历程术后分享（术后，不碰）；“Before: the nose looked short and stubby…”前后对比帖（术后分享，不碰）；“A new nose, but still unmistakably HER”（机构/医生号帖，不碰）。无目标。
+- FB 搜索 nose job：Dr. Gary Motykie / Dr. Benjamin Paul 医生页（不碰）；Op.Dr.Muhammet Dilber（术后 10 天分享，术后+锚定，不碰）；“i really want a nose job for xmas my is massive”与“I want a nose job so bad like it's so expensive”——一句话泛泛想做鼻子的帖子，无提问、无选医生诉求，作者/出处未读到，按标准不构成可评目标；Babess Samm（旧群内帖，03:06 轮已判：术后 1 周 + 锚定 Dr. Dogukan Aydeniz Öz，不碰）；“Having my nose done changed my life”（术后分享，不碰）；“after my rib nose job”肋软骨术后经验（术后，不碰）。无目标。
+- FB 搜索 rhinoplasty：Anonymous 厚皮翻修求推荐帖（11-17 轮已评、E07 94、评论被 Admin Assist 拒，不重复）；“The toughest decision…found a clinic that has good reviews”——已找到诊所、已定方向，非未定求助者，不碰；Matt May 医生页（不碰）；“My nose was one of my biggest insecurities…”（术后分享，不碰）；JV Reyes（术后分享，不碰）。无目标。
+- 两群动态扫读（只看不评）：旧群 1151025859914944——Den Donohoe（450cc 隆胸术后 7 周分享，非鼻子+术后，不碰）；Ahmed Saeed 耳鼻喉科临床病例手册（医生教材/推广，不碰）；PlayfulAsparagus5561 问 Dr. Mustafa Sağıt 经历（锚定，不碰）。新群 604041441428373（成员 59.5K，页顶显示 Joined，仍是成员）——BraveHummingbird37 问鼻托佩戴时长与晨起肿胀（术后求助，不碰）；CherryLady1725（1 月独自去伊斯坦布尔初鼻、求独自出行经验——已定行程、问旅行经验非选医生，19:06 轮已记档，不重试）；Hannah McKinney（2025 年 10 月 Dr. Selim Turan 鼻中隔成形翻修分享，术后+锚定，不碰）；Anonymous 问鼻翼切口 8 周术后开裂（术后求助，不碰）。群评论通道仍被证实封死，本轮未在群里重试。
+- 结论：本轮 4 次主搜索（含滚动重读）+ 两群动态扫读，**无符合标准的可评目标**（未定+未锚定+真人个人号+非群组帖），**0 条评论发出，无草稿产生、故无 E07 打分**。本轮未见新的群内求助者。猎手渠道问题仍待总管定（转非群组公开帖、养号提信任度、或暂停 Jusa 猎手评论），本轮不擅自改道。
+- 异常：本轮 agent 全程稳定（v15，/health、/open、/check、/goto、/eval、/opened 均一次通过），无 curl 52/18、无 429/226/344。
+- 动作：发 0 条；0 客资。轮次结束关 profile 5 成功（close ok + opened() 复核确认）。原始读数：~/workspace/ixbrowser-driver/flows/hunt_p5_20261129_0506_stepA.log、hunt_p5_20261129_0506_stepB3.log、hunt_p5_20261129_0506_stepC2.log、hunt_p5_20261129_0506_close2.log。
+- 2026-11-29 06:07（窗口外跳过）：本轮定时 06:06 触发，已过夜里窗口截止 06:00，按规则直接结束，不开浏览器、不发评论、不碰账号。
+- 2026-11-29 08:07（窗口外跳过）：本轮定时 08:06 触发，已过夜里窗口截止 06:00，按规则直接结束，不开浏览器、不发评论、不碰账号。
+- 2026-11-29 09:06 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发内容、未碰账号。
+- 2026-11-29 10:06 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发内容、未碰账号。
+- 2026-11-29 11:06 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发内容、未碰账号。
+- 2026-11-29 12:06 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发内容、未碰账号。
+
+## 2026-11-29 13:06 轮次（fb-hunt-p5）— 窗口外跳过
+
+- 北京时间 13:06，不在夜里窗口（18:30–次日 06:00）内，按任务规定直接结束本轮：未开浏览器、未发任何内容、未碰账号（profile 5 未动）。0 条评论，0 客资。
+
+## 2026-11-29 14:06 轮次（fb-hunt-p5）— 窗口外跳过
+
+- 北京时间 14:06，不在夜里窗口（18:30–次日 06:00）内，按任务规定直接结束本轮：未开浏览器、未发任何内容、未碰账号（profile 5 未动）。0 条评论，0 客资。
+- 2026-11-29 15:06 CST fb-hunt-p5 跳过：当前时间在夜里窗口（18:30–次日 06:00）之外，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 16:06 CST fb-hunt-p5 跳过：当前时间在夜里窗口（18:30–次日 06:00）之外，未开浏览器、未发任何内容、未碰账号。
+## 2026-11-29 18:06 CST（fb-hunt-p5）
+- 窗口外跳过：本轮定于 18:06 触发，夜里窗口为 18:30–次日 06:00，当前 18:06 未到窗口。未开浏览器、未发任何内容、未碰账号。
+
+
+## 2026-11-29 19:06 轮次（fb-hunt-p5）
+
+- 身份核验通过：check 的 account_name 本轮返回 null，但 profile.php?id=61595765429611（与台账一致）+ 首页文案“秦昊医生，您在考虑眼部年轻化吗？”可确认是 Jusa 本号。本轮开始时 profile 5 未开（was_open False），由本轮自行打开（debugging 127.0.0.1:39793）。
+- 通知：仅系统通知（故事自动存档 3h 前、**Reel 400 播放里程碑 1d 前——Jusa 02 Reel 从 300 涨到 400 播放，新进展**、Reel 300 播放里程碑 1w 前、Reel 就绪×2 1w 前）；无真人评论可回。
+- FB 搜索 looking for rhinoplasty surgeon：Wilmina Landford MD 医生页帖（术后 3 个月晒效果，不碰）；PurplePenguin6426（Facelift Support Group 群内帖，找鼻尖整形专科医生、未点名医生——但属未加群的群内帖，按 11-17 教训只记下来、不直接评）；Anonymous（新群内帖，厚皮翻修、研究 Dr. Şaban Çelebi / Dr. Doğan Pınar / Dr. Selim Turan，锚定+群内帖，不碰）；AmbitiousGuava2403（新群内帖，rinoplastia 求女性化无驼峰鼻子、要全包套餐，群内帖不重试）；Surgery Turkey Forum（旧群内机构帖，不碰）；Anonymous（新群内帖，首隆、微厚皮、宽民族鼻，群内帖不重试）；Providence Facial Plastic 医生页（不碰）；EnthusiasticElk4979（新群内帖，翻修求推荐、价格不限，群内帖不重试）；David A. Hecht MD 医生页（不碰）；Chase Cooper（Dr. Saigal 术后 10 个月分享，术后+锚定，不碰）；Daniel Golshani MD 医生页（不碰）。无可评的非群组目标。
+- FB 搜索 rhinoplasty before after：诊所 Reel（术后 1 周晒效果，不碰）；“10 months post-op and looks great!”诊所页帖（评论限关注 24 小时以上者，不碰）；Porsha Brooks（新群内帖，问 Dr. Harun Acipayam 意见，锚定，不碰）；翻修历程术后分享（不碰）；Dr. Mehmet Yıldıran / Estherian Clinic 前后对比（机构，不碰）。无目标。
+- FB 搜索 nose job：中文帖（问 Tural Fatullayev 医生、提 Samet Agcayazi 医生，锚定特定医生，不碰）；医生科普 Reel（不碰）；30 岁女性 septoplasty 后翻修分享（03:06 轮已判：术后 1 周 + 锚定 Dr. Dogukan Aydeniz Öz，不碰）；医生 Reel（不碰）；Surgery Turkey Forum 机构帖（不碰）；CapableArugula8934（新群内帖，10 年前隆鼻后悔、鼻梁骨移植求助，术后求助+群内帖，不碰）；Aleksandra Nadrowska（新群内帖，翻修求最佳选择，群内帖不重试）；Fla Caroline（新群内帖，Dr. Eren Boldaz 二次隆鼻术后 2 个月 15 天分享，术后+锚定，不碰）；“1 month post rhinoplasty #goretexrhinoplasty”（术后，不碰）；肋骨隆鼻术后分享（术后，不碰）。无目标。
+- FB 搜索 rhinoplasty：他加禄语 Reel（非求助者，不碰）；Anonymous（新群内帖，厚皮翻修求自然效果，群内帖不重试）；“The toughest decision I've ever made today…”（已定某好评诊所、决心已下，非未定求助者，不碰）；“deciding between the surgeons”求推荐帖（02:06 轮已判：新群内帖，群评论通道已证实封死，不重试）；Aurelìa Aïlayah Acõsta（新群内帖，看中 2 位医生求评价，锚定，不碰）；Jul Es（新群内帖，德国人问 Clineca 经历，锚定诊所，不碰）。无可评的非群组目标。
+- 旧群 1151025859914944 动态扫读（只看不评）：Carmen Wightman（回土耳其做第二次隆鼻、视频清单分享，群内帖不评）；450cc 隆胸术后 7 周分享（非鼻子线、术后，不碰）；Anonymous 问 Doç. Dr. Mustafa Sağıt 经历（锚定特定医生，不碰）。无可评目标。
+- 新群 604041441428373 动态扫读（只看不评）：Anonymous（第二次修复、20 多年前首隆、鼻翼回缩+鼻短+鼻尖切除过多、需软骨/肋骨移植求推荐——复杂术后求助 + 群内帖，不碰）；白菠菜2025（找 1 月去土耳其的英国同行分享经历，非选医求助，群内帖不评）；维耶鲁·萨比娜（担心土耳其护士语言沟通， logistics 问题，非选医求助，不评）；PeppyPelican8988（问 Eymen Oruc 医生经历、初隆，锚定特定医生，不碰）；Anonymous（**圣诞节想做隆鼻、问能否约到、求推荐医生+首隆价格**——未点名医生、符合求助者画像，**但属群内帖，群评论通道已证实封死，不重试**）；Anonymous（**大鼻尖+可能厚皮+驼峰+鼻中隔偏曲求推荐**——未点名医生、符合求助者画像，**但属群内帖，群评论通道已证实封死，不重试**）。本轮新发现两个群内求助者均因群评论通道封死无法触达。
+- 结论：本轮 4 次主搜索 + 两群动态扫读，**无符合标准的可评目标**（未定+未锚定+真人个人号+非群组帖），**0 条评论发出，无草稿产生、故无 E07 打分**。群内评论通道仍被证实封死（22:06 轮结论未变），本轮未在群里重试。猎手渠道问题仍待总管定（转非群组公开帖、养号提信任度、或暂停 Jusa 猎手评论），本轮不擅自改道。
+- 异常：本轮 agent 全程稳定（v15，/health、/open、/check、/goto、/eval、/opened、/close 均一次通过），无 curl 52/18、无 429/226/344。
+- 动作：发 0 条；0 客资。轮次结束关 profile 5 成功（close ok + opened() 复核确认 profile 5 不在列表中；2、32、65、108 号正被其他轮次占用，未动）。原始读数：~/workspace/ixbrowser-driver/flows/hunt_p5_20261129_1906_stepA.log、hunt_p5_20261129_1906_stepB3.log、hunt_p5_20261129_1906_stepC2.log、hunt_p5_20261129_1906_close2.log。
+
+## 2026-11-29 20:06 轮次（fb-hunt-p5）
+
+- 轮开始时 profile 5 未开（was_open False），本轮自行 open（debugging_address 127.0.0.1:51934，pid 29448，open_time 2026-11-29 20:07:35），轮末 close 成功（首关 30 秒超时、重试一次 closed true），opened() 复核 profile 5 已不在已开列表（其余 32、65、108 属其他轮次，未动）。未调 check() 关后复核。
+- 身份核验通过：check 返回 account_name "Dr. Qin Hao Eye Rejuvenation"；首页发帖框 "What's on your mind, Dr. Qin Hao Eye Rejuvenation?"，个人资料链接 profile.php?id=61595765429611（与台账一致）。
+- 通知：仅系统通知（故事自动存档 4h 前、Reel 400 播放里程碑 1d 前——Jusa 02 Reel 仍为 400 播放、Reel 300 播放里程碑 1w 前、Reel 就绪×2 1w 前）；无真人评论可回。
+- FB 搜索 looking for rhinoplasty surgeon：PurplePenguin6426（Facelift Support Group 群内帖，鼻尖整形求推荐、未点名医生——符合求助画像，**但属未加群的群内帖，19:06 轮已记档，不直接评**）；Beverly Hills Rhinoplasty Center: Deepak Dugar 医生页帖（不碰）；Jackie Russell（"Rhinoplasty - Ethnic rhinoplasty - ONLY TURKEY" 群内帖，非裔极厚皮+疤痕组织翻修求推荐、要精致女性化鼻尖——符合求助画像，**但属群内帖，群评论通道已证实封死，只记下来、不重试**）；AmbitiousGuava2403（新群内帖，rinoplastia 求女性化无驼峰鼻子、要全包套餐，19:06 轮已记档，群内帖不重试）；Anonymous（新群内帖，侧面喜欢、正面宽、厚皮、圆鼻尖求推荐，群内帖不重试）；Toma Rhinoplasty Center 医生页（不碰）；Sarah Smith（"Rhinoplasty and Revision Rhinoplasty" 群内帖，圆鼻尖+驼峰、列了正在考虑的医生名单——**锚定+群内帖，不碰**）；Daniel Peri（新群内帖，评论已关闭，不碰）；Kyle Sharameta（新群内帖，男士鼻求推荐，03:06 轮已判群内帖，不重试）；Anabelle Denault（新群内帖，来自美国求自然鼻——符合求助画像，**但属群内帖，只记下来、不重试**）。无可评的非群组目标。
+- FB 搜索 rhinoplasty before after：Linda Williams（旧群内帖，文本混淆字符无法读）；Anonymous 厚皮翻修帖（11-17 轮已评、E07 94、评论被 Admin Assist 拒，不重复）；四九（机构/医生号帖，不碰）；Surgery Turkey Forum / Beatriz Esp（Dr. Serkan Bariskan 术后分享，术后+锚定，不碰）；Dr. Qin Hao Eye Rejuvenation 本号帖（自拍鼻宽前后对比，本号自己的帖，不碰）；Babess Samm（旧群内帖，03:06 轮已判：术后 1 周 + 锚定 Dr. Dogukan Aydeniz Öz，不碰）；Eleonora Parente（Dr. Erdogan Umut 术后 3 个月分享，术后+锚定，不碰）；Dominic Armiel Delaney（翻修术后历程分享，术后，不碰）；Ben Bao《What makes a natural-looking nose?》（已评 E07 97，不重复）。无目标。
+- FB 搜索 nose job：Rachel Macgregor（新群内帖，求推荐让鼻子变小变自然的最佳医生，01:06 轮已记档，群内帖不重试）；Doctor's Harry Lou 医生页（不碰）；Bryana Grace（新群内帖，下月已定某医生做隆鼻、问评价，锚定+已定，不碰）；Ashley Harris（术后 6 周晒效果 + 锚定 Dr. Sedat Rüzgâr，术后，不碰）；Natural Glow Organic Skin Care 机构页（不碰）；Maha Za（新群内帖，问 Dr. Umit Kucuktepe 经历，锚定，不碰）；Martin Thompson 医生页（不碰）；Anonymous（新群内帖，将与 Dr. Hasan Cakar 做翻修，锚定+已定，不碰）；Hannah Conway（肋软骨隆鼻术后经验分享，术后，不碰）；EnthusiasticElk4979（新群内帖，找经验丰富翻修医生、价格不限，01:06 轮已记档，群内帖不重试）；Becky Steele-Walker / FRAME Aesthetics 机构页（不碰）；Xiaoxiao Lin《The best nose tweak is the one that still looks like you》（创作者科普帖，非求助者，不碰）。无目标。
+- FB 搜索 rhinoplasty：Linda Williams（旧群内帖）；Anonymous 厚皮翻修帖（已评被拒，不重复）；Clara V Clinic 机构页（术后 1 个月，不碰）；Rex Banquito（已定诊所、决心已下，非未定求助者，不碰）；Leilas（新群内帖，术后 3 周后悔求助，术后求助，不碰）；Aurelìa Aïlayah Acõsta（新群内帖，看中 2 位医生求评价，锚定，不碰）；Erica Perez（术后分享，不碰）；Elle Pol（已评 E07 94、评论被 Admin Assist 拒，不重复）；Charlotte Knight（趋势贴，非求助者，不碰）；Reema Schonbeck（术后分享，不碰）。无目标。
+- 两群动态扫读（只看不评）：旧群 1151025859914944——Carmen Aldana Wightman（回土耳其做第二次隆鼻、视频清单分享，群内帖不评，19:06 轮已记档）；Den Donohoe（450cc 隆胸术后 7 周分享，非鼻子+术后，不碰）；Ahmed Saeed 耳鼻喉科临床病例手册（医生教材/推广，不碰）；PlayfulAsparagus5561 问 Dr. Mustafa Sağıt 经历（锚定，不碰）。新群 604041441428373（成员 59.5K，页顶显示 Joined，仍是成员）——Anonymous（第二次修复、20 多年前首隆、鼻翼回缩+鼻短+鼻尖切除过多、需软骨/肋骨移植求推荐——复杂术后求助 + 群内帖，19:06 轮已记档，不碰）；白菠菜2025（找 1 月去土耳其的英国同行分享经历，非选医求助，群内帖不评）；维耶鲁·萨比娜（担心土耳其护士语言沟通，logistics 问题，非选医求助，不评）；PeppyPelican8988（问 Eymen Oruc 医生经历、初隆，锚定特定医生，不碰）；Anonymous（圣诞节想做隆鼻、问能否约到、求推荐医生+首隆价格，19:06 轮已记档，群内帖不重试）；Anonymous（大鼻尖+可能厚皮+驼峰+鼻中隔偏曲求推荐，19:06 轮已记档，群内帖不重试）。群评论通道仍被证实封死，本轮未在群里重试。
+- 结论：本轮 4 次主搜索（含滚动重读）+ 两群动态扫读，**无符合标准的可评目标**（未定+未锚定+真人个人号+非群组帖），**0 条评论发出，无草稿产生、故无 E07 打分**。本轮新记档的群内求助者（Jackie Russell 非裔厚皮翻修、Anabelle Denault 美国求自然鼻）均因群评论通道封死无法触达。猎手渠道问题仍待总管定（转非群组公开帖、养号提信任度、或暂停 Jusa 猎手评论），本轮不擅自改道。
+- 异常：本轮 agent 基本稳定（v15，/health、/open、/check、/goto、/eval 均一次通过），无 429/226/344；唯一小异常是 close 首调 30 秒超时（Local API 连接超时），重试一次即成功关闭。
+- 动作：发 0 条；0 客资。轮次结束关 profile 5 成功（close ok + opened() 复核确认）。原始读数：~/workspace/ixbrowser-driver/flows/hunt_p5_20261129_2006_stepA.log、hunt_p5_20261129_2006_stepB3.log、hunt_p5_20261129_2006_stepC2.log、hunt_p5_20261129_2006_close2.log。

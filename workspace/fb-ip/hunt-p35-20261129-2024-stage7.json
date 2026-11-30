@@ -1,0 +1,76 @@
+{
+  "round": 126,
+  "stage": 7,
+  "opened_before": {
+    "ok": true,
+    "opened": [
+      {
+        "profile_id": 32,
+        "debugging_address": "127.0.0.1:22130",
+        "pid": 27216,
+        "open_time": "2026-11-29 00:19:55"
+      },
+      {
+        "profile_id": 35,
+        "debugging_address": "127.0.0.1:50620",
+        "pid": 31036,
+        "open_time": "2026-11-29 20:25:25"
+      },
+      {
+        "profile_id": 44,
+        "debugging_address": "127.0.0.1:17287",
+        "pid": 31244,
+        "open_time": "2026-11-29 20:26:58"
+      },
+      {
+        "profile_id": 65,
+        "debugging_address": "127.0.0.1:38067",
+        "pid": 31276,
+        "open_time": "2026-11-28 23:46:07"
+      },
+      {
+        "profile_id": 108,
+        "debugging_address": "127.0.0.1:44430",
+        "pid": 44796,
+        "open_time": "2026-11-28 22:31:02"
+      }
+    ],
+    "total": 5
+  },
+  "close": {
+    "ok": true,
+    "profile_id": 35,
+    "closed": true
+  },
+  "opened_after": {
+    "ok": true,
+    "opened": [
+      {
+        "profile_id": 32,
+        "debugging_address": "127.0.0.1:22130",
+        "pid": 27216,
+        "open_time": "2026-11-29 00:19:55"
+      },
+      {
+        "profile_id": 44,
+        "debugging_address": "127.0.0.1:17287",
+        "pid": 31244,
+        "open_time": "2026-11-29 20:26:58"
+      },
+      {
+        "profile_id": 65,
+        "debugging_address": "127.0.0.1:38067",
+        "pid": 31276,
+        "open_time": "2026-11-28 23:46:07"
+      },
+      {
+        "profile_id": 108,
+        "debugging_address": "127.0.0.1:44430",
+        "pid": 44796,
+        "open_time": "2026-11-28 22:31:02"
+      }
+    ],
+    "total": 4
+  },
+  "is_open_after": false
+}

@@ -1,3 +1,263 @@
+## 2026-11-29 20:42 轮次（第 108 轮）— 评论 0 条，无新待回、无外部目标；agent 正常，传输全程正常
+
+### 结果
+- 评论发出：**0 条**；E07 打分：0 条（无可回评论、无外部目标，未到起草步骤）；合格客资：0 个。
+- 身份核验：**通过**——主页 header「gaga5456 / Dr. Qin Hao / 18 posts / 0 followers / 46 following / Rhinoplasty Specialist / Shanghai」。帖子数仍 18，最新仍是 DgF0lqCscjO。following 仍 46，未再下降。
+- 通知：只有旧点赞（rezazes ×5、eleanore.meyer.58 ×1，11-07 至 11-09）、年龄确认未通过系统通知（Nov 13，仍在）、Meta Account 通知；无新评论、无新关注、无待回私信信号。点赞无需回复。窗口开局即停在通知页（别轮留下），Step B 与 Step D 两次读数一致。
+- 本号帖子（精确核验）：
+  - DgF0lqCscjO：仍只有自评 1 条（5d，「Dr. Qin Hao explains it so clearly. What would you ask him first?」），无队友/真人评论。
+  - DgAuM3SMIBF：仍只有自评 1 条（1w，「Structure first, balance always — exactly what I want. How do I book a consultation?」）。
+  - Df-LlOOsrk-：仍只有自评 1 条（1w）。
+  - Df96NLVMX8g：仍只有自评 1 条（1w）。
+  - Df66LDKMDYl：评论区无新评论（sarah 预约提问、elaina 问价提问的两条回评仍在，1w；共 5 条）。
+  - Df6VpLAMU0y：已确认，sarah 外院修复提问回评与 elaina 胶布提问回评均仍在（1w）。
+
+### 外部猎手
+- #rhinoplasty 标签页仍重定向到关键词搜索页，显示 "Age inappropriate results hidden for predicted teens" + "Failed to Load"，0 条链接——**IG 搜索路线仍被年龄确认失败堵住**（round 5–107 已报过，本轮复核仍未变）。须用户在 IG App 里处理年龄确认、或等重试窗口。
+- Explore 页按 round 8–107 结论不再盲抽（此前抽查均为无关内容）。
+- 无 226/344/429 信号；**agent 正常**：IxAgent /health 返回 ixBrowser-agent v15；65 号开局已开（debugging_address 127.0.0.1:38067，pid 31276，2026-11-28 23:46:07 开，别的轮次在用——本轮不 open、不 close）。本轮传输全程正常、无 curl 52/18。开局 opened 列表有 3 个窗口（32、65、108，未碰别号）。
+
+### 收尾
+- **65 号未 close**：按手册，was_open=true（开局已在 opened 列表），本轮不 open、不 close，用完即走；收尾 opened 核验 65 仍在（pid 31276 不变），32、108 仍在。
+- 待办不变：外部搜索仍被 IG 年龄确认失败堵住；DgF0lqCscjO / DgAuM3SMIBF / Df-LlOOsrk- / Df96NLVMX8g 暂无队友评论可回，下轮查队友是否已互刷；Df66LDKMDYl / Df6VpLAMU0y 评论区已回完，下轮只查新评论；following 46 已稳住，下轮复核是否继续下降。
+- 过程记录：hunt-p65-round108-stepA/B/C/D/E/E2/G/H.json；脚本 hunt_p65_round108_step*.py（均在 ~/workspace/fb-ip/）。
+
+## 2026-11-29 19:42 轮次（第 107 轮）— 评论 0 条，无新待回、无外部目标；agent 正常，传输全程正常
+
+### 结果
+- 评论发出：**0 条**；E07 打分：0 条（无可回评论、无外部目标，未到起草步骤）；合格客资：0 个。
+- 身份核验：**通过**——主页 header「gaga5456 / Dr. Qin Hao / 18 posts / 0 followers / 46 following / Rhinoplasty Specialist / Shanghai」。帖子数仍 18，最新仍是 DgF0lqCscjO。following 仍 46，未再下降。
+- 通知：只有旧点赞（rezazes ×5、eleanore.meyer.58 ×1，11-07 至 11-09）、年龄确认未通过系统通知（Nov 13，仍在）、Meta Account 通知；无新评论、无新关注、无待回私信信号。点赞无需回复。窗口开局即停在通知页（别轮留下），Step B 与 Step D 两次读数一致。
+- 本号帖子（精确核验）：
+  - DgF0lqCscjO：仍只有自评 1 条（5d，「Dr. Qin Hao explains it so clearly. What would you ask him first?」），无队友/真人评论。
+  - DgAuM3SMIBF：仍只有自评 1 条（1w，「Structure first, balance always — exactly what I want. How do I book a consultation?」）。
+  - Df-LlOOsrk-：仍只有自评 1 条（1w）。
+  - Df96NLVMX8g：仍只有自评 1 条（1w）。
+  - Df66LDKMDYl：评论区无新评论（sarah 预约提问、elaina 问价提问的两条回评仍在，1w；共 5 条）。
+  - Df6VpLAMU0y：已确认，sarah 外院修复提问回评与 elaina 胶布提问回评均仍在（1w）。
+
+### 外部猎手
+- #rhinoplasty 标签页仍重定向到关键词搜索页，显示 "Age inappropriate results hidden for predicted teens" + "Failed to Load"，0 条链接——**IG 搜索路线仍被年龄确认失败堵住**（round 5–106 已报过，本轮复核仍未变）。须用户在 IG App 里处理年龄确认、或等重试窗口。
+- Explore 页按 round 8–106 结论不再盲抽（此前抽查均为无关内容）。
+- 无 226/344/429 信号；**agent 正常**：IxAgent /health 返回 ixBrowser-agent v15；65 号开局已开（debugging_address 127.0.0.1:38067，pid 31276，2026-11-28 23:46:07 开，别的轮次在用——本轮不 open、不 close）。本轮传输全程正常、无 curl 52/18。开局 opened 列表有 3 个窗口（32、65、108，未碰别号）。
+
+### 收尾
+- **65 号未 close**：按手册，was_open=true（开局已在 opened 列表），本轮不 open、不 close，用完即走；收尾 opened 核验 65 仍在（pid 31276 不变），32、108 仍在；2 号窗口由别轮于 19:44:03 新开（非本轮所为），未碰。
+- 待办不变：外部搜索仍被 IG 年龄确认失败堵住；DgF0lqCscjO / DgAuM3SMIBF / Df-LlOOsrk- / Df96NLVMX8g 暂无队友评论可回，下轮查队友是否已互刷；Df66LDKMDYl / Df6VpLAMU0y 评论区已回完，下轮只查新评论；following 46 已稳住，下轮复核是否继续下降。
+- 过程记录：hunt-p65-round107-stepA/B/C/D/E/E2/G/H.json；脚本 hunt_p65_round107_step*.py（均在 ~/workspace/fb-ip/）。
+
+## 2026-11-29 18:42 轮次（第 106 轮）— 评论 0 条，无新待回、无外部目标；agent 正常，传输全程正常
+
+### 结果
+- 评论发出：**0 条**；E07 打分：0 条（无可回评论、无外部目标，未到起草步骤）；合格客资：0 个。
+- 身份核验：**通过**——主页 header「gaga5456 / Dr. Qin Hao / 18 posts / 0 followers / 46 following / Rhinoplasty Specialist / Shanghai」。帖子数仍 18，最新仍是 DgF0lqCscjO。following 仍 46，未再下降。
+- 通知：只有旧点赞（rezazes ×5、eleanore.meyer.58 ×1，11-07 至 11-09）、年龄确认未通过系统通知（Nov 13，仍在）、Meta Account 通知；无新评论、无新关注、无待回私信信号。点赞无需回复。窗口开局即停在 #rhinoplasty 关键词搜索页（别轮留下）。
+- 本号帖子（精确核验）：
+  - DgF0lqCscjO：仍只有自评 1 条（5d，「Dr. Qin Hao explains it so clearly. What would you ask him first?」），无队友/真人评论。
+  - DgAuM3SMIBF：仍只有自评 1 条（1w，「Structure first, balance always — exactly what I want. How do I book a consultation?」）。
+  - Df-LlOOsrk-：仍只有自评 1 条（1w）。
+  - Df96NLVMX8g：仍只有自评 1 条（1w）。
+  - Df66LDKMDYl：评论区无新评论（sarah 预约提问、elaina 问价提问的两条回评仍在，1w；共 5 条）。
+  - Df6VpLAMU0y：已确认，sarah 外院修复提问回评与 elaina 胶布提问回评均仍在（1w）。
+
+### 外部猎手
+- #rhinoplasty 标签页仍重定向到关键词搜索页，显示 "Age inappropriate results hidden for predicted teens" + "Failed to Load"，0 条链接——**IG 搜索路线仍被年龄确认失败堵住**（round 5–105 已报过，本轮复核仍未变）。须用户在 IG App 里处理年龄确认、或等重试窗口。
+- Explore 页按 round 8–105 结论不再盲抽（此前抽查均为无关内容）。
+- 无 226/344/429 信号；**agent 正常**：IxAgent /health 返回 ixBrowser-agent v15；65 号开局已开（debugging_address 127.0.0.1:38067，pid 31276，2026-11-28 23:46:07 开，别的轮次在用——本轮不 open、不 close）。本轮传输全程正常、无 curl 52/18。开局 opened 列表有 4 个窗口（32、44、65、108，未碰别号）。
+
+### 收尾
+- **65 号未 close**：按手册，was_open=true（开局已在 opened 列表），本轮不 open、不 close，用完即走；收尾 opened 核验 65 仍在（pid 31276 不变），32、108 仍在；44 已由其自己的轮次关闭（非本轮所为），未碰。
+- 待办不变：外部搜索仍被 IG 年龄确认失败堵住；DgF0lqCscjO / DgAuM3SMIBF / Df-LlOOsrk- / Df96NLVMX8g 暂无队友评论可回，下轮查队友是否已互刷；Df66LDKMDYl / Df6VpLAMU0y 评论区已回完，下轮只查新评论；following 46 已稳住，下轮复核是否继续下降。
+- 过程记录：hunt-p65-round106-stepA/B/C/D/E/E2/G/H.json；脚本 hunt_p65_round106_step*.py（均在 ~/workspace/fb-ip/）。
+
+## 2026-11-29 05:42 轮次（第 105 轮）— 评论 0 条，无新待回、无外部目标；agent 正常，传输全程正常
+
+### 结果
+- 评论发出：**0 条**；E07 打分：0 条（无可回评论、无外部目标，未到起草步骤）；合格客资：0 个。
+- 身份核验：**通过**——主页 header「gaga5456 / Dr. Qin Hao / 18 posts / 0 followers / 46 following / Rhinoplasty Specialist / Shanghai」。帖子数仍 18，最新仍是 DgF0lqCscjO。following 仍 46（103 轮 47→46 后未再下降）。
+- 通知：只有旧点赞（rezazes ×5、eleanore.meyer.58 ×1，11-07 至 11-09）、年龄确认未通过系统通知（Nov 13，仍在）、Meta Account 通知；无新评论、无新关注、无待回私信信号。点赞无需回复。窗口开局即停在通知页（别轮留下），Step B 与 Step D 两次读数一致。
+- 本号帖子（精确核验）：
+  - DgF0lqCscjO：仍只有自评 1 条（5d，「Dr. Qin Hao explains it so clearly. What would you ask him first?」），无队友/真人评论。
+  - DgAuM3SMIBF：仍只有自评 1 条（1w，「Structure first, balance always — exactly what I want. How do I book a consultation?」）。
+  - Df-LlOOsrk-：仍只有自评 1 条（1w）。
+  - Df96NLVMX8g：仍只有自评 1 条（1w）。
+  - Df66LDKMDYl：评论区无新评论（sarah 预约提问、elaina 问价提问的两条回评仍在，1w；共 5 条）。
+  - Df6VpLAMU0y：已确认，sarah 外院修复提问回评与 elaina 胶布提问回评均仍在（1w）。
+
+### 外部猎手
+- #rhinoplasty 标签页仍重定向到关键词搜索页，显示 "Age inappropriate results hidden for predicted teens" + "Failed to Load"，0 条链接——**IG 搜索路线仍被年龄确认失败堵住**（round 5–104 已报过，本轮复核仍未变）。须用户在 IG App 里处理年龄确认、或等重试窗口。
+- Explore 页按 round 8–104 结论不再盲抽（此前抽查均为无关内容）。
+- 无 226/344/429 信号；**agent 正常**：IxAgent /health 返回 ixBrowser-agent v15；65 号开局已开（debugging_address 127.0.0.1:38067，pid 31276，2026-11-28 23:46:07 开，别的轮次在用——本轮不 open、不 close）。本轮传输全程正常、无 curl 52/18。开局 opened 列表有 3 个窗口（32、65、108，未碰别号）。
+
+### 收尾
+- **65 号未 close**：按手册，was_open=true（开局已在 opened 列表），本轮不 open、不 close，用完即走；收尾 opened 核验 65 仍在（pid 31276 不变），其余 2 个窗口未碰。
+- 待办不变：外部搜索仍被 IG 年龄确认失败堵住；DgF0lqCscjO / DgAuM3SMIBF / Df-LlOOsrk- / Df96NLVMX8g 暂无队友评论可回，下轮查队友是否已互刷；Df66LDKMDYl / Df6VpLAMU0y 评论区已回完，下轮只查新评论；following 46 已稳住，下轮复核是否继续下降。
+- 过程记录：hunt-p65-round105-stepA/B/C/D/E/E2/G/H.json；脚本 hunt_p65_round105_step*.py（均在 ~/workspace/fb-ip/）。
+
+## 2026-11-29 04:42 轮次（第 104 轮）— 评论 0 条，无新待回、无外部目标；agent 正常，传输全程正常
+
+### 结果
+- 评论发出：**0 条**；E07 打分：0 条（无可回评论、无外部目标，未到起草步骤）；合格客资：0 个。
+- 身份核验：**通过**——主页 header「gaga5456 / Dr. Qin Hao / 18 posts / 0 followers / 46 following / Rhinoplasty Specialist / Shanghai」。帖子数仍 18，最新仍是 DgF0lqCscjO。following 仍 46（103 轮 47→46 后未再下降）。
+- 通知：只有旧点赞（rezazes ×5、eleanore.meyer.58 ×1，11-07 至 11-09）、年龄确认未通过系统通知（Nov 13，仍在）、Meta Account 通知；无新评论、无新关注、无待回私信信号。点赞无需回复。窗口开局即停在通知页（别轮留下），Step B 与 Step D 两次读数一致。
+- 本号帖子（精确核验）：
+  - DgF0lqCscjO：仍只有自评 1 条（5d，「Dr. Qin Hao explains it so clearly. What would you ask him first?」），无队友/真人评论。
+  - DgAuM3SMIBF：仍只有自评 1 条（1w，「Structure first, balance always — exactly what I want. How do I book a consultation?」）。
+  - Df-LlOOsrk-：仍只有自评 1 条（1w）。
+  - Df96NLVMX8g：仍只有自评 1 条（1w）。
+  - Df66LDKMDYl：评论区无新评论（sarah 预约提问、elaina 问价提问的两条回评仍在，1w；共 5 条）。
+  - Df6VpLAMU0y：已确认，sarah 外院修复提问回评与 elaina 胶布提问回评均仍在（1w）。
+
+### 外部猎手
+- #rhinoplasty 标签页仍重定向到关键词搜索页，显示 "Age inappropriate results hidden for predicted teens" + "Failed to Load"，0 条链接——**IG 搜索路线仍被年龄确认失败堵住**（round 5–103 已报过，本轮复核仍未变）。须用户在 IG App 里处理年龄确认、或等重试窗口。
+- Explore 页按 round 8–103 结论不再盲抽（此前抽查均为无关内容）。
+- 无 226/344/429 信号；**agent 正常**：IxAgent /health 返回 ixBrowser-agent v15；65 号开局已开（debugging_address 127.0.0.1:38067，pid 31276，2026-11-28 23:46:07 开，别的轮次在用——本轮不 open、不 close）。本轮传输全程正常、无 curl 52/18。开局 opened 列表有 3 个窗口（32、65、108，未碰别号）。
+
+### 收尾
+- **65 号未 close**：按手册，was_open=true（开局已在 opened 列表），本轮不 open、不 close，用完即走；收尾 opened 核验 65 仍在（pid 31276 不变），其余 2 个窗口未碰。
+- 待办不变：外部搜索仍被 IG 年龄确认失败堵住；DgF0lqCscjO / DgAuM3SMIBF / Df-LlOOsrk- / Df96NLVMX8g 暂无队友评论可回，下轮查队友是否已互刷；Df66LDKMDYl / Df6VpLAMU0y 评论区已回完，下轮只查新评论；following 46 已稳住，下轮复核是否继续下降。
+- 过程记录：hunt-p65-round104-stepA/B/C/D/E/E2/G/H.json；脚本 hunt_p65_round104_step*.py（均在 ~/workspace/fb-ip/）。
+
+## 2026-11-29 03:42 轮次（第 103 轮）— 评论 0 条，无新待回、无外部目标；agent 正常，传输全程正常
+
+### 结果
+- 评论发出：**0 条**；E07 打分：0 条（无可回评论、无外部目标，未到起草步骤）；合格客资：0 个。
+- 身份核验：**通过**——主页 header「gaga5456 / Dr. Qin Hao / 18 posts / 0 followers / 46 following / Rhinoplasty Specialist / Shanghai」。帖子数仍 18，最新仍是 DgF0lqCscjO。**注意：following 由 47 降为 46**（102 轮为 47），少 1 个关注，原因未查（非本轮操作所致）。
+- 通知：只有旧点赞（rezazes ×5、eleanore.meyer.58 ×1，11-07 至 11-09）、年龄确认未通过系统通知（Nov 13，仍在）、Meta Account 通知；无新评论、无新关注、无待回私信信号。点赞无需回复。窗口开局即停在通知页（别轮留下），Step B 与 Step D 两次读数一致。
+- 本号帖子（精确核验）：
+  - DgF0lqCscjO：仍只有自评 1 条（5d，「Dr. Qin Hao explains it so clearly. What would you ask him first?」），无队友/真人评论。
+  - DgAuM3SMIBF：仍只有自评 1 条（1w，「Structure first, balance always — exactly what I want. How do I book a consultation?」）。
+  - Df-LlOOsrk-：仍只有自评 1 条（1w）。
+  - Df96NLVMX8g：仍只有自评 1 条（1w）。
+  - Df66LDKMDYl：评论区无新评论（sarah 预约提问、elaina 问价提问的两条回评仍在，1w；共 5 条）。
+  - Df6VpLAMU0y：已确认，sarah 外院修复提问回评与 elaina 胶布提问回评均仍在（1w）。
+
+### 外部猎手
+- #rhinoplasty 标签页仍重定向到关键词搜索页，显示 "Age inappropriate results hidden for predicted teens" + "Failed to Load"，0 条链接——**IG 搜索路线仍被年龄确认失败堵住**（round 5–102 已报过，本轮复核仍未变）。须用户在 IG App 里处理年龄确认、或等重试窗口。
+- Explore 页按 round 8–102 结论不再盲抽（此前抽查均为无关内容）。
+- 无 226/344/429 信号；**agent 正常**：IxAgent /health 返回 ixBrowser-agent v15；65 号开局已开（debugging_address 127.0.0.1:38067，pid 31276，2026-11-28 23:46:07 开，别的轮次在用——本轮不 open、不 close）。本轮传输全程正常、无 curl 52/18。开局 opened 列表有 3 个窗口（32、65、108，未碰别号）。
+
+### 收尾
+- **65 号未 close**：按手册，was_open=true（开局已在 opened 列表），本轮不 open、不 close，用完即走；收尾 opened 核验 65 仍在（pid 31276 不变），其余 2 个窗口未碰。
+- 待办不变：外部搜索仍被 IG 年龄确认失败堵住；DgF0lqCscjO / DgAuM3SMIBF / Df-LlOOsrk- / Df96NLVMX8g 暂无队友评论可回，下轮查队友是否已互刷；Df66LDKMDYl / Df6VpLAMU0y 评论区已回完，下轮只查新评论；following 47→46 的变化下轮复核是否继续下降。
+- 过程记录：hunt-p65-round103-stepA/B/C/D/E/E2/G/H.json；脚本 hunt_p65_round103_step*.py（均在 ~/workspace/fb-ip/）。
+
+## 2026-11-29 02:42 轮次（第 102 轮）— 评论 0 条，无新待回、无外部目标；agent 正常，传输全程正常
+
+### 结果
+- 评论发出：**0 条**；E07 打分：0 条（无可回评论、无外部目标，未到起草步骤）；合格客资：0 个。
+- 身份核验：**通过**——主页 header「gaga5456 / Dr. Qin Hao / 18 posts / 0 followers / 47 following / Rhinoplasty Specialist / Shanghai」。帖子数仍 18，最新仍是 DgF0lqCscjO。
+- 开局窗口停在消息请求页（direct/requests，别轮留下）：请求 0 条，无新私信信号。
+- 通知：只有旧点赞（rezazes ×5、eleanore.meyer.58 ×1，11-07 至 11-09）、年龄确认未通过系统通知（Nov 13，仍在）、Meta Account 通知；无新评论、无新关注、无待回私信信号。点赞无需回复。
+- 本号帖子（精确核验）：
+  - DgF0lqCscjO：仍只有自评 1 条（5d，「Dr. Qin Hao explains it so clearly. What would you ask him first?」），无队友/真人评论。
+  - DgAuM3SMIBF：仍只有自评 1 条（1w，「Structure first, balance always — exactly what I want. How do I book a consultation?」）。
+  - Df-LlOOsrk-：仍只有自评 1 条（1w）。
+  - Df96NLVMX8g：仍只有自评 1 条（1w）。
+  - Df66LDKMDYl：评论区无新评论（sarah 预约提问、elaina 问价提问的两条回评仍在，1w；共 5 条）。
+  - Df6VpLAMU0y：已确认，sarah 外院修复提问回评与 elaina 胶布提问回评均仍在（1w）。
+
+### 外部猎手
+- #rhinoplasty 标签页仍重定向到关键词搜索页，显示 "Age inappropriate results hidden for predicted teens" + "Failed to Load"，0 条链接——**IG 搜索路线仍被年龄确认失败堵住**（round 5–101 已报过，本轮复核仍未变）。须用户在 IG App 里处理年龄确认、或等重试窗口。
+- Explore 页按 round 8–101 结论不再盲抽（此前抽查均为无关内容）。
+- 无 226/344/429 信号；**agent 正常**：IxAgent /health 返回 ixBrowser-agent v15；65 号开局已开（debugging_address 127.0.0.1:38067，pid 31276，2026-11-28 23:46:07 开，别的轮次在用——本轮不 open、不 close）。本轮传输全程正常、无 curl 52/18。开局 opened 列表有 3 个窗口（32、65、108，未碰别号）。
+
+### 收尾
+- **65 号未 close**：按手册，was_open=true（开局已在 opened 列表），本轮不 open、不 close，用完即走；收尾 opened 核验 65 仍在（pid 31276 不变），其余 2 个窗口未碰。
+- 待办不变：外部搜索仍被 IG 年龄确认失败堵住；DgF0lqCscjO / DgAuM3SMIBF / Df-LlOOsrk- / Df96NLVMX8g 暂无队友评论可回，下轮查队友是否已互刷；Df66LDKMDYl / Df6VpLAMU0y 评论区已回完，下轮只查新评论。
+- 过程记录：hunt-p65-round102-stepA/B/C/D/E/E2/G/H.json；脚本 hunt_p65_round102_step*.py（均在 ~/workspace/fb-ip/）。
+
+## 2026-11-29 01:42 轮次（第 101 轮）— 评论 0 条，无新待回、无外部目标；agent 已恢复，传输全程正常
+
+### 结果
+- 评论发出：**0 条**；E07 打分：0 条（无可回评论、无外部目标，未到起草步骤）；合格客资：0 个。
+- 身份核验：**通过**——主页 header「gaga5456 / Dr. Qin Hao / 18 posts / 0 followers / 47 following / Rhinoplasty Specialist / Shanghai」。帖子数仍 18，最新仍是 DgF0lqCscjO。
+- 通知：只有旧点赞（rezazes ×5、eleanore.meyer.58 ×1，11-07 至 11-09）、年龄确认未通过系统通知（Nov 13，仍在）、Meta Account 通知；无新评论、无新关注、无待回私信信号。点赞无需回复。窗口开局停在通知页（别轮留下），与 99 轮内容一致。
+- 本号帖子（精确核验）：
+  - DgF0lqCscjO：仍只有自评 1 条（5d，「Dr. Qin Hao explains it so clearly. What would you ask him first?」），无队友/真人评论。
+  - DgAuM3SMIBF：仍只有自评 1 条（1w，「Structure first, balance always — exactly what I want. How do I book a consultation?」）。
+  - Df-LlOOsrk-：仍只有自评 1 条（1w）。
+  - Df96NLVMX8g：仍只有自评 1 条（1w）。
+  - Df66LDKMDYl：评论区无新评论（sarah 预约提问、elaina 问价提问的两条回评仍在，1w；共 5 条）。
+  - Df6VpLAMU0y：已确认，sarah 外院修复提问回评与 elaina 胶布提问回评均仍在（1w）。
+
+### 外部猎手
+- #rhinoplasty 标签页仍重定向到关键词搜索页，显示 "Age inappropriate results hidden for predicted teens" + "Failed to Load"，0 条链接——**IG 搜索路线仍被年龄确认失败堵住**（round 5–100 已报过，本轮复核仍未变）。须用户在 IG App 里处理年龄确认、或等重试窗口。
+- Explore 页按 round 8–100 结论不再盲抽（此前抽查均为无关内容）。
+- 无 226/344/429 信号；**agent 已恢复**：100 轮的传输层持续不稳（curl 52/18）本轮消失，IxAgent /health 返回 ixBrowser-agent v15，全部调用一次成功、无重试；65 号开局已开（debugging_address 127.0.0.1:38067，pid 31276，23:46:07 开，别的轮次在用——本轮不 open、不 close）。开局 opened 列表有 6 个窗口（2、32、38、65、67、108，未碰别号）。
+
+### 收尾
+- **65 号未 close**：按手册，was_open=true（开局已在 opened 列表），本轮不 open、不 close，用完即走；收尾 opened 核验 65 仍在（pid 31276 不变），其余 5 个窗口未碰。
+- 待办不变：外部搜索仍被 IG 年龄确认失败堵住；DgF0lqCscjO / DgAuM3SMIBF / Df-LlOOsrk- / Df96NLVMX8g 暂无队友评论可回，下轮查队友是否已互刷；Df66LDKMDYl / Df6VpLAMU0y 评论区已回完，下轮只查新评论。
+- 过程记录：hunt-p65-round101-stepA/B/C/E/E2/G/H.json；脚本 hunt_p65_round101_step*.py（均在 ~/workspace/fb-ip/）。
+
+## 2026-11-29 00:42 轮次（第 100 轮）— 评论 0 条；传输层持续不稳，身份核验未完成，本轮未跑成
+
+### 结果
+- 评论发出：**0 条**；E07 打分：0 条（身份核验未完成，未到起草步骤）；合格客资：0 个。
+- 身份核验：**未完成**——profile 主页 header 一次都没读到（全部 eval 撞 curl 52/18），按铁律未发任何内容。
+- 通知 / 本号帖子 / 外部猎手：**均未查**（核验卡在第一步）。
+
+### 传输故障（非账号信号）
+- 开局：/health OK（v15），但 /opened 首探撞 curl 52；is_open(65) 返回 false（异常即 false，不可据此断定未开）。
+- open65 两次均撞 curl 52（A2、A3），但随后一次 /opened 成功读到：65 号窗口早已在 opened 列表，pid 31276 / 127.0.0.1:38067，open_time 2026-11-28 23:46:07——即 99 轮收尾时留下的窗口，**开局即已开、别的轮次在用（was_open=true）**；本轮两次 open 均未新建窗口。按手册本轮不 open、不 close。
+- 其后约 20 分钟内 9 批探针（B/B2/B3/B4/C2/reprobe）：/eval 与 /goto 成功率极低——仅 4 次小读数成功（url ×3 均为 https://www.instagram.com/、title ×1 为 "Instagram"），其余全部 curl 52（Empty reply）或 curl 18（transfer closed，剩余 43–55 字节）；/health 与 /opened 同样时通时断。窗口停在 IG 首页、标题仅为通用 "Instagram"，**不能作为身份核验**。
+- 无 226/344/429 信号（页面内容一次都没读到，无从判断账号状态）；本轮不是账号问题，是 ixBrowser agent 传输层持续不稳（与 88 轮的偶发抖动同类、但本轮更重：约 20 次调用仅 4 次成功）。
+- profile 65 本轮从未成功导航到主页；opened 列表最后一次成功读取时 65 仍在（pid 31276 不变），其余 7 个别号窗口（2、5、32、38、44、67、108）未碰。
+
+### 收尾
+- **65 号未 close**：按手册，was_open=true（开局已在 opened 列表，23:46:07 由别轮开），本轮不 open、不 close，用完即走。收尾 /opened 未再成功读到（撞 curl 52），以本轮唯一一次成功读取为准。
+- 待办不变：外部搜索仍被 IG 年龄确认失败堵住（上轮结论）；DgF0lqCscjO / DgAuM3SMIBF / Df-LlOOsrk- / Df96NLVMX8g 下轮查队友是否已互刷；Df66LDKMDYl / Df6VpLAMU0y 评论区已回完，下轮只查新评论。
+- 过程记录：hunt-p65-round100-stepA/A2/A3/B/B2/B3/B4/C2/reprobe.json；脚本 hunt_p65_round100_step*.py（均在 ~/workspace/fb-ip/）。
+
+## 2026-11-28 23:42 轮次（第 99 轮）— 评论 0 条，无新待回、无外部目标；agent 正常，传输全程正常
+
+### 结果
+- 评论发出：**0 条**；E07 打分：0 条（无可回评论、无外部目标，未到起草步骤）；合格客资：0 个。
+- 身份核验：**通过**——主页 header「gaga5456 / Dr. Qin Hao / 18 posts / 0 followers / 47 following / Rhinoplasty Specialist / Shanghai」。帖子数仍 18，最新仍是 DgF0lqCscjO。
+- 通知：只有旧点赞（rezazes ×5、eleanore.meyer.58 ×1，11-07 至 11-09）、年龄确认未通过系统通知（Nov 13，仍在）、Meta Account 通知；无新评论、无新关注、无待回私信信号。点赞无需回复。Step F2 通知复读首探撞 transient null body（document.body 为 null），F3 重试成功、内容与 Step B 一致。
+- 本号帖子（精确核验）：
+  - DgF0lqCscjO：仍只有自评 1 条（4d，「Dr. Qin Hao explains it so clearly. What would you ask him first?」），无队友/真人评论。
+  - DgAuM3SMIBF：仍只有自评 1 条（6d，「Structure first, balance always — exactly what I want. How do I book a consultation?」）。
+  - Df-LlOOsrk-：仍只有自评 1 条（1w）。
+  - Df96NLVMX8g：仍只有自评 1 条（1w）。
+  - Df66LDKMDYl：评论区无新评论（sarah 预约提问、elaina 问价提问的两条回评仍在，1w；共 5 条）。
+  - Df6VpLAMU0y：已确认，sarah 外院修复提问回评与 elaina 胶布提问回评均仍在（1w）。
+
+### 外部猎手
+- #rhinoplasty 标签页仍重定向到关键词搜索页，显示 "Age inappropriate results hidden for predicted teens" + "Failed to Load"，0 条链接——**IG 搜索路线仍被年龄确认失败堵住**（round 5–98 已报过，本轮复核仍未变）。须用户在 IG App 里处理年龄确认、或等重试窗口。
+- Explore 页按 round 8–98 结论不再盲抽（此前抽查均为无关内容）。
+- 无 226/344/429 信号；**agent 正常**：IxAgent /health 返回 ixBrowser-agent v15；65 号开局已开（debugging_address 127.0.0.1:18143，pid 42448，22:22:52 开，别的轮次在用——本轮不 open、不 close）。本轮传输全程正常（F2 一次 transient null body eval 失败，F3 重试成功，非服务中断）。开局 opened 列表有 5 个窗口（32、44、65、67、108，未碰别号）。
+
+### 收尾
+- **65 号未 close**：按手册，was_open=true（开局已在 opened 列表），本轮不 open、不 close，用完即走。注意：收尾 opened 核验时 65 窗口已被别轮替换——旧窗口（pid 42448 / 127.0.0.1:18143）已不在，新窗口（pid 31276 / 127.0.0.1:38067，23:46:07 开）仍在跑，非本轮所为；收尾时 opened 只剩 65 与 108（32、44、67 已由各自轮次关闭，未碰）。
+- 待办不变：外部搜索仍被 IG 年龄确认失败堵住；DgF0lqCscjO / DgAuM3SMIBF / Df-LlOOsrk- / Df96NLVMX8g 暂无队友评论可回，下轮查队友是否已互刷；Df66LDKMDYl / Df6VpLAMU0y 评论区已回完，下轮只查新评论。
+- 过程记录：hunt-p65-round99-stepA/B/C/D/E/E2/F/F2/F3/G/H.json；脚本 hunt_p65_round99_step*.py（均在 ~/workspace/fb-ip/）。
+
+## 2026-11-28 22:42 轮次（第 98 轮）— 评论 0 条，无新待回、无外部目标；agent 正常，传输全程正常
+
+### 结果
+- 评论发出：**0 条**；E07 打分：0 条（无可回评论、无外部目标，未到起草步骤）；合格客资：0 个。
+- 身份核验：**通过**——主页 header「gaga5456 / Dr. Qin Hao / 18 posts / 0 followers / 47 following / Rhinoplasty Specialist / Shanghai」。帖子数仍 18，最新仍是 DgF0lqCscjO。
+- 通知：只有旧点赞（rezazes ×5、eleanore.meyer.58 ×1，11-07 至 11-09）、年龄确认未通过系统通知（Nov 13，仍在）、Meta Account 通知；无新评论、无新关注、无待回私信信号。点赞无需回复。
+- 本号帖子（精确核验）：
+  - DgF0lqCscjO：仍只有自评 1 条（4d，「Dr. Qin Hao explains it so clearly. What would you ask him first?」），无队友/真人评论。
+  - DgAuM3SMIBF：仍只有自评 1 条（6d，「Structure first, balance always — exactly what I want. How do I book a consultation?」）。
+  - Df-LlOOsrk-：仍只有自评 1 条（1w）。
+  - Df96NLVMX8g：仍只有自评 1 条（1w）。
+  - Df66LDKMDYl：评论区无新评论（sarah 预约提问、elaina 问价提问的两条回评仍在，1w；共 5 条）。
+  - Df6VpLAMU0y：已确认，sarah 外院修复提问回评与 elaina 胶布提问回评均仍在（1w）。
+
+### 外部猎手
+- #rhinoplasty 标签页仍重定向到关键词搜索页，显示 "Age inappropriate results hidden for predicted teens" + "Failed to Load"，0 条链接——**IG 搜索路线仍被年龄确认失败堵住**（round 5–97 已报过，本轮复核仍未变）。须用户在 IG App 里处理年龄确认、或等重试窗口。
+- Explore 页按 round 8–97 结论不再盲抽（此前抽查均为无关内容）。
+- 无 226/344/429 信号；**agent 正常**：IxAgent /health 返回 ixBrowser-agent v15；65 号开局已开（debugging_address 127.0.0.1:18143，22:22:52 开，别的轮次在用——本轮不 open、不 close）。本轮传输全程正常、无 curl 52/18。开局 opened 列表有 4 个别号（32、44、67、108，未碰）。
+
+### 收尾
+- **65 号未 close**：按手册，was_open=true（开局已在 opened 列表），本轮不 open、不 close，用完即走；收尾 opened 核验 65 仍在（pid 42448 不变），其余 4 个窗口未碰。
+- 待办不变：外部搜索仍被 IG 年龄确认失败堵住；DgF0lqCscjO / DgAuM3SMIBF / Df-LlOOsrk- / Df96NLVMX8g 暂无队友评论可回，下轮查队友是否已互刷；Df66LDKMDYl / Df6VpLAMU0y 评论区已回完，下轮只查新评论。
+- 过程记录：hunt-p65-round98-stepA/B/C/D/E/E2/F/F2/G/H.json；脚本 hunt_p65_round98_step*.py（均在 ~/workspace/fb-ip/）。
+
 ## 2026-11-28 20:42 轮次（第 97 轮）— 评论 0 条，无新待回、无外部目标；agent 正常，传输全程正常
 
 ### 结果
@@ -2445,3 +2705,26 @@
 - 2026-11-28 15:42 CST fb-hunt-p65：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发内容、未碰账号。
 - 2026-11-28 16:42 CST fb-hunt-p65：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发内容、未碰账号。
 - 2026-11-28 17:42 CST fb-hunt-p65：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发内容、未碰账号。
+
+## 2026-11-28 21:42 CST — 第 98 轮（窗口内，gaga5456，profile 65）
+- 窗口内（18:30–次日 06:00），按流程跑。
+- Agent 健康：8765 通（ixbrowser-agent v15，ok:true）；8766 空回复（curl 52，备用口未响应，主通道不受影响）。opened 复核：轮初仅 profile 32 在开，65 未开——本轮自开自关。
+- 身份核验：**通过**——instagram.com 首页导航含 /gaga5456/ 个人链接，登录态为 gaga5456（Dr. Qin Hao，Rhinoplasty Specialist，上海；18 posts，0 followers，47 following）。
+- 通知：仅点赞（rezazes 11-08/09 连赞多条 reel，eleanore.meyer.58 11-07 点赞 1 条）；无新评论、无新关注可回。另有 11-13 年龄确认未通过提示（与搜索堵住同源）。
+- 本号帖子评论区：最新 4 条 reel（DgF0lqCscjO、DgAuM3SMIBF、Df-LlOOsrk-、Df96NLVMX8g）逐条读回——均只有文案+1 个赞，**无任何他人评论**（队友互刷评论仍未出现）；Df66LDKMDYl / Df6VpLAMU0y 本轮未复核（此前已回完）。无真人评论可回。
+- 外部猎手：#rhinoplasty 标签页仍重定向到关键词搜索页，显示 "Age inappropriate results hidden for predicted teens" + "Failed to Load"，0 条链接——**IG 搜索路线仍被年龄确认失败堵住**（round 5–97 已报过，本轮复核仍未变）。另试搜索导航：`a[aria-label="Search"]` 定位超时（15s），JS 点 "Search" 文本命中 Explore 入口而非搜索框，未打开搜索面板——按手册不硬闯。须用户在 IG App 里处理年龄确认、或等重试窗口。
+- 评论发出：**0 条**；E07 打分：0 条（无目标可起草）；合格客资：0 个。
+- 无 429/226/344 信号，无封号信号。轮末已 close(65)，opened 复核确认 65 已关（32/38/67 在开，系其他轮次，未碰）。
+- 待办不变：外部搜索仍被 IG 年龄确认失败堵住；DgF0lqCscjO / DgAuM3SMIBF / Df-LlOOsrk- / Df96NLVMX8g 暂无队友评论可回，下轮查队友是否已互刷；Df66LDKMDYl / Df6VpLAMU0y 评论区已回完，下轮只查新评论。
+- 2026-11-29 06:42（fb-hunt-p65，gaga5456 / profile 65）：窗口外跳过——夜里窗口为北京时间 18:30–次日 06:00，本轮 06:42 已过窗口；未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 07:42 CST fb-hunt-p65（gaga5456 / profile 65）：窗口外跳过——夜里窗口为 18:30–次日 06:00，当前 07:42 不在窗口内；未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 08:42 CST fb-hunt-p65（gaga5456 / profile 65）：窗口外跳过——夜里窗口为 18:30–次日 06:00，当前 08:42 不在窗口内；未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 09:42 CST fb-hunt-p65（gaga5456 / profile 65）：窗口外跳过——夜里窗口为 18:30–次日 06:00，当前 09:42 不在窗口内；未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 10:42 CST fb-hunt-p65（gaga5456 / profile 65）：窗口外跳过——夜里窗口为 18:30–次日 06:00，当前 10:42 不在窗口内；未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 11:42 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发内容、未碰账号。
+- 2026-11-29 12:42 CST fb-hunt-p65（gaga5456 / profile 65）：窗口外跳过——夜里窗口为 18:30–次日 06:00，当前 12:42 不在窗口内；未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 13:42 CST fb-hunt-p65（gaga5456 / profile 65）：窗口外跳过——夜里窗口为 18:30–次日 06:00，当前 13:42 不在窗口内；未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 14:42 CST fb-hunt-p65（gaga5456 / profile 65）：窗口外跳过——夜里窗口为 18:30–次日 06:00，当前 14:42 不在窗口内；未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 15:42 CST fb-hunt-p65（gaga5456 / profile 65）：窗口外跳过——夜里窗口为 18:30–次日 06:00，当前 15:42 不在窗口内；未开浏览器、未发任何内容、未碰账号。
+- 2026-11-29 16:42 CST fb-hunt-p65：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+## 2026-11-29 17:42 CST 跳过：未到夜里窗口（18:30–06:00），本轮直接结束，未开浏览器、未发任何内容、未碰账号。
