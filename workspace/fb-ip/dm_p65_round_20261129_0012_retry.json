@@ -1,0 +1,18 @@
+{
+  "job": "fb-dm-p65",
+  "round": "2026-11-29 00:12 retry",
+  "profile": 65,
+  "was_open_before": true,
+  "identity_page": {
+    "error": "调用 POST /goto 失败（curl 52）：curl: (52) Empty reply from server\n"
+  },
+  "inbox": {
+    "error": "调用 POST /goto 失败（curl 52）：curl: (52) Empty reply from server\n"
+  },
+  "requests": {
+    "error": "调用 POST /goto 失败（curl 52）：curl: (52) Empty reply from server\n"
+  },
+  "notifications": {
+    "error": "调用 POST /goto 失败（curl 52）：curl: (52) Empty reply from server\n"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "job": "fb-dm-p65",
+  "round": "2026-11-29 00:12 retry2",
+  "profile": 65,
+  "identity_page": {
+    "error": "FAIL x2"
+  },
+  "inbox": {
+    "error": "FAIL x2"
+  },
+  "requests": {
+    "error": "FAIL x2"
+  },
+  "notifications": {
+    "error": "FAIL x2"
+  }
+}
