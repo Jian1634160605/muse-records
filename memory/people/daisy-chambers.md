@@ -4,7 +4,7 @@ first_name: "Daisy"
 last_name: "Chambers"
 nickname: "Lark"
 summary: "FB doctor-IP account, profile 32 (facelift line), Page Dr.Qinhao22; Page restricted by Meta 2026-11-27, identity verification unresolved since 2026-11-23; approval blocked."
-rank: "20"
+rank: 20
 updated: "2026-11-27"
 ---
 

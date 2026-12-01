@@ -1629,3 +1629,170 @@
 - **两未读线程的 E2EE 加载卡住状态本轮未逐个点开复核**（列表 snippet 无变化、无新消息，故无需点开；上轮状态：Paulino 线程 02:18 轮已点开、内容完整可见；Muhamad 线程上次点开复核时卡住连续第 9 轮；BaBloo 线程通知页侧栏内容与 19:18 轮一致、"Loading messages" 仍为 true）。两条未读本身均仅为问候/搭讪、无提问、无医美意向信号，即使不回也不影响客资；下轮如有新消息再点开核实。
 - **发出消息：0 条。合格客资：0 条（新增）。**
 - **轮次结束已 close(67)，经 opened() 核验 closed: true**（三次 open/close 循环：主脚本 close 后 opened_after [32, 65, 108]；Douglas 核验脚本 close 后 [32, 65, 108]；第二候选核验脚本 close 后 [32, 35, 65, 108]——35 号（Bertie）在本轮进行期间由其他轮次打开，系并行操作，本轮未碰 35 号；三次循环均无 67）。本轮未遇 429/226/344；agent v15 全程稳定，无 curl 52/18 失联。脚本产出 /tmp/dm_p67_round_20261129_2018.json、/tmp/dm_p67_round_20261129_2018_douglas.json、/tmp/dm_p67_round_20261129_2018_douglas2.json，脚本在 ~/workspace/ixbrowser-driver/flows/dm_p67_round_20261129_2018*.py。
+
+## 2026-11-29 21:18 轮次（私信盯守第 116 轮，按台账计）— 已完成，发 0 条，无新客资；无对方新消息；Vincent 线程 snippet 变化已探针核实（仍为我方消息、无对方新回）
+
+- **身份核验：通过。** agent v15，全程稳定，无 curl 52/18 失联。轮首 /opened 为 [32, 65, 108]，无 67（was_open: False，本轮自开）；open(67) 成功（debugging 127.0.0.1:38719）；check 返回 account_name "Ejje"；首页 profile.php?id=61581899105351，发帖框 "What's on your mind, Ejje?"，登录正常。
+- **通知：已读，无新增动作。** 均为 20:18 轮已知项时间自然推进：Douglas Sikwela 好友请求（4h，前为 3h）、Zacariascunjuca Zacarias 好友请求（8h，前为 7h）、"Nice job. Your reel reached 100 plays"（14h，前为 13h）、Betilson Btv 好友请求（15h，前为 14h）、"Your reel is published"（23h，前为 22h）。无新评论通知、无新好友请求通知。通知页 3500 字符切片未覆盖到 Justin/Manoelle 请求与 Nayan 群邀请、Eddie Cecilia 推荐（20:18 轮切片同样未覆盖），按已知项处理、无变化断言。通知页 Messages 侧栏可见 BaBloo Angal 线程内容与 05:18 轮一致（周六 22:24 👍、凌晨 00:31 👍/"Hello"/"Hi"），页底 "Loading messages" 仍为 true。
+- **好友请求：10 个待处理，与 20:18 轮完全一致，无新请求。**
+  1. **Douglas Sikwela**（4h，1 mutual friend）：**仍未筛查出 ID、未通过、未联系。** 好友请求页姓名→ID 映射本轮与 20:18 轮完全一致，两个未配对 ID 仍为 61596299730205（20:18 轮已排除：Lantho Flavio）与 100091842510440（20:18 轮已排除：Muhamad Siddique），均非 Douglas；按"不确定身份先记下来，不盲目通过"口径，仅记台账、不通过、不私信，下轮再试筛查。
+  2. **Zacariascunjuca Zacarias**（61596208506023，8h）：19:18 轮已筛查（真人个人号、住安哥拉罗安达、无医美意向信号），仍不通过、不私信。
+  3. **Betilson Btv**（61596650032540，15h）：19:18 轮已筛查（真人个人号、无医美意向信号），仍不通过、不私信。
+  4. 其余 7 个均已筛查过、无变化，仍不通过、不私信：Manoelle Théodore（61594025081981，20:18 轮已筛查）、Justin Aganze（61595824721833，22:18 轮已筛查）、Aftab Khan（61574581744698，11-23 19:18 轮已筛查：锁主页）、Houssenia Sarotra（61575743102760，11-23 02:18 轮已筛查：锁主页）、Malhar Mallah（61596352605535，11-22 19:18 轮已筛查）、Sham Shad（61552997341143，2026-11-20 21:18 轮已筛查：锁主页）、Abolfazl Zohariy（61596415208833，11-22 19:18 轮已筛查）。
+- **私信：已读，共 19 个线程（与 20:18 轮一致），2 条未读，两次读数完全一致。** facebook.com/messages/ 正常打开（未跳 Business Suite、未显示未登录态）；未输 PIN，按可见内容判断。**无对方新消息：**
+  - **Paulino Nino**（·19h，仍为凌晨 2:14 的 2:28 视频 "Vamos conversar tá bonita"，02:18 轮已点开核实：纯私人搭讪方向，无提问、无手术项目、无医美意向信号；自 20:18 轮后无新增，本轮未回）。
+  - **BaBloo Angal**（·20h，仍为 00:31 的 👍/"Hello"/"Hi"，01:18–20:18 轮已见），三条均为纯问候，无提问、无手术项目、无医美意向信号、无未接来电，按既定做法**本轮未回**；如其后补发实质问题再评估。
+  - **其余 17 线程均无变化：** Vincent Lubis（置顶，见下条探针）、মোঃ জাকিরুল ইসলাম（·5d，snippet 为空、侧栏显示 "Reply?"，最后一条仍为 11-23 22:28 的 👍）、Mohsen Aziz（·6d，仍为 11-23 02:18 轮已见的未接视频通话）、Максим Конотоп（·1w，仍为 11-20 昨晚 8:00 的 "Привіт 👋"）、Muhamad Siddique（·1w，仍为 11-20 今晨 6:25 的 "Hi"）、Nayan 表情包 1w、Lando "Bsr" 1w、সৌরভ 已拉黑 1w、Simson 1w（我方 wa.ginhao.me/nst 链接最后一条）、Sheikh "ok" 1w 明确拒绝、Mohammad Ksbeh 2w、Gihas/Abdelghani 2w（仅 E2EE 提示）、Jay L Jay 2w、Nonso Noni（仅 E2EE 提示）、Asif Asif 与 Franco Hernandez（列表 snippet 均为 E2EE 提示）。
+- **Vincent Lubis 线程 snippet 变化探针：** 本轮主脚本两次读数中 Vincent 的 snippet 首次完整显示为我方印尼语消息 "You: Di sana tim kami akan mengirimimu foto-foto kasus dan melakukan konsultasi waiah profesional satu lawan satu"，后跟 Messenger "Follow up?" 提示 chip（জাকিরুল 线程旁同类位置显示 "Reply?"，均为界面提示、非消息）。因与此前各轮"仍为我方 11-24 14:01 的最后一条"的简述在字面上不同，本轮用探针脚本重开 67 点开该线程核实：点击后页面仍显示 "No chats selected"，线程未实际打开，两次读数与主脚本一致、snippet 仍为 "You:" 开头——无对方新回的证据，最后一条仍是我方消息；探针未确认该印尼语消息的发送时间（疑似即 11-24 14:01 那条，此前各轮未逐字引用）。Vincent 为已落袋合格客资 #4（11-25 成安核实，Junx-EP 已有记录），无对方新消息则本轮不动作、不重复报。
+- **两未读线程的 E2EE 加载卡住状态本轮未逐个点开复核**（列表 snippet 无变化、无新消息，故无需点开；上轮状态：Paulino 线程 02:18 轮已点开、内容完整可见；Muhamad 线程上次点开复核时卡住连续第 9 轮；BaBloo 线程通知页侧栏内容与 20:18 轮一致、"Loading messages" 仍为 true）。两条未读本身均仅为问候/搭讪、无提问、无医美意向信号，即使不回也不影响客资；下轮如有新消息再点开核实。
+- **发出消息：0 条。合格客资：0 条（新增）。**
+- **轮次结束已 close(67)，经 opened() 核验 closed: true**（主脚本 close 后 opened_after [32, 38, 65, 108]，无 67；Vincent 探针脚本 close 后 [32, 65, 108]，无 67；38 号在本轮进行期间由其他轮次打开，系并行操作）。本轮未遇 429/226/344；agent v15 全程稳定，无 curl 52/18 失联。脚本产出 /tmp/dm_p67_round_20261129_2118.json、/tmp/dm_p67_round_20261129_2118_vincent.json，脚本在 ~/workspace/ixbrowser-driver/flows/dm_p67_round_20261129_2118*.py。
+
+## 2026-11-29 22:18 轮次（私信盯守第 117 轮，按台账计）— 已完成，发 0 条，无新客资；无对方新消息；两次私信读数完全一致；Douglas Sikwela 的 ID 仍未取到
+
+- **身份核验：通过。** agent v15，全程稳定，无 curl 52/18 失联。轮首 /opened 为 [2, 5, 32, 44, 65, 106, 108]，无 67（was_open: False，本轮自开）；open(67) 成功（debugging 127.0.0.1:59484）；check 返回 account_name "Ejje"；首页 profile.php?id=61581899105351，发帖框 "What's on your mind, Ejje?"，登录正常。
+- **通知：已读，无新增动作。** 均为 21:18 轮已知项时间自然推进：Douglas Sikwela 好友请求（5h，前为 4h）、Zacariascunjuca Zacarias 好友请求（9h，前为 8h）、"Nice job. Your reel reached 100 plays"（15h，前为 14h）、Betilson Btv 好友请求（16h，前为 15h）、"Your reel is published"（1d，前为 23h）。无新评论通知、无新好友请求通知。通知页 3500 字符切片未覆盖到 Justin/Manoelle 请求与 Nayan 群邀请、Eddie Cecilia 推荐（20:18/21:18 轮切片同样未覆盖），好友请求页证实 10 个请求仍在，按已知项处理、无变化断言。通知页 Messages 侧栏可见 BaBloo Angal 线程内容与 05:18 轮一致（周六 22:24 👍、凌晨 00:31 👍/"Hello"/"Hi"），页底 "Loading messages" 仍为 true。
+- **好友请求：10 个待处理，与 21:18 轮完全一致，无新请求。**
+  1. **Douglas Sikwela**（5h，1 mutual friend）：**仍未筛查出 ID、未通过、未联系。** 好友请求页姓名→ID 映射本轮与 21:18 轮完全一致，两个未配对 ID 仍为 61596299730205（20:18 轮已排除：Lantho Flavio）与 100091842510440（20:18 轮已排除：Muhamad Siddique），均非 Douglas；按"不确定身份先记下来，不盲目通过"口径，仅记台账、不通过、不私信，下轮再试筛查。
+  2. **Zacariascunjuca Zacarias**（61596208506023，9h）：19:18 轮已筛查（真人个人号、住安哥拉罗安达、无医美意向信号），仍不通过、不私信。
+  3. **Betilson Btv**（61596650032540，16h）：19:18 轮已筛查（真人个人号、无医美意向信号），仍不通过、不私信。
+  4. 其余 7 个均已筛查过、无变化，仍不通过、不私信：Manoelle Théodore（61594025081981，20:18 轮已筛查）、Justin Aganze（61595824721833，22:18 轮已筛查）、Aftab Khan（61574581744698，11-23 19:18 轮已筛查：锁主页）、Houssenia Sarotra（61575743102760，11-23 02:18 轮已筛查：锁主页）、Malhar Mallah（61596352605535，11-22 19:18 轮已筛查）、Sham Shad（61552997341143，2026-11-20 21:18 轮已筛查：锁主页）、Abolfazl Zohariy（61596415208833，11-22 19:18 轮已筛查）。
+- **私信：已读，共 19 个线程（与 21:18 轮一致），2 条未读，两次读数完全一致。** facebook.com/messages/ 正常打开（未跳 Business Suite、未显示未登录态）；未输 PIN，按可见内容判断。**无对方新消息：**
+  - **Paulino Nino**（·20h，仍为凌晨 2:14 的 2:28 视频 "Vamos conversar tá bonita"，02:18 轮已点开核实：纯私人搭讪方向，无提问、无手术项目、无医美意向信号；自 21:18 轮后无新增，本轮未回）。
+  - **BaBloo Angal**（·21h，仍为 00:31 的 👍/"Hello"/"Hi"，01:18–21:18 轮已见），三条均为纯问候，无提问、无手术项目、无医美意向信号、无未接来电，按既定做法**本轮未回**；如其后补发实质问题再评估。
+  - **其余 17 线程均无变化：** Vincent Lubis（置顶，snippet 仍为我方印尼语消息 "You: Di sana tim kami akan mengirimimu foto-foto kasus dan melakukan konsultasi waiah profesional satu lawan satu"，无对方新回；合格客资 #4 已于 11-25 落袋，Junx-EP 已有记录，本轮不重复报）、মোঃ জাকিরুল ইসলাম（·5d，snippet 为空、侧栏显示 "Reply?"，最后一条仍为 11-23 22:28 的 👍）、Mohsen Aziz（·6d，仍为 11-23 02:18 轮已见的未接视频通话）、Максим Конотоп（·1w，仍为 11-20 昨晚 8:00 的 "Привіт 👋"）、Muhamad Siddique（·1w，仍为 11-20 今晨 6:25 的 "Hi"）、Nayan 表情包 1w、Lando "Bsr" 1w、সৌরভ 已拉黑 1w、Simson 1w（我方 wa.ginhao.me/nst 链接最后一条）、Sheikh "ok" 1w 明确拒绝、Mohammad Ksbeh 2w、Gihas/Abdelghani 2w（仅 E2EE 提示）、Jay L Jay 2w、Nonso Noni（仅 E2EE 提示）、Asif Asif 与 Franco Hernandez（列表 snippet 均为 E2EE 提示）。
+- **两未读线程的 E2EE 加载卡住状态本轮未逐个点开复核**（列表 snippet 无变化、无新消息，故无需点开；上轮状态：Paulino 线程 02:18 轮已点开、内容完整可见；Muhamad 线程上次点开复核时卡住连续第 9 轮；BaBloo 线程通知页侧栏内容与 21:18 轮一致、"Loading messages" 仍为 true）。两条未读本身均仅为问候/搭讪、无提问、无医美意向信号，即使不回也不影响客资；下轮如有新消息再点开核实。
+- **发出消息：0 条。合格客资：0 条（新增）。**
+- **轮次结束已 close(67)，经 opened() 核验 closed: true**（close 返回 closed: true；opened_after [2, 5, 32, 44, 65, 108]，无 67；106 号在本轮进行期间由其他轮次关闭、5 号 pid 已换（22:21:23 重开），系并行操作，本轮未碰他号）。本轮未遇 429/226/344；agent v15 全程稳定，无 curl 52/18 失联。脚本产出 /tmp/dm_p67_round_20261129_2218.json，脚本在 ~/workspace/ixbrowser-driver/flows/dm_p67_round_20261129_2218.py。
+
+## 2026-11-29 23:18 轮次（私信盯守第 118 轮，按台账计）— 已完成，发 0 条，无新客资；无对方新消息；两次私信读数完全一致；Douglas Sikwela 的 ID 仍未取到
+
+- **身份核验：通过。** agent v15，全程稳定，无 curl 52/18 失联。轮首 /opened 为 [32, 38, 44, 65, 108]，无 67（was_open: False，本轮自开）；open(67) 成功（debugging 127.0.0.1:52281）；check 返回 account_name "Ejje"；首页 profile.php?id=61581899105351，发帖框 "What's on your mind, Ejje?"，登录正常。
+- **通知：已读，无新增动作。** 均为 22:18 轮已知项时间自然推进：Douglas Sikwela 好友请求（6h，前为 5h）、Zacariascunjuca Zacarias 好友请求（10h，前为 9h）、"Nice job. Your reel reached 100 plays"（16h，前为 15h）、Betilson Btv 好友请求（17h，前为 16h）、"Your reel is published"（1d，前为 1d）。无新评论通知、无新好友请求通知。通知页 Messages 侧栏可见 BaBloo Angal 线程内容与 05:18 轮一致（周六 22:24 👍、凌晨 00:31 👍/"Hello"/"Hi"），页底 "Loading messages" 仍为 true。
+- **好友请求：10 个待处理，与 22:18 轮完全一致，无新请求。**
+  1. **Douglas Sikwela**（6h，1 mutual friend）：**仍未筛查出 ID、未通过、未联系。** 好友请求页姓名→ID 映射本轮与 22:18 轮完全一致，两个未配对 ID 仍为 61596299730205（20:18 轮已排除：Lantho Flavio）与 100091842510440（20:18 轮已排除：Muhamad Siddique），均非 Douglas；按"不确定身份先记下来，不盲目通过"口径，仅记台账、不通过、不私信，下轮再试筛查。
+  2. **Zacariascunjuca Zacarias**（61596208506023，10h）：19:18 轮已筛查（真人个人号、住安哥拉罗安达、无医美意向信号），仍不通过、不私信。
+  3. **Betilson Btv**（61596650032540，17h）：19:18 轮已筛查（真人个人号、无医美意向信号），仍不通过、不私信。
+  4. 其余 7 个均已筛查过、无变化，仍不通过、不私信：Manoelle Théodore（61594025081981，20:18 轮已筛查）、Justin Aganze（61595824721833，22:18 轮已筛查）、Aftab Khan（61574581744698，11-23 19:18 轮已筛查：锁主页）、Houssenia Sarotra（61575743102760，11-23 02:18 轮已筛查：锁主页）、Malhar Mallah（61596352605535，11-22 19:18 轮已筛查）、Sham Shad（61552997341143，2026-11-20 21:18 轮已筛查：锁主页）、Abolfazl Zohariy（61596415208833，11-22 19:18 轮已筛查）。
+- **私信：已读，共 19 个线程（与 22:18 轮一致），2 条未读，两次读数完全一致。** facebook.com/messages/ 正常打开（未跳 Business Suite、未显示未登录态）；未输 PIN，按可见内容判断。**无对方新消息：**
+  - **Paulino Nino**（·21h，仍为凌晨 2:14 的 2:28 视频 "Vamos conversar tá bonita"，02:18 轮已点开核实：纯私人搭讪方向，无提问、无手术项目、无医美意向信号；自 22:18 轮后无新增，本轮未回）。
+  - **BaBloo Angal**（·22h，仍为 00:31 的 👍/"Hello"/"Hi"，01:18–22:18 轮已见），三条均为纯问候，无提问、无手术项目、无医美意向信号、无未接来电，按既定做法**本轮未回**；如其后补发实质问题再评估。
+  - **其余 17 线程均无变化：** Vincent Lubis（置顶，snippet 仍为我方印尼语消息 "You: Di sana tim kami akan mengirimimu foto-foto kasus dan melakukan konsultasi waiah profesional satu lawan satu"，无对方新回；合格客资 #4 已于 11-25 落袋，Junx-EP 已有记录，本轮不重复报）、মোঃ জাকিরুল ইসলাম（·6d，snippet 为空、侧栏显示 "Reply?"，最后一条仍为 11-23 22:28 的 👍）、Mohsen Aziz（·6d，仍为 11-23 02:18 轮已见的未接视频通话）、Максим Конотоп（·1w，仍为 11-20 昨晚 8:00 的 "Привіт 👋"）、Muhamad Siddique（·1w，仍为 11-20 今晨 6:25 的 "Hi"）、Nayan 表情包 1w、Lando "Bsr" 1w、সৌরভ 已拉黑 1w、Simson 1w（我方 wa.ginhao.me/nst 链接最后一条）、Sheikh "ok" 1w 明确拒绝、Mohammad Ksbeh 2w、Gihas/Abdelghani 2w（仅 E2EE 提示）、Jay L Jay 2w、Nonso Noni（仅 E2EE 提示）、Asif Asif 与 Franco Hernandez（列表 snippet 均为 E2EE 提示）。
+- **两未读线程的 E2EE 加载卡住状态本轮未逐个点开复核**（列表 snippet 无变化、无新消息，故无需点开；上轮状态：Paulino 线程 02:18 轮已点开、内容完整可见；Muhamad 线程上次点开复核时卡住连续第 9 轮；BaBloo 线程通知页侧栏内容与 22:18 轮一致、"Loading messages" 仍为 true）。两条未读本身均仅为问候/搭讪、无提问、无医美意向信号，即使不回也不影响客资；下轮如有新消息再点开核实。
+- **发出消息：0 条。合格客资：0 条（新增）。**
+- **轮次结束已 close(67)，经 opened() 核验 closed: true**（close 返回 closed: true；opened_after [32, 44, 65, 108]，无 67；38 号在本轮进行期间由其他轮次关闭，系并行操作，本轮未碰他号）。本轮未遇 429/226/344；agent v15 全程稳定，无 curl 52/18 失联。脚本产出 /tmp/dm_p67_round_20261129_2318.json，脚本在 ~/workspace/ixbrowser-driver/flows/dm_p67_round_20261129_2318.py。
+
+## 2026-11-30 00:18 轮次（私信盯守第 119 轮，按台账计）— 已完成，发 1 条（已核验送达），无新客资；Lando Fer 新给 WhatsApp 号码（无区号），已回问国家/区号
+
+- **身份核验：通过。** agent v15，全程稳定，无 curl 52 失联（Lando 补读脚本两次 eval 遇 curl 18 截断，重试后恢复）。轮首 /opened 为 [5, 32, 38, 44, 65, 67, 108]，**67 已开（was_open: True，open_time 2026-11-30 00:15:06，pid 40656）——为别轮所有，本轮未 open、轮末未 close（按手册）**；check 返回 account_name "Ejje"；首页 profile.php?id=61581899105351，发帖框 "What's on your mind, Ejje?"，登录正常。
+- **通知：已读。新增 1 条，无需私信动作：** "Your reel is published"（2m，新 reel 已发布，疑似并行发布轮次所发）；其余为 23:18 轮已知项时间自然推进：Zacariascunjuca Zacarias 好友请求（11h）、Douglas Sikwela 好友请求（7h）、"Nice job. Your reel reached 100 plays"（17h）、Betilson Btv 好友请求（18h）。无新评论通知。
+- **好友请求：10 个待处理，与 23:18 轮完全一致，无新请求。** Douglas Sikwela（7h，1 mutual friend）仍未筛查出 ID（两个未配对 ID 仍为 61596299730205 与 100091842510440，20:18 轮已排除、非 Douglas），按口径仅记台账、不通过、不私信；其余 9 个均已筛查过、无变化，仍不通过、不私信。
+- **私信：已读，共 19 个线程（与 23:18 轮一致），2 条未读，两次读数完全一致。** facebook.com/messages/ 正常打开（未跳 Business Suite、未显示未登录态）；未输 PIN，按可见内容判断。
+- **唯一新动态：Lando Fer**（·25m，23:56 发来）："I suis mon numéro whatsapp 0351020244"（法语口音：这是我的 WhatsApp 号码 0351020244）。点开线程核实：历史为我方 11-16 旧直索 WhatsApp 消息（"hi / Can I add you on WhatsApp? ..."）、他 11-16 "Bsr"、本次新给号码；**号码无国家区号、未说国家、未提具体项目**——尚未构成合格客资（缺区号+国家），不报用户。
+- **回复（1 条，已核验送达）：** 法语回一条问国家/区号：*"Merci beaucoup ! C'est un numéro de quel pays ? J'ai besoin de l'indicatif du pays pour vous ajouter sur WhatsApp (par exemple +33 pour la France)."*（只问离成交最近的问题：区号；不提价格/咨询团队）。发送一次成功（type+Enter，未遇 Muhamad/Максим 线程的加载卡住故障）；**两次读回核验均显示 "12:30 AM You sent: Merci beaucoup ! ..." + "Sent"，送达已核验。** 如他回区号+国家即构成合格客资，立即报总管；如他只回国家不回区号，下轮再追问一次区号。
+- **其余 18 线程均无变化：** Paulino Nino（·22h，仍为凌晨 2:14 的 2:28 视频 "Vamos conversar tá bonita"，纯搭讪、无意向，未回）、BaBloo Angal（·23h，仍为 00:31 的 👍/"Hello"/"Hi"，纯问候、无意向，未回）、Vincent Lubis（置顶，snippet 仍为我方印尼语消息，无对方新回；合格客资 #4 已于 11-25 落袋，Junx-EP 已有记录，本轮不重复报）、মোঃ জাকিরুল ইসলাম（·6d，最后一条仍为 11-23 22:28 的 👍）、Mohsen Aziz（·6d，未接视频通话）、Максим Конотоп（·1w，"Привіт 👋"）、Muhamad Siddique（·1w，"Hi"）、Nayan 表情包 1w、সৌরভ 已拉黑 1w、Simson 1w（我方 wa.ginhao.me/nst 链接最后一条）、Sheikh "ok" 1w 明确拒绝、Mohammad Ksbeh 2w、Gihas/Abdelghani 2w（仅 E2EE 提示）、Jay L Jay 2w、Nonso Noni、Asif Asif 与 Franco Hernandez（均为 E2EE 提示）。
+- **发出消息：1 条（已核验）。合格客资：0 条（新增；Lando 待补区号+国家）。**
+- **轮次结束未 close(67)：** 67 轮首已开、为别轮所有，按手册本轮不关；opened 列表本轮未再复核（67 仍归别轮使用）。本轮未遇 429/226/344；agent v15 全程稳定。脚本产出 /tmp/dm_p67_round_20261130_0018.json、/tmp/dm_p67_round_20261130_0018_lando.json、/tmp/dm_p67_round_20261130_0018_lando_reply.json，脚本在 ~/workspace/ixbrowser-driver/flows/dm_p67_round_20261130_0018*.py。
+
+## 2026-11-30 01:18 轮次（私信盯守第 120 轮，按台账计）— 已完成，发 0 条，无新客资；Lando 未回区号问题（仅点赞 reel）；新好友请求 L'homme De Ma Situation 已筛查未通过
+
+- **身份核验：通过。** 轮首 /opened 为 [38]，无 67（was_open: False，本轮自开）；open(67) 成功（debugging 127.0.0.1:21137）；check 返回 account_name "Ejje"；首页 profile.php?id=61581899105351，发帖框 "What's on your mind, Ejje?"，登录正常。agent 全程稳定，无 curl 52/18 失联。
+- **通知：已读。新增 4 条，无需私信动作：** ① L'homme De Ma Situation sent you a friend request（8m，1 mutual friend，见下条筛查）；② Максим Конотоп likes your reel "Dr. Qin Hao on what makes a natural..."（2m，仅点赞）；③ Lando Fer likes your reel "Don't get a nose job. Unless you've..."（17m，仅点赞——他点了赞但未回 00:18 轮的区号问题）；④ "Your reel is published"（1h，新 reel 已发布，疑似并行发布轮次所发）；其余为已知项时间自然推进：Zacariascunjuca Zacarias 好友请求（12h）、Douglas Sikwela 好友请求（8h）、"Nice job. Your reel reached 100 plays"（18h）、Betilson Btv 好友请求（19h）。无新评论通知。
+- **好友请求：11 个待处理（上轮 10 个，+1 个新请求）。**
+  1. **L'homme De Ma Situation**（profile.php?id=61596249335230，9m，1 mutual friend）：**新请求，已筛查，未通过、未联系。** 主页核查：真人个人号，203 好友、1 共同好友，1960-05-30 出生；可见动态仅为更换头像，无简介、无所在地、无任何医美相关帖子、未与本号内容互动、无手术意向信号；名字为法语短语（"我处境中的男人"），属化名式命名。按"真人个人号 + 有医美意向才联系"口径：**无意向信号，不通过、不私信**，仅记台账；如其后补发医美相关消息再评估。
+  2. **Douglas Sikwela**（8h，1 mutual friend）：**仍未筛查出 ID、未通过、未联系。** 好友请求页姓名→ID 映射本轮与 23:18 轮完全一致，两个未配对 ID 仍为 61596299730205（20:18 轮已排除：Lantho Flavio）与 100091842510440（20:18 轮已排除：Muhamad Siddique），均非 Douglas；按"不确定身份先记下来，不盲目通过"口径，仅记台账、不通过、不私信，下轮再试筛查。
+  3. 其余 9 个均已筛查过、无变化，仍不通过、不私信：Zacariascunjuca Zacarias（61596208506023，19:18 轮已筛查）、Betilson Btv（61596650032540，19:18 轮已筛查）、Manoelle Théodore（61594025081981，20:18 轮已筛查）、Justin Aganze（61595824721833，22:18 轮已筛查）、Aftab Khan（61574581744698，11-23 19:18 轮已筛查：锁主页）、Houssenia Sarotra（61575743102760，11-23 02:18 轮已筛查：锁主页）、Malhar Mallah（61596352605535，11-22 19:18 轮已筛查）、Sham Shad（61552997341143，2026-11-20 21:18 轮已筛查：锁主页）、Abolfazl Zohariy（61596415208833，11-22 19:18 轮已筛查）。
+- **私信：已读，共 19 个线程（与 00:18 轮一致），2 条未读，两次读数完全一致。** facebook.com/messages/ 正常打开（未跳 Business Suite、未显示未登录态）；未输 PIN，按可见内容判断。**无对方新消息：**
+  - **Lando Fer**（·50m，Active now）：snippet 仍为我方 00:18 轮法语消息 "You: Merci beaucoup ! C'est un numéro de quel pays ? ..."——**他尚未回区号/国家**，本轮仅在 17m 前点了本号鼻子 reel 的赞。按"一次只发一条、等对方回话再发下一条"口径，本轮不追发；如他回区号+国家即构成合格客资，立即报总管；如他只回国家不回区号，下轮再追问一次区号。
+  - **Paulino Nino**（·23h，仍为凌晨 2:14 的 2:28 视频 "Vamos conversar tá bonita"，02:18 轮已点开核实：纯私人搭讪方向，无提问、无手术项目、无医美意向信号；自 00:18 轮后无新增，本轮未回）。
+  - **BaBloo Angal**（·1d，仍为 00:31 的 👍/"Hello"/"Hi"，01:18–00:18 轮已见），三条均为纯问候，无提问、无手术项目、无医美意向信号、无未接来电，按既定做法**本轮未回**；如其后补发实质问题再评估。
+  - **其余 16 线程均无变化：** Vincent Lubis（置顶，snippet 仍为我方印尼语消息，无对方新回；合格客资 #4 已于 11-25 落袋，Junx-EP 已有记录，本轮不重复报）、মোঃ জাকিরুল ইসলাম（·6d，最后一条仍为 11-23 22:28 的 👍）、Mohsen Aziz（·6d，未接视频通话）、Максим Конотоп（·1w，"Привіт 👋"）、Muhamad Siddique（·1w，"Hi"）、Nayan 表情包 1w、সৌরভ 已拉黑 1w、Simson 1w（我方 wa.ginhao.me/nst 链接最后一条）、Sheikh "ok" 1w 明确拒绝、Mohammad Ksbeh 2w、Gihas/Abdelghani 2w（仅 E2EE 提示）、Jay L Jay 2w、Nonso Noni、Asif Asif 与 Franco Hernandez（均为 E2EE 提示）。
+- **两未读线程的 E2EE 加载卡住状态本轮未逐个点开复核**（列表 snippet 无变化、无新消息，故无需点开；上轮状态：Paulino 线程 02:18 轮已点开、内容完整可见；Muhamad 线程上次点开复核时卡住连续第 9 轮；BaBloo 线程通知页侧栏内容与 00:18 轮一致、"Loading messages" 仍为 true）。两条未读本身均仅为问候/搭讪、无提问、无医美意向信号，即使不回也不影响客资；下轮如有新消息再点开核实。
+- **发出消息：0 条。合格客资：0 条（新增；Lando 待补区号+国家）。**
+- **轮次结束已 close(67)，经 opened() 核验 closed: true**（主脚本 close 返回 closed: true，opened_after []；筛查脚本 close 后 opened_after 同样 []；本轮自开自关两次循环均已核验）。本轮未遇 429/226/344；agent 全程稳定，无 curl 52/18 失联。脚本产出 /tmp/dm_p67_round_20261130_0118.json、/tmp/dm_p67_round_20261130_0118_screen.json，脚本在 ~/workspace/ixbrowser-driver/flows/dm_p67_round_20261130_0118*.py。
+
+## 2026-11-30 02:18 轮次（私信盯守第 121 轮，按台账计）— 已完成，发 0 条，无新客资；无对方新消息；Lando 仍未回区号问题；Douglas Sikwela 的 ID 仍未取到
+
+- **身份核验：通过。** 轮首 /opened 为空，无 67（was_open: False，本轮自开）；open(67) 成功（debugging 127.0.0.1:36157）；check 返回 account_name "Ejje"；首页 profile.php?id=61581899105351，发帖框 "What's on your mind, Ejje?"，登录正常。agent v15，全程稳定，无 curl 52/18 失联。
+- **通知：已读，无新增动作。** 均为 01:18 轮已知项时间自然推进：L'homme De Ma Situation 好友请求（1h，前为 8m）、Максим Конотоп 点赞 reel（1h，前为 2m）、"Your reel is published"（2h，前为 1h）、Lando Fer 点赞鼻子 reel（1h，前为 17m）；其余：Zacariascunjuca Zacarias 好友请求（13h）、Douglas Sikwela 好友请求（9h）、"Nice job. Your reel reached 100 plays"（19h）、Betilson Btv 好友请求（20h）。无新评论通知。
+- **好友请求：11 个待处理，与 01:18 轮完全一致，无新请求。**
+  1. **Douglas Sikwela**（9h，1 mutual friend）：**仍未筛查出 ID、未通过、未联系。** 好友请求页姓名→ID 映射本轮与 01:18 轮完全一致，两个未配对 ID 仍为 61596299730205（20:18 轮已排除：Lantho Flavio）与 100091842510440（20:18 轮已排除：Muhamad Siddique），均非 Douglas；按"不确定身份先记下来，不盲目通过"口径，仅记台账、不通过、不私信，下轮再试筛查。
+  2. 其余 10 个均已筛查过、无变化，仍不通过、不私信：L'homme De Ma Situation（61596249335230，01:18 轮已筛查）、Zacariascunjuca Zacarias（61596208506023，19:18 轮已筛查）、Betilson Btv（61596650032540，19:18 轮已筛查）、Manoelle Théodore（61594025081981，20:18 轮已筛查）、Justin Aganze（61595824721833，22:18 轮已筛查）、Aftab Khan（61574581744698，11-23 19:18 轮已筛查：锁主页）、Houssenia Sarotra（61575743102760，11-23 02:18 轮已筛查：锁主页）、Malhar Mallah（61596352605535，11-22 19:18 轮已筛查）、Sham Shad（61552997341143，2026-11-20 21:18 轮已筛查：锁主页）、Abolfazl Zohariy（61596415208833，11-22 19:18 轮已筛查）。
+- **私信：已读，共 19 个线程（与 01:18 轮一致），2 条未读，两次读数完全一致。** facebook.com/messages/ 正常打开（未跳 Business Suite、未显示未登录态）；未输 PIN，按可见内容判断。**无对方新消息：**
+  - **Lando Fer**（·1h，Active now）：snippet 仍为我方 00:18 轮法语消息 "You: Merci beaucoup ! C'est un numéro de quel pays ? ..."——**他尚未回区号/国家**，本轮仅在 1h 前点了本号鼻子 reel 的赞（01:18 轮已知）。按"一次只发一条、等对方回话再发下一条"口径，本轮不追发；如他回区号+国家即构成合格客资，立即报总管；如他只回国家不回区号，下轮再追问一次区号。
+  - **Paulino Nino**（·1d，仍为凌晨 2:14 的 2:28 视频 "Vamos conversar tá bonita"，02:18 轮已点开核实：纯私人搭讪方向，无提问、无手术项目、无医美意向信号；自 00:18 轮后无新增，本轮未回）。
+  - **BaBloo Angal**（·1d，仍为 00:31 的 👍/"Hello"/"Hi"，01:18 轮已见），三条均为纯问候，无提问、无手术项目、无医美意向信号、无未接来电，按既定做法**本轮未回**；如其后补发实质问题再评估。
+  - **其余 16 线程均无变化：** Vincent Lubis（置顶，snippet 仍为我方印尼语消息，无对方新回；合格客资 #4 已于 11-25 落袋，Junx-EP 已有记录，本轮不重复报）、মোঃ জাকিরুল ইসলাম（·6d，最后一条仍为 11-23 22:28 的 👍）、Mohsen Aziz（·1w，未接视频通话）、Максим Конотоп（·1w，"Привіт 👋"）、Muhamad Siddique（·1w，"Hi"）、Nayan 表情包 1w、সৌরভ 已拉黑 1w、Simson 1w（我方 wa.ginhao.me/nst 链接最后一条）、Sheikh "ok" 1w 明确拒绝、Mohammad Ksbeh 2w、Gihas/Abdelghani 2w（仅 E2EE 提示）、Jay L Jay 2w、Nonso Noni、Asif Asif 与 Franco Hernandez（均为 E2EE 提示）。
+- **两未读线程的 E2EE 加载卡住状态本轮未逐个点开复核**（列表 snippet 无变化、无新消息，故无需点开；上轮状态：Paulino 线程 02:18 轮已点开、内容完整可见；Muhamad 线程上次点开复核时卡住连续第 9 轮；BaBloo 线程通知页侧栏内容与 00:18 轮一致、"Loading messages" 仍为 true）。两条未读本身均仅为问候/搭讪、无提问、无医美意向信号，即使不回也不影响客资；下轮如有新消息再点开核实。
+- **发出消息：0 条。合格客资：0 条（新增；Lando 待补区号+国家）。**
+- **轮次结束已 close(67)，经 opened() 核验 closed: true**（opened_after 列表为空，total 0）。本轮未遇 429/226/344；agent v15 全程稳定，无 curl 52/18 失联。脚本产出 /tmp/dm_p67_round_20261130_0218.json，脚本在 ~/workspace/ixbrowser-driver/flows/dm_p67_round_20261130_0218.py。
+
+## 2026-11-30 03:18 轮次（私信盯守第 122 轮，按台账计）— 已完成，发 0 条，无新客资；无对方新消息；Lando 仍未回区号问题；Douglas Sikwela 的 ID 仍未取到
+
+- **身份核验：通过。** 轮首 /opened 为空，无 67（was_open: False，本轮自开）；open(67) 成功（debugging 127.0.0.1:43396）；check 返回 account_name "Ejje"；首页 profile.php?id=61581899105351，发帖框 "What's on your mind, Ejje?"，登录正常。agent v15，全程稳定，无 curl 52/18 失联。
+- **通知：已读，无新增动作。** 均为 02:18 轮已知项时间自然推进：L'homme De Ma Situation 好友请求（2h，前为 1h）、Максим Конотоп 点赞 reel（2h，前为 1h）、Lando Fer 点赞鼻子 reel（2h，前为 1h）、"Your reel is published"（3h，前为 2h）、Zacariascunjuca Zacarias 好友请求（14h）、Douglas Sikwela 好友请求（10h）、"Nice job. Your reel reached 100 plays"（20h）、Betilson Btv 好友请求（21h）。无新评论通知。
+- **好友请求：11 个待处理，与 02:18 轮完全一致，无新请求。**
+  1. **Douglas Sikwela**（10h，1 mutual friend）：**仍未筛查出 ID、未通过、未联系。** 好友请求页姓名→ID 映射本轮与 02:18 轮完全一致，两个未配对 ID 仍为 61596299730205（20:18 轮已排除：Lantho Flavio）与 100091842510440（20:18 轮已排除：Muhamad Siddique），均非 Douglas；按"不确定身份先记下来，不盲目通过"口径，仅记台账、不通过、不私信，下轮再试筛查。
+  2. 其余 10 个均已筛查过、无变化，仍不通过、不私信：L'homme De Ma Situation（61596249335230，01:18 轮已筛查）、Zacariascunjuca Zacarias（61596208506023，19:18 轮已筛查）、Betilson Btv（61596650032540，19:18 轮已筛查）、Manoelle Théodore（61594025081981，20:18 轮已筛查）、Justin Aganze（61595824721833，22:18 轮已筛查）、Aftab Khan（61574581744698，11-23 19:18 轮已筛查：锁主页）、Houssenia Sarotra（61575743102760，11-23 02:18 轮已筛查：锁主页）、Malhar Mallah（61596352605535，11-22 19:18 轮已筛查）、Sham Shad（61552997341143，2026-11-20 21:18 轮已筛查：锁主页）、Abolfazl Zohariy（61596415208833，11-22 19:18 轮已筛查）。
+- **私信：已读，共 19 个线程（与 02:18 轮一致），2 条未读，两次读数完全一致。** facebook.com/messages/ 正常打开（未跳 Business Suite、未显示未登录态）；未输 PIN，按可见内容判断。**无对方新消息：**
+  - **Lando Fer**（·2h，Active now）：snippet 仍为我方 00:18 轮法语消息 "You: Merci beaucoup ! C'est un numéro de quel pays ? ..."——**他尚未回区号/国家**，本轮仅在 2h 前点了本号鼻子 reel 的赞（02:18 轮已知）。按"一次只发一条、等对方回话再发下一条"口径，本轮不追发；如他回区号+国家即构成合格客资，立即报总管；如他只回国家不回区号，下轮再追问一次区号。
+  - **Paulino Nino**（·1d，仍为凌晨 2:14 的 2:28 视频 "Vamos conversar tá bonita"，02:18 轮已点开核实：纯私人搭讪方向，无提问、无手术项目、无医美意向信号；自 00:18 轮后无新增，本轮未回）。
+  - **BaBloo Angal**（·1d，仍为 00:31 的 👍/"Hello"/"Hi"，01:18 轮已见），三条均为纯问候，无提问、无手术项目、无医美意向信号、无未接来电，按既定做法**本轮未回**；如其后补发实质问题再评估。
+  - **其余 16 线程均无变化：** Vincent Lubis（置顶，snippet 仍为我方印尼语消息，无对方新回；合格客资 #4 已于 11-25 落袋，Junx-EP 已有记录，本轮不重复报）、মোঃ জাকিরুল ইসলাম（·6d，最后一条仍为 11-23 22:28 的 👍）、Mohsen Aziz（·1w，未接视频通话）、Максим Конотоп（·1w，"Привіт 👋"）、Muhamad Siddique（·1w，"Hi"）、Nayan 表情包 1w、সৌরভ 已拉黑 1w、Simson 1w（我方 wa.ginhao.me/nst 链接最后一条）、Sheikh "ok" 1w 明确拒绝、Mohammad Ksbeh 2w、Gihas/Abdelghani 2w（仅 E2EE 提示）、Jay L Jay 2w、Nonso Noni、Asif Asif 与 Franco Hernandez（均为 E2EE 提示）。
+- **两未读线程的 E2EE 加载卡住状态本轮未逐个点开复核**（列表 snippet 无变化、无新消息，故无需点开；上轮状态：Paulino 线程 02:18 轮已点开、内容完整可见；Muhamad 线程上次点开复核时卡住连续第 9 轮；BaBloo 线程通知页侧栏内容与 02:18 轮一致、"Loading messages" 仍为 true）。两条未读本身均仅为问候/搭讪、无提问、无医美意向信号，即使不回也不影响客资；下轮如有新消息再点开核实。
+- **发出消息：0 条。合格客资：0 条（新增；Lando 待补区号+国家）。**
+- **轮次结束已 close(67)，经 opened() 核验 closed: true**（opened_after 列表为空，total 0）。本轮未遇 429/226/344；agent v15 全程稳定，无 curl 52/18 失联。脚本产出 /tmp/dm_p67_round_20261130_0318.json，脚本在 ~/workspace/ixbrowser-driver/flows/dm_p67_round_20261130_0318.py。
+
+## 2026-11-30 04:18 轮次（私信盯守第 123 轮，按台账计）— 已完成，发 0 条，无新客资；无对方新消息；Lando 仍未回区号问题；新好友请求 Ramiro Jimenez 已筛查未通过；Douglas Sikwela 的 ID 仍未取到
+
+- **身份核验：通过。** 轮首 /opened 为空，无 67（was_open: False，本轮自开）；open(67) 成功（debugging 127.0.0.1:22145）；check 返回 account_name "Ejje"；首页 profile.php?id=61581899105351，发帖框 "What's on your mind, Ejje?"，登录正常。agent v15，全程稳定，无 curl 52/18 失联。
+- **通知：已读。新增 1 条好友请求通知（见下条筛查），其余无需私信动作：** Ramiro Jimenez sent you a friend request（12m，1 mutual friend）；Максим Конотоп likes your reel "Dr. Qin Hao on what makes a natural..."（3h，仅点赞）；"Your reel is published"（4h，新 reel 已发布，疑似并行发布轮次所发）；Lando Fer likes your reel "Don't get a nose job. Unless you've..."（3h，仅点赞）；其余为 03:18 轮已知项时间自然推进：L'homme De Ma Situation 好友请求（3h）、Zacariascunjuca Zacarias 好友请求（15h）、Douglas Sikwela 好友请求（11h）、"Nice job. Your reel reached 100 plays"（21h）、Betilson Btv 好友请求（22h）。无新评论通知。
+- **好友请求：12 个待处理（上轮 11 个，+1 个新请求）。**
+  1. **Ramiro Jimenez**（profile.php?id=61591634576681，12m，1 mutual friend）：**新请求，已筛查，未通过、未联系。** 主页核查：真人个人号，441 好友、1 共同好友，1983-07-11 出生；可见动态仅为更换封面照片，无简介、无所在地、无任何医美相关帖子、未与本号内容互动、无手术意向信号。按"真人个人号 + 有医美意向才联系"口径：**无意向信号，不通过、不私信**，仅记台账；如其后补发医美相关消息再评估。
+  2. **Douglas Sikwela**（11h，1 mutual friend）：**仍未筛查出 ID、未通过、未联系。** 好友请求页姓名→ID 映射本轮与 03:18 轮完全一致，两个未配对 ID 仍为 61596299730205（20:18 轮已排除：Lantho Flavio）与 100091842510440（20:18 轮已排除：Muhamad Siddique），均非 Douglas；按"不确定身份先记下来，不盲目通过"口径，仅记台账、不通过、不私信，下轮再试筛查。
+  3. 其余 10 个均已筛查过、无变化，仍不通过、不私信：L'homme De Ma Situation（61596249335230，01:18 轮已筛查）、Zacariascunjuca Zacarias（61596208506023，19:18 轮已筛查）、Betilson Btv（61596650032540，19:18 轮已筛查）、Manoelle Théodore（61594025081981，20:18 轮已筛查）、Justin Aganze（61595824721833，22:18 轮已筛查）、Aftab Khan（61574581744698，11-23 19:18 轮已筛查：锁主页）、Houssenia Sarotra（61575743102760，11-23 02:18 轮已筛查：锁主页）、Malhar Mallah（61596352605535，11-22 19:18 轮已筛查）、Sham Shad（61552997341143，2026-11-20 21:18 轮已筛查：锁主页）、Abolfazl Zohariy（61596415208833，11-22 19:18 轮已筛查）。
+- **私信：已读，共 19 个线程（与 03:18 轮一致），2 条未读，两次读数完全一致。** facebook.com/messages/ 正常打开（未跳 Business Suite、未显示未登录态）；未输 PIN，按可见内容判断。**无对方新消息：**
+  - **Lando Fer**（·3h，Active now）：snippet 仍为我方 00:18 轮法语消息 "You: Merci beaucoup ! C'est un numéro de quel pays ? ..."——**他尚未回区号/国家**，本轮仅在 3h 前点了本号鼻子 reel 的赞（03:18 轮已知）。按"一次只发一条、等对方回话再发下一条"口径，本轮不追发；如他回区号+国家即构成合格客资，立即报总管；如他只回国家不回区号，下轮再追问一次区号。
+  - **Paulino Nino**（·1d，仍为凌晨 2:14 的 2:28 视频 "Vamos conversar tá bonita"，02:18 轮已点开核实：纯私人搭讪方向，无提问、无手术项目、无医美意向信号；自 03:18 轮后无新增，本轮未回）。
+  - **BaBloo Angal**（·1d，仍为 00:31 的 👍/"Hello"/"Hi"，01:18 轮已见），三条均为纯问候，无提问、无手术项目、无医美意向信号、无未接来电，按既定做法**本轮未回**；如其后补发实质问题再评估。
+  - **其余 16 线程均无变化：** Vincent Lubis（置顶，snippet 仍为我方印尼语消息，无对方新回；合格客资 #4 已于 11-25 落袋，Junx-EP 已有记录，本轮不重复报）、মোঃ জাকিরুল ইসলাম（·6d，最后一条仍为 11-23 22:28 的 👍）、Mohsen Aziz（·1w，未接视频通话）、Максим Конотоп（·1w，"Привіт 👋"）、Muhamad Siddique（·1w，"Hi"）、Nayan 表情包 1w、সৌরভ 已拉黑 1w、Simson 1w（我方 wa.ginhao.me/nst 链接最后一条）、Sheikh "ok" 1w 明确拒绝、Mohammad Ksbeh 2w、Gihas/Abdelghani 2w（仅 E2EE 提示）、Jay L Jay 2w、Nonso Noni、Asif Asif 与 Franco Hernandez（均为 E2EE 提示）。
+- **两未读线程的 E2EE 加载卡住状态本轮未逐个点开复核**（列表 snippet 无变化、无新消息，故无需点开；上轮状态：Paulino 线程 02:18 轮已点开、内容完整可见；Muhamad 线程上次点开复核时卡住连续第 9 轮；BaBloo 线程通知页侧栏内容与 03:18 轮一致、"Loading messages" 仍为 true）。两条未读本身均仅为问候/搭讪、无提问、无医美意向信号，即使不回也不影响客资；下轮如有新消息再点开核实。
+- **发出消息：0 条。合格客资：0 条（新增；Lando 待补区号+国家）。**
+- **轮次结束已 close(67)，经 opened() 核验 closed: true**（主脚本 close 后 opened_after 列表为空，total 0；筛查脚本 close 后 opened_after 同样为空；本轮自开自关两次循环均已核验）。本轮未遇 429/226/344；agent v15 全程稳定，无 curl 52/18 失联。脚本产出 /tmp/dm_p67_round_20261130_0418.json、/tmp/dm_p67_round_20261130_0418_screen.json，脚本在 ~/workspace/ixbrowser-driver/flows/dm_p67_round_20261130_0418*.py。
+
+## 2026-11-30 05:18 轮次（私信盯守第 124 轮，按台账计）— 已完成，发 0 条，无新客资；无对方新消息；61587117074774 探针证实为 Sanchez Rivera、非 Douglas Sikwela
+
+- **身份核验：通过。** 轮首 /opened 为 [2]，无 67（was_open: False，本轮自开）；open(67) 成功（debugging 127.0.0.1:19876）；check 返回 account_name "Ejje"；首页 profile.php?id=61581899105351，发帖框 "What's on your mind, Ejje?"，登录正常。agent v15，全程稳定，无 curl 52/18 失联。
+- **通知：已读，无新增动作。** 均为 04:18 轮已知项时间自然推进：Ramiro Jimenez 好友请求（1h，前为 12m）、L'homme De Ma Situation 好友请求（4h，前为 3h）、Zacariascunjuca Zacarias 好友请求（16h，前为 15h）、Douglas Sikwela 好友请求（12h，前为 11h）、Максим Конотоп 点赞 reel（4h，前为 3h）、"Your reel is published"（5h，前为 4h）、Lando Fer 点赞鼻子 reel（4h，前为 3h）、"Nice job. Your reel reached 100 plays"（22h，前为 21h）、Betilson Btv 好友请求（23h，前为 22h）。无新评论通知、无新好友请求通知。
+- **好友请求：12 个待处理，与 04:18 轮完全一致，无新请求。**
+  1. **Douglas Sikwela**（12h，1 mutual friend）：**仍未筛查出 ID、未通过、未联系。** 本轮 friends_links 切片出现一个新的未配对 ID 61587117074774（位置在 Ramiro 与 L'homme 之间），疑似 Douglas，用探针脚本单独打开该主页核实：**该 ID 为 Sanchez Rivera（1995-07-18 出生，1.5K 好友、2 共同好友），不是 Douglas**。Douglas 的 ID 仍未取到；按"不确定身份先记下来，不盲目通过"口径，仅记台账、不通过、不私信，下轮再试筛查。
+  2. 其余 11 个均已筛查过、无变化，仍不通过、不私信：Ramiro Jimenez（61591634576681，04:18 轮已筛查）、L'homme De Ma Situation（61596249335230，01:18 轮已筛查）、Zacariascunjuca Zacarias（61596208506023，19:18 轮已筛查）、Betilson Btv（61596650032540，19:18 轮已筛查）、Manoelle Théodore（61594025081981，20:18 轮已筛查）、Justin Aganze（61595824721833，22:18 轮已筛查）、Aftab Khan（61574581744698，11-23 19:18 轮已筛查：锁主页）、Houssenia Sarotra（61575743102760，11-23 02:18 轮已筛查：锁主页）、Malhar Mallah（61596352605535，11-22 19:18 轮已筛查）、Sham Shad（61552997341143，2026-11-20 21:18 轮已筛查：锁主页）、Abolfazl Zohariy（61596415208833，11-22 19:18 轮已筛查）。
+- **私信：已读，共 19 个线程（与 04:18 轮一致），2 条未读，两次读数完全一致。** facebook.com/messages/ 正常打开（未跳 Business Suite、未显示未登录态）；未输 PIN，按可见内容判断。**无对方新消息：**
+  - **Lando Fer**（·4h，Active now）：snippet 仍为我方 00:18 轮法语消息 "You: Merci beaucoup ! C'est un numéro de quel pays ? ..."——**他尚未回区号/国家**，本轮仅在 4h 前点了本号鼻子 reel 的赞（04:18 轮已知）。按"一次只发一条、等对方回话再发下一条"口径，本轮不追发；如他回区号+国家即构成合格客资，立即报总管；如他只回国家不回区号，下轮再追问一次区号。
+  - **Paulino Nino**（·1d，仍为凌晨 2:14 的 2:28 视频 "Vamos conversar tá bonita"，02:18 轮已点开核实：纯私人搭讪方向，无提问、无手术项目、无医美意向信号；自 04:18 轮后无新增，本轮未回）。
+  - **BaBloo Angal**（·1d，仍为 00:31 的 👍/"Hello"/"Hi"，01:18 轮已见），三条均为纯问候，无提问、无手术项目、无医美意向信号、无未接来电，按既定做法**本轮未回**；如其后补发实质问题再评估。
+  - **其余 16 线程均无变化：** Vincent Lubis（置顶，snippet 仍为我方印尼语消息，无对方新回；合格客资 #4 已于 11-25 落袋，Junx-EP 已有记录，本轮不重复报）、মোঃ জাকিরুল ইসলাম（·6d，最后一条仍为 11-23 22:28 的 👍）、Mohsen Aziz（·1w，未接视频通话）、Максим Конотоп（·1w，"Привіт 👋"）、Muhamad Siddique（·1w，"Hi"）、Nayan 表情包 1w、সৌরভ 已拉黑 1w、Simson 1w（我方 wa.ginhao.me/nst 链接最后一条）、Sheikh "ok" 1w 明确拒绝、Mohammad Ksbeh 2w、Gihas/Abdelghani 2w（仅 E2EE 提示）、Jay L Jay 2w、Nonso Noni、Asif Asif 与 Franco Hernandez（均为 E2EE 提示）。
+- **两未读线程的 E2EE 加载卡住状态本轮未逐个点开复核**（列表 snippet 无变化、无新消息，故无需点开；上轮状态：Paulino 线程 02:18 轮已点开、内容完整可见；Muhamad 线程上次点开复核时卡住连续第 9 轮；BaBloo 线程通知页侧栏内容与 04:18 轮一致、"Loading messages" 仍为 true）。两条未读本身均仅为问候/搭讪、无提问、无医美意向信号，即使不回也不影响客资；下轮如有新消息再点开核实。
+- **发出消息：0 条。合格客资：0 条（新增；Lando 待补区号+国家）。**
+- **轮次结束已 close(67)，经 opened() 核验 closed: true**（主脚本 close 后 opened_after [2]，无 67；Douglas 探针脚本 close 后 opened_after 同样 [2]，无 67；本轮自开自关两次循环均已核验；2 号为 05:17:40 开的其他轮次并行操作，本轮未碰）。本轮未遇 429/226/344；agent v15 全程稳定，无 curl 52/18 失联。脚本产出 /tmp/dm_p67_round_20261130_0518.json、/tmp/dm_p67_round_20261130_0518_douglas.json，脚本在 ~/workspace/ixbrowser-driver/flows/dm_p67_round_20261130_0518*.py。
+
+## 2026-11-30 06:18（fb-dm-p67 跳过）
+- 本轮定时触发于 06:18，已超出夜里窗口（北京时间 18:30–次日 06:00），按任务要求直接结束：未开浏览器、未发任何内容、未碰账号、profile 未开。
+- 无新回复处理、无客资、无致命问题。
+## 2026-11-30 07:18（Ejje p67 私信盯守轮次）
+- 窗口外跳过：当前北京时间 07:18，已过夜里窗口 18:30–次日 06:00；按任务规定直接结束，未开浏览器、未发任何内容、未碰账号。
+
+## 2026-11-30 08:18 CST — 跳过（窗口外）
+- 本轮定时触发于 08:18，夜里窗口为 18:30–次日 06:00，窗口外直接结束。未开浏览器、未发任何内容、未碰账号。
+
+## 2026-11-30 09:18 CST — 跳过（窗口外）
+- 本轮定时触发于 09:18，夜里窗口为 18:30–次日 06:00，窗口外直接结束。未开浏览器、未发任何内容、未碰账号。
+
+## 2026-11-30 10:18 CST — 跳过（窗口外）
+- 本轮定时触发于 10:18，夜里窗口为 18:30–次日 06:00，窗口外直接结束。未开浏览器、未发任何内容、未碰账号。
+## 2026-11-30 11:18 CST — 跳过（窗口外）
+- 本轮定时触发于 11:18，夜里窗口为 18:30–次日 06:00，窗口外直接结束。未开浏览器、未发任何内容、未碰账号。
+
+## 2026-11-30 12:18 CST — 跳过（窗口外）
+- 本轮定时触发于 12:18，夜里窗口为 18:30–次日 06:00，窗口外直接结束。未开浏览器、未发任何内容、未碰账号。
+- 2026-11-30 13:18 CST fb-dm-p67（Ejje，profile 67）轮次：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。

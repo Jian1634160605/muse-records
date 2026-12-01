@@ -3,7 +3,7 @@ display_name: "Bablu Anshari"
 first_name: "Bablu"
 last_name: "Anshari"
 summary: "Victoria friend added 2026-11-25; screened, no medical intent, closed with no first DM sent; thread opened 2026-11-28 with no readable content; keep or delete awaits decision."
-rank: "303"
+rank: 303
 updated: "2026-11-28"
 ---
 

@@ -3,7 +3,7 @@ display_name: "An Cheng"
 first_name: "An"
 last_name: "Cheng"
 summary: "User's own new FB account, meant to replace Victoria; set aside 2026-11-27 while Victoria stays in use for the day; Meta centre move confirmed 2026-11-26."
-rank: "309"
+rank: 309
 updated: "2026-11-27"
 ---
 

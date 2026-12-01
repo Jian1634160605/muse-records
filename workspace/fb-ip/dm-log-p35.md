@@ -1528,3 +1528,125 @@
 - 异常：无。无 429/226/344；登录正常，非致命问题。
 - 动作：无发出消息。轮次结束已关 profile 35（close 返回 ok:true，closed:true；opened 复核 total 3：32、65、108，均属其他轮次，未动，35 已不在打开列表）。
 - 脚本：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261129-2054.py；原始输出：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261129-2054.json。
+
+## 2026-11-29 21:54–21:57 轮次（恢复后第二十七轮成功：agent 全程稳定）
+
+- 窗口内（18:30–次日 06:00），定时触发 21:54，实际执行 21:54–21:57。ixBrowser agent 健康，全部调用一次成功（open 首试撞 Local API 超时 code 1016，重试后成功，非账号问题）。
+- 身份核验通过：轮次开始时 opened 列表 total 3（32、65、108），profile 35 未开（was_open=false，本轮自行 open，调试端口 127.0.0.1:6958）；`check()` 首页含 composer 署名 “Bertie Harmony，分享你的新鲜事吧！”；identity eval 读到 2 条 profile.php?id=61591041951030 链接（“Bertie Harmony的时间线”），与个人号 id 一致。
+- 通知：已读到，与 20:54 轮完全一致、无新增：今天未读“你有新的推荐好友：Stephen Brownlee”（3 小时，仅推荐好友，非好友请求、不联系）；其余为已知项：4 天前“我们发现一个来自陌生设备或位置的新登录。请检查登录情况。”（未读）、4 天前“有人尝试登录，但我们已阻止。”（未读）——两条均为 agent 失联期间（约 11-25）的安全提示，登录尝试已被 Meta 阻止，本轮登录态正常、身份核验通过，暂无已证实的盗号/登录失效，仍记为观察项；6 天前快拍自动保存提示、Dr. Qin Hao Eye Rejuvenation 回复了 Bertie 的 Reels 评论（6 天）。无私信类、评论类新通知。
+- 好友请求：读到，仍是 2 个旧请求——Shaun Smith（22 周，1 位共同好友）、Iain Andrews（23 周），无新增。未盲目通过，未联系，仍待定。
+- 私信：facebook.com/messages 正常加载，线程列表仅 1 条：Yolande Engels de Lange，snippet 为我方消息（“你: Hi Yolande, it's Bertie — I saw your reply in the Blepharoplasty group … Did your surgeon tell you how sleepy their sedation usually makes people?”），2 周前，无未读、无新回复，无需回复。收件箱仍提示“输入 PIN 码来还原聊天 / 部分消息丢失了”——历史未完全还原，Yolande 的 B-19 跟进仍待核对历史后再定，本轮不盲发。
+- messenger.com：显示 “Continue as Bertie Harmony”（已登录态）。
+- 异常：open 首试 Local API 超时（code 1016），重试一次即成功。无 429/226/344；登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 35（close 返回 ok:true，closed:true；opened 复核 total 3：32、65、108，均属其他轮次，未动，35 已不在打开列表）。
+- 脚本：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261129-2154.py；原始输出：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261129-2154.json。
+
+## 2026-11-29 22:54–22:57 轮次
+
+- 窗口内（18:30–次日 06:00），定时触发 22:54，实际执行 22:55–22:57。ixBrowser agent 健康（health ok，v15），全部调用一次成功、无 curl 52/18 抖动。
+- 身份核验通过：轮次开始时 opened 列表 total 4（32、44、65、108），profile 35 未开（was_open=false，本轮自行 open，调试端口 127.0.0.1:30720）；`check()` 首页含 composer 署名 “Bertie Harmony，分享你的新鲜事吧！”及 Bertie 本人 2026-11-17 帖子；identity eval 读到 4 条 profile.php?id=61591041951030 链接（“Bertie Harmony”“Bertie Harmony的时间线”），与个人号 id 一致。
+- 通知：已读到。新增 1 条：今天 4 小时前“你有新的推荐好友：Stephen Brownlee”（仅推荐好友，非好友请求、不联系）；其余为已知项：4 天前“我们发现一个来自陌生设备或位置的新登录。请检查登录情况。”（未读）、4 天前“有人尝试登录，但我们已阻止。”（未读）——两条均为 agent 失联期间（约 11-25）的安全提示，登录尝试已被 Meta 阻止，本轮登录态正常、身份核验通过，暂无已证实的盗号/登录失效，仍记为观察项；6 天前快拍自动保存提示、Dr. Qin Hao Eye Rejuvenation 回复了 Bertie 的 Reels 评论（6 天）。无私信类、评论类新通知。
+- 好友请求：读到，仍是 2 个旧请求——Shaun Smith（22 周，1 位共同好友）、Iain Andrews（23 周），无新增。未盲目通过，未联系，仍待定。
+- 私信：facebook.com/messages 正常加载，线程列表仅 1 条：Yolande Engels de Lange，snippet 为我方消息（“你: Hi Yolande, it's Bertie — I saw your reply in the Blepharoplasty group … Did your surgeon tell you how sleepy their sedation usually makes people?”），2 周前，无未读、无新回复，无需回复。收件箱仍提示“输入 PIN 码来还原聊天 / 部分消息丢失了”——历史未完全还原，Yolande 的 B-19 跟进仍待核对历史后再定，本轮不盲发。
+- messenger.com：显示 “Continue as Bertie Harmony”（已登录态）。
+- 异常：无。无 429/226/344；登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 35（close 返回 ok:true，closed:true；close 后立即查 opened 仍显示 35 在列，约 1 分钟后复核 opened total 4（32、44、65、108），35 已不在打开列表，确认关闭；其余打开的 profile 均属其他轮次，未动）。
+- 脚本：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261129-2254.py；原始输出：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261129-2254.json。
+
+## 2026-11-29 23:54–23:57 轮次
+
+- 窗口内（18:30–次日 06:00），定时触发 23:54，实际执行 23:55–23:57。ixBrowser agent 健康（v15），全部调用一次成功、无 curl 52/18 抖动。
+- 身份核验通过：轮次开始时 opened 列表 total 4（32、44、65、108），profile 35 未开（was_open=false，本轮自行 open，调试端口 127.0.0.1:18188）；`check()` 首页含 composer 署名 “Bertie Harmony，分享你的新鲜事吧！”及 Bertie 本人 2026-11-17 帖子；identity eval 读到 4 条 profile.php?id=61591041951030 链接（“Bertie Harmony”“Bertie Harmony的时间线”），与个人号 id 一致。
+- 通知：已读到，与 22:54 轮完全一致、无新增：今天未读“你有新的推荐好友：Stephen Brownlee”（5 小时，仅推荐好友，非好友请求、不联系）；其余为已知项：4 天前“我们发现一个来自陌生设备或位置的新登录。请检查登录情况。”（未读）、4 天前“有人尝试登录，但我们已阻止。”（未读）——两条均为 agent 失联期间（约 11-25）的安全提示，登录尝试已被 Meta 阻止，本轮登录态正常、身份核验通过，暂无已证实的盗号/登录失效，仍记为观察项；6 天前快拍自动保存提示、Dr. Qin Hao Eye Rejuvenation 回复了 Bertie 的 Reels 评论（1 周）。无私信类、评论类新通知。
+- 好友请求：读到，仍是 2 个旧请求——Shaun Smith（22 周，1 位共同好友）、Iain Andrews（23 周），无新增。未盲目通过，未联系，仍待定。
+- 私信：facebook.com/messages 正常加载，线程列表仅 1 条：Yolande Engels de Lange，snippet 为我方消息（“你: Hi Yolande, it's Bertie — I saw your reply in the Blepharoplasty group … Did your surgeon tell you how sleepy their sedation usually makes people?”），2 周前，无未读、无新回复，无需回复。收件箱仍提示“输入 PIN 码来还原聊天 / 部分消息丢失了”——历史未完全还原，Yolande 的 B-19 跟进仍待核对历史后再定，本轮不盲发。
+- messenger.com：显示 “Continue as Bertie Harmony”（已登录态）。
+- 异常：无。无 429/226/344；登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 35（close 返回 ok:true，closed:true；opened 复核 total 4：32、44、65、108，均属其他轮次，未动，35 已不在打开列表）。
+- 脚本：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261129-2354.py；原始输出：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261129-2354.json。
+
+## 2026-11-30 00:54–00:57 轮次
+
+- 窗口内（18:30–次日 06:00），定时触发 00:54，实际执行 00:54–00:57。ixBrowser agent 健康，全部调用一次成功、无 curl 52/18 抖动。
+- 身份核验通过：轮次开始时 opened 列表 total 7（2、32、44、65、67、103、108），profile 35 未开（was_open=false，本轮自行 open，调试端口 127.0.0.1:54375）；`check()` 首页含 composer 署名 “Bertie Harmony，分享你的新鲜事吧！”及 Bertie 本人 2026-11-17 帖子；identity eval 读到 4 条 profile.php?id=61591041951030 链接（“Bertie Harmony”“Bertie Harmony的时间线”），与个人号 id 一致。
+- 通知：已读到，与 2026-11-29 23:54 轮完全一致、无新增：今天未读“你有新的推荐好友：Stephen Brownlee”（6 小时，仅推荐好友，非好友请求、不联系）；其余为已知项：4 天前“我们发现一个来自陌生设备或位置的新登录。请检查登录情况。”（未读）、4 天前“有人尝试登录，但我们已阻止。”（未读）——两条均为 agent 失联期间（约 11-25）的安全提示，登录尝试已被 Meta 阻止，本轮登录态正常、身份核验通过，暂无已证实的盗号/登录失效，仍记为观察项；6 天前快拍自动保存提示、Dr. Qin Hao Eye Rejuvenation 回复了 Bertie 的 Reels 评论（1 周）。无私信类、评论类新通知。
+- 好友请求：读到，仍是 2 个旧请求——Shaun Smith（22 周，1 位共同好友）、Iain Andrews（23 周），无新增。未盲目通过，未联系，仍待定。
+- 私信：facebook.com/messages 正常加载，线程列表仅 1 条：Yolande Engels de Lange，snippet 为我方消息（“你: Hi Yolande, it's Bertie — I saw your reply in the Blepharoplasty group … Did your surgeon tell you how sleepy their sedation usually makes people?”），2 周前，无未读、无新回复，无需回复。收件箱仍提示“输入 PIN 码来还原聊天 / 部分消息丢失了”——历史未完全还原，Yolande 的 B-19 跟进仍待核对历史后再定，本轮不盲发。
+- messenger.com：显示 “Continue as Bertie Harmony”（已登录态）。
+- 异常：无。无 429/226/344；登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 35（close 返回 ok:true，closed:true；opened 复核仅剩 profile 2（00:53:57 打开，属其自有轮次，未动）；轮次开始时同开的 32、44、65、67、103、108 在本轮约 3 分钟执行期间由各自轮次自行关闭，本轮未动；单独复核 is_open(35)=false，确认 35 已关闭）。
+- 脚本：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261130-0054.py；原始输出：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261130-0054.json。
+
+## 2026-11-30 01:54–01:57 轮次
+
+- 窗口内（18:30–次日 06:00），定时触发 01:54，实际执行 01:55–01:57。ixBrowser agent 健康，全部调用一次成功、无 curl 52/18 抖动。
+- 身份核验通过：轮次开始时 opened 列表 total 0，profile 35 未开（was_open=false，本轮自行 open，调试端口 127.0.0.1:4708）；`check()` 首页含 composer 署名 “Bertie Harmony，分享你的新鲜事吧！”及 Bertie 本人 2026-11-18 帖子；identity eval 读到 4 条 profile.php?id=61591041951030 链接（“Bertie Harmony”“Bertie Harmony的时间线”），与个人号 id 一致。
+- 通知：已读到，与 2026-11-30 00:54 轮完全一致、无新增：今天未读“你有新的推荐好友：Stephen Brownlee”（7 小时，仅推荐好友，非好友请求、不联系）；其余为已知项：4 天前“我们发现一个来自陌生设备或位置的新登录。请检查登录情况。”（未读）、4 天前“有人尝试登录，但我们已阻止。”（未读）——两条均为 agent 失联期间（约 11-25）的安全提示，登录尝试已被 Meta 阻止，本轮登录态正常、身份核验通过，暂无已证实的盗号/登录失效，仍记为观察项；6 天前快拍自动保存提示、Dr. Qin Hao Eye Rejuvenation 回复了 Bertie 的 Reels 评论（1 周）。无私信类、评论类新通知。
+- 好友请求：读到，仍是 2 个旧请求——Shaun Smith（22 周，1 位共同好友）、Iain Andrews（23 周），无新增。未盲目通过，未联系，仍待定。
+- 私信：facebook.com/messages 正常加载，线程列表仅 1 条：Yolande Engels de Lange，snippet 为我方消息（“你: Hi Yolande, it's Bertie — I saw your reply in the Blepharoplasty group … Did your surgeon tell you how sleepy their sedation usually makes people?”），2 周前，无未读、无新回复，无需回复。收件箱仍提示“输入 PIN 码来还原聊天 / 部分消息丢失了”——历史未完全还原，Yolande 的 B-19 跟进仍待核对历史后再定，本轮不盲发。
+- messenger.com：显示 “Continue as Bertie Harmony”（已登录态）。
+- 异常：无。无 429/226/344；登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 35（close 返回 ok:true，closed:true；opened 复核 total 0）。
+- 脚本：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261130-0154.py；原始输出：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261130-0154.json。
+
+## 2026-11-30 02:54–02:57 轮次
+
+- 窗口内（18:30–次日 06:00），定时触发 02:54，实际执行 02:54–02:57。ixBrowser agent 健康，全部调用一次成功、无 curl 52/18 抖动。
+- 身份核验通过：轮次开始时 opened 列表 total 0，profile 35 未开（was_open=false，本轮自行 open，调试端口 127.0.0.1:57203）；`check()` 首页含 composer 署名 “Bertie Harmony，分享你的新鲜事吧！”及 Bertie 本人 2026-11-17 帖子；identity eval 读到 4 条 profile.php?id=61591041951030 链接（“Bertie Harmony”“Bertie Harmony的时间线”），与个人号 id 一致。
+- 通知：已读到，与 2026-11-30 01:54 轮完全一致、无新增：今天未读“你有新的推荐好友：Stephen Brownlee”（8 小时，仅推荐好友，非好友请求、不联系）；其余为已知项：4 天前“我们发现一个来自陌生设备或位置的新登录。请检查登录情况。”（未读）、4 天前“有人尝试登录，但我们已阻止。”（未读）——两条均为 agent 失联期间（约 11-25）的安全提示，登录尝试已被 Meta 阻止，本轮登录态正常、身份核验通过，暂无已证实的盗号/登录失效，仍记为观察项；6 天前快拍自动保存提示、Dr. Qin Hao Eye Rejuvenation 回复了 Bertie 的 Reels 评论（1 周）。无私信类、评论类新通知。
+- 好友请求：读到，仍是 2 个旧请求——Shaun Smith（22 周，1 位共同好友）、Iain Andrews（23 周），无新增。未盲目通过，未联系，仍待定。
+- 私信：facebook.com/messages 正常加载，线程列表仅 1 条：Yolande Engels de Lange，snippet 为我方消息（“你: Hi Yolande, it's Bertie — I saw your reply in the Blepharoplasty group … Did your surgeon tell you how sleepy their sedation usually makes people?”），2 周前，无未读、无新回复，无需回复。收件箱仍提示“输入 PIN 码来还原聊天 / 部分消息丢失了”——历史未完全还原，Yolande 的 B-19 跟进仍待核对历史后再定，本轮不盲发。
+- messenger.com：显示 “Continue as Bertie Harmony”（已登录态）。
+- 异常：无。无 429/226/344；登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 35（close 返回 ok:true，closed:true；opened 复核 total 0）。
+- 脚本：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261130-0254.py；原始输出：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261130-0254.json。
+
+## 2026-11-30 03:54–03:57 轮次
+
+- 窗口内（18:30–次日 06:00），定时触发 03:54，实际执行 03:54–03:57。ixBrowser agent 健康，全部调用一次成功、无 curl 52/18 抖动。
+- 身份核验通过：轮次开始时 opened 列表 total 0，profile 35 未开（was_open=false，本轮自行 open，调试端口 127.0.0.1:38089）；`check()` 首页含 composer 署名 “Bertie Harmony，分享你的新鲜事吧！”及 Bertie 本人 2026-11-21 帖子；identity eval 读到 2 条 profile.php?id=61591041951030 链接（“Bertie Harmony的时间线”），与个人号 id 一致。
+- 通知：已读到，与 2026-11-30 02:54 轮完全一致、无新增：今天未读“你有新的推荐好友：Stephen Brownlee”（9 小时，仅推荐好友，非好友请求、不联系）；其余为已知项：4 天前“我们发现一个来自陌生设备或位置的新登录。请检查登录情况。”（未读）、4 天前“有人尝试登录，但我们已阻止。”（未读）——两条均为 agent 失联期间（约 11-25）的安全提示，登录尝试已被 Meta 阻止，本轮登录态正常、身份核验通过，暂无已证实的盗号/登录失效，仍记为观察项；6 天前快拍自动保存提示、Dr. Qin Hao Eye Rejuvenation 回复了 Bertie 的 Reels 评论（1 周）。无私信类、评论类新通知。
+- 好友请求：读到，仍是 2 个旧请求——Shaun Smith（22 周，1 位共同好友）、Iain Andrews（23 周），无新增。未盲目通过，未联系，仍待定。
+- 私信：facebook.com/messages 正常加载，线程列表仅 1 条：Yolande Engels de Lange，snippet 为我方消息（“你: Hi Yolande, it's Bertie — I saw your reply in the Blepharoplasty group … Did your surgeon tell you how sleepy their sedation usually makes people?”），2 周前，无未读、无新回复，无需回复。收件箱仍提示“输入 PIN 码来还原聊天 / 部分消息丢失了”——历史未完全还原，Yolande 的 B-19 跟进仍待核对历史后再定，本轮不盲发。
+- messenger.com：显示 “Continue as Bertie Harmony”（已登录态）。
+- 异常：无。无 429/226/344；登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 35（close 返回 ok:true，closed:true；opened 复核 total 0）。
+- 脚本：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261130-0354.py；原始输出：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261130-0354.json。
+
+## 2026-11-30 04:54–04:57 轮次
+
+- 窗口内（18:30–次日 06:00），定时触发 04:54，实际执行 04:54–04:57。ixBrowser agent 健康，全部调用一次成功、无 curl 52/18 抖动。
+- 身份核验通过：轮次开始时 opened 列表 total 0，profile 35 未开（was_open=false，本轮自行 open，调试端口 127.0.0.1:50229）；`check()` 首页含 composer 署名 “Bertie Harmony，分享你的新鲜事吧！”及 Bertie 本人 2026-11-18 帖子；identity eval 读到 4 条 profile.php?id=61591041951030 链接（“Bertie Harmony”“Bertie Harmony的时间线”），与个人号 id 一致。
+- 通知：已读到（两遍一致），与 2026-11-30 03:54 轮完全一致、无新增：今天未读“你有新的推荐好友：Stephen Brownlee”（10 小时，仅推荐好友，非好友请求、不联系）；其余为已知项：4 天前“我们发现一个来自陌生设备或位置的新登录。请检查登录情况。”（未读）、4 天前“有人尝试登录，但我们已阻止。”（未读）——两条均为 agent 失联期间（约 11-25）的安全提示，登录尝试已被 Meta 阻止，本轮登录态正常、身份核验通过，暂无已证实的盗号/登录失效，仍记为观察项；6 天前快拍自动保存提示、Dr. Qin Hao Eye Rejuvenation 回复了 Bertie 的 Reels 评论（1 周）。无私信类、评论类新通知。
+- 好友请求：读到，仍是 2 个旧请求——Shaun Smith（22 周，1 位共同好友）、Iain Andrews（23 周），无新增。未盲目通过，未联系，仍待定。
+- 私信：facebook.com/messages 正常加载，线程列表仅 1 条：Yolande Engels de Lange，snippet 为我方消息（“你: Hi Yolande, it's Bertie — I saw your reply in the Blepharoplasty group … Did your surgeon tell you how sleepy their sedation usually makes people?”），2 周前，无未读、无新回复（两遍复核结果一致），无需回复。收件箱仍提示“输入 PIN 码来还原聊天 / 部分消息丢失了”——历史未完全还原，Yolande 的 B-19 跟进仍待核对历史后再定，本轮不盲发。
+- messenger.com：显示 “Continue as Bertie Harmony”（已登录态）。
+- 异常：无。无 429/226/344；登录正常，非致命问题。收尾小异常：close 返回 ok:true、closed:true 后立即查 opened 仍显示 35 在列（与 2026-11-20 22:54 轮、11-29 19:54 轮相同的 agent 列表滞后）；约 1 分钟后单独复核 opened total 0，is_open(35)=false，确认 35 已关闭。
+- 动作：无发出消息。轮次结束已关 profile 35。
+- 脚本：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261130-0454.py；原始输出：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261130-0454.json。
+
+## 2026-11-30 05:54–05:57 轮次
+
+- 窗口内（18:30–次日 06:00），定时触发 05:54，实际执行 05:54–05:57。ixBrowser agent 健康，全部调用一次成功、无 curl 52/18 抖动。
+- 身份核验通过：轮次开始时 opened 列表 total 0，profile 35 未开（was_open=false，本轮自行 open，调试端口 127.0.0.1:41869）；`check()` 首页含 composer 署名 “Bertie Harmony，分享你的新鲜事吧！”；identity eval 读到 2 条 profile.php?id=61591041951030 链接（“Bertie Harmony的时间线”），与个人号 id 一致。
+- 通知：已读到（两遍一致），与 2026-11-30 04:54 轮完全一致、无新增：今天未读“你有新的推荐好友：Stephen Brownlee”（11 小时，仅推荐好友，非好友请求、不联系）；其余为已知项：4 天前“我们发现一个来自陌生设备或位置的新登录。请检查登录情况。”（未读）、4 天前“有人尝试登录，但我们已阻止。”（未读）——两条均为 agent 失联期间（约 11-25）的安全提示，登录尝试已被 Meta 阻止，本轮登录态正常、身份核验通过，暂无已证实的盗号/登录失效，仍记为观察项；6 天前快拍自动保存提示、Dr. Qin Hao Eye Rejuvenation 回复了 Bertie 的 Reels 评论（1 周）。无私信类、评论类新通知。
+- 好友请求：读到，仍是 2 个旧请求——Shaun Smith（22 周，1 位共同好友）、Iain Andrews（23 周），无新增。未盲目通过，未联系，仍待定。
+- 私信：facebook.com/messages 正常加载，线程列表仅 1 条：Yolande Engels de Lange，snippet 为我方消息（“你: Hi Yolande, it's Bertie — I saw your reply in the Blepharoplasty group … Did your surgeon tell you how sleepy their sedation usually makes people?”），2 周前，无未读、无新回复（两遍复核结果一致），无需回复。收件箱仍提示“输入 PIN 码来还原聊天 / 部分消息丢失了”——历史未完全还原，Yolande 的 B-19 跟进仍待核对历史后再定，本轮不盲发。
+- messenger.com：显示 “Continue as Bertie Harmony”（已登录态）。
+- 异常：无。无 429/226/344；登录正常，非致命问题。
+- 动作：无发出消息。轮次结束已关 profile 35（close 返回 ok:true，closed:true；opened 复核 total 0）。
+- 脚本：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261130-0554.py；原始输出：~/workspace/goals/fb-agent/hidden_files/dm-p35-20261130-0554.json。
+
+## 2026-11-30 06:54 CST fb-dm-p35（Bertie，profile 35）窗口外跳过
+- 北京时间 06:54 已过夜里窗口（18:30–次日 06:00），本轮直接结束，未开浏览器、未发内容、未碰账号。
+- 2026-11-30 07:54 CST fb-dm-p35 跳过：窗口外（夜里窗口 18:30–次日 06:00），未开浏览器、未发内容、未碰账号。
+- 2026-11-30 08:54 fb-dm-p35（Bertie Harmony，profile 35）窗口外跳过：夜里窗口 18:30–次日 06:00，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-30 09:54 fb-dm-p35（Bertie Harmony，profile 35）窗口外跳过：夜里窗口 18:30–次日 06:00，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-30 10:54 fb-dm-p35（Bertie Harmony，profile 35）窗口外跳过：夜里窗口 18:30–次日 06:00，未开浏览器、未发任何内容、未碰账号。
+
+## 2026-11-30 11:54 CST — 跳过
+窗口外（夜里窗口 18:30–次日 06:00），本轮直接结束，未开浏览器、未发任何内容、未碰账号。
+
+## 2026-11-30 12:54 CST — 跳过
+窗口外（夜里窗口 18:30–次日 06:00），本轮直接结束，未开浏览器、未发任何内容、未碰账号。
+## 2026-11-30 13:54 CST — 跳过：当前在夜里窗口（18:30–次日 06:00）之外，本轮直接结束，未开浏览器、未发任何内容、未碰账号。

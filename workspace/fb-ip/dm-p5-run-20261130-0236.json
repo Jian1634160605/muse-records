@@ -1,0 +1,44 @@
+{
+ "resumed": true,
+ "note": "first script died at service restart after open(5) succeeded 02:36:53; profile 5 was opened by this run, so this resume closes it at end",
+ "health": {
+  "ok": true,
+  "agent": "ixbrowser-agent",
+  "version": 15
+ },
+ "opened_before": {
+  "ok": true,
+  "opened": [
+   {
+    "profile_id": 5,
+    "debugging_address": "127.0.0.1:48305",
+    "pid": 40584,
+    "open_time": "2026-11-30 02:36:53"
+   }
+  ],
+  "total": 1
+ },
+ "was_open": true,
+ "identity": "{\"url\":\"https://www.facebook.com/\",\"title\":\"Facebook\",\"text\":\" \\n家\\n创建帖子\\nWhat's on your mind, Dr. Qin Hao Eye Rejuvenation?\\n创作故事\\n分享照片或视频，或者写点什么。\\n帖子\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\n旅行是我的宿命\\n \\n·\\n跟随\\ne ͏\\nd ͏\\no ͏\\nt ͏\\ns ͏\\nn ͏\\nr ͏\\np ͏\\nS ͏\\no ͏\\n3 ͏\\n0 ͏\\n4 ͏\\n一个͏\\nl ͏\\nm ͏\\n7 ͏\\n5 ͏\\n1 ͏\\n1 ͏\\nt ͏\\n2 ͏\\ng ͏\\nh ͏\\nh ͏\\n5 ͏\\n0 ͏\\n5 ͏\\nm ͏\\n你​\\n1 ͏\\nf ͏\\n1 ͏\\n1 ͏\\n一个͏\\nc ͏\\n2 ͏\\n4 ͏\\nl ͏\\n1 ͏\\n8 ͏\\n1 ͏\\n2 ͏\\nt ͏\\n一个͏\\nl ͏\\n4 ͏\\n1 ͏\\nh ͏\\nm ͏\\nt ͏\\nf ͏\\n0 ͏\\n9 ͏\\nh ͏\\n我​\\n5 ͏\\n3 ͏\\n9 ͏\\nh ͏\\n \\n·\\n加拿大艾伯塔省\\n2.4K\\n144\\n127\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\nFacebook\\n赞助\\n蒸汽时代已来临\\nnori.co\\n一款精致的经典腕表\\nmarchharewatches.com\",\"profileLinks\":[\"https://www.facebook.com/profile.php?id=61595765429611\",\"https://www.facebook.com/profile.php?id=61595765429611\",\"https://www.facebook.com/profile.php?id=100064824393173&__cft__[0]=AZh9rM0dVlpWzqtZX0ZLy8hwKcI0wdnCsUaLDHMfD3x0s6F06avKsMiJmO2T8rD6wGYhhqW8RJtzOPWZSyCPDiQ1M0jT90mqDZeQ6Mg6cygiLEBFaehyB9bh_l9LOlbz8vLp_p5p3V0YQBmnKcmWsOz3g7W_Ebby7kftsg9QHXdWEv7fO3kEYQQ2xkSCn1yd&__tn__=-UC%2CP-R\"]}",
+ "check": {
+  "ok": true,
+  "profile_id": 5,
+  "title": "Facebook",
+  "url": "https://www.facebook.com/",
+  "account_name": "Dr. Qin Hao Eye Rejuvenation",
+  "name_source": "composer",
+  "page_text_sample": null,
+  "screenshot": "shots/profile_5.png",
+  "debugging_address": "127.0.0.1:48305"
+ },
+ "notifications": "{\"url\":\"https://www.facebook.com/notifications\",\"title\":\"通知 | Facebook\",\"text\":\" \\n通知\\nAll\\nUnread\\nToday\\nUnread\\nYour reel is ready to view. Share with your followers.\\n4h\\nUnread\\nYour reel is ready to view. Share with your followers.\\n2h\\nEarlier\\nUnread\\nYour stories will now auto-save to your archive. Change at any time in settings.\\n11h\\nUnread\\nYour reel hit 400 plays! Make another to keep up the momentum.\\n1d\\nUnread\\nYour reel hit 300 plays! Make another to keep up the momentum.\\n1w\\nSee previous notifications\"}",
+ "friend_requests": "{\"url\":\"https://www.facebook.com/friends/requests\",\"title\":\"Facebook\",\"text\":\" \\n目前暂无此内容\\n发生这种情况通常是因为所有者只与一小部分人分享了它，或者更改了谁可以查看它，或者它已被删除。\\nGo to Feed\\n回去\\n访问帮助中心\"}",
+ "messages": "{\"url\":\"https://business.facebook.com/latest/inbox/all?bpn_id=2188735608379415&asset_id=1390637890803002&nav_ref=manage_page_ap_plus_default\",\"title\":\"Meta Business Suite\",\"text\":\"Inbox\\nRespond to messages, set up automations and more.\\nCreate messaging ad\\nAutomations\\n​\\nMessaging insights\\n​\\nAvailability status\\n​\\nAvailable\\nMessage settings\\n​\\nAll messages\\nMessenger\\nInstagram\\nWhatsApp\\nNew\\nNew\\nFacebook comments\\nInstagram comments\\nSearch\\n​\\nManage\\nUnread\\nPriority\\nAd replies\\nFollow up\\n​\\nConnect to Instagram\\nOpen\\n​\\nConnect an Instagram profile to manage comments and direct messages in Inbox. When you connect an Instagram profile, other people who manage the Page may be able to post and take other actions on the connected Instagram profile. Learn more\\nNot now\\nConnect\\nMeta Business Suite\\nLinks\\nHome\\nHome\\nNotifications\\nNotifications\\nAds Manager\\nAds Manager\\nInbox\\nInbox\\nContent\\nContent\\nLinks\\nLeads Centre\\nLeads Centre\\nPlanner\\nPlanner\\nAds\\nAds\\nBilling & payments\\nBilling & payments\\nAudiences\\nAudiences\\nEvents Manager\\nEvents Manager\\nAll tools\\nAll tools\\nSearch\\nSearch\\nLinks\\nSettings\\nSettings\\nHelp\\nHelp\"}",
+ "messages_2": "{\"url\":\"https://business.facebook.com/latest/inbox/all?bpn_id=2188735608379415&asset_id=1390637890803002&nav_ref=manage_page_ap_plus_default\",\"title\":\"Meta Business Suite\",\"text\":\"Inbox\\nRespond to messages, set up automations and more.\\nCreate messaging ad\\nAutomations\\n​\\nMessaging insights\\n​\\nAvailability status\\n​\\nAvailable\\nMessage settings\\n​\\nAll messages\\nMessenger\\nInstagram\\nWhatsApp\\nNew\\nNew\\nFacebook comments\\nInstagram comments\\nSearch\\n​\\nManage\\nUnread\\nPriority\\nAd replies\\nFollow up\\n​\\nConnect to Instagram\\nOpen\\n​\\nConnect an Instagram profile to manage comments and direct messages in Inbox. When you connect an Instagram profile, other people who manage the Page may be able to post and take other actions on the connected Instagram profile. Learn more\\nNot now\\nConnect\\nMeta Business Suite\\nLinks\\nHome\\nHome\\nNotifications\\nNotifications\\nAds Manager\\nAds Manager\\nInbox\\nInbox\\nContent\\nContent\\nLinks\\nLeads Centre\\nLeads Centre\\nPlanner\\nPlanner\\nAds\\nAds\\nBilling & payments\\nBilling & payments\\nAudiences\\nAudiences\\nEvents Manager\\nEvents Manager\\nAll tools\\nAll tools\\nSearch\\nSearch\\nLinks\\nSettings\\nSettings\\nHelp\\nHelp\"}",
+ "messenger": "{\"url\":\"https://www.messenger.com/\",\"title\":\"信使\",\"text\":\"特征\\n\\n隐私与安全\\n面向开发者\\n帮助中心\\n一个进行有意义对话的地方\\n\\nMessenger 帮助你与 Facebook 上的朋友和家人保持联系，建立你的社群，并加深你的兴趣。\\n\\n登录\\n忘记密码？\\n保持登录状态\\n© Meta 2026\\n隐私政策\\nCookie政策\\n条款\\n英语（美国）\"}",
+ "opened_after": {
+  "ok": true,
+  "opened": [],
+  "total": 0
+ }
+}

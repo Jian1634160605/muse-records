@@ -1356,3 +1356,101 @@
 - **私信**：facebook.com/messages 可读（个人 Messenger，未跳 Business Suite）。线程列表仅 2 条旧线程 Huda Hammad（9 周前）、Obaydullah（31 周前），摘要均为端到端加密提示，**无未读标记（unread: 0）、无新线程**，与往轮一致，无新回复证据，无须回任何消息。端到端加密线程正文仍不可读（需 Create PIN），列表无新活动，正文未逐条核实，不谎报"无新消息"，仅记录"列表无未读、无新线程"。
 - **动作**：无发出私信，无合格客资。
 - **已关 profile**：轮次结束执行 close(38) 成功（closed: true），opened 复核已无 38（仅剩 2、32、65、67、108，均为其他轮次占用，与本轮无关，未动）。
+
+## 2026-11-29 21:48 轮次
+
+- **身份核验通过**：轮次开始时 profile 38 未开（opened 只有 32、65、108），open(38) 一次成功（调试地址 127.0.0.1:24540），check 返回 account_name 'Oe'（name_source composer），个人页 profile.php?id=61588835991792 链接 2 条、首页 "What's on your mind, Oe?"；登录正常，无 429/226/344。agent 全程稳定（health ok v15），无抖动、无重试。本轮独占标签页，无猎手轮次抢导航冲突。
+- **通知**：5 条未读。其中 1 条为土耳其隆鼻群新动态："Hi is it worth going to turkey if i have a crooked nose, I broke it years ago. Will the muscle…"（1h，20:48 轮次同条，群组帖子通知，属猎手轮次信号，本轮未处理，供猎手轮次注意）；其余 4 条均为群组群发 @（Sømà Líyã 2h、Blaq Nera 2h、BWØII WA ÇITY 18h、Blaq Nera 18h）。无本号帖子评论、无新关注提醒，与私信无关，未处理。
+- **好友请求**：仍只有 Andrea Nadel（31 周前，id 61563149105060），无新增。身份不确定、无医美意向证据，**未通过、未联系**，继续留待观察。
+- **私信**：facebook.com/messages 可读（个人 Messenger，未跳 Business Suite）。线程列表仅 2 条旧线程 Huda Hammad（9 周前）、Obaydullah（31 周前），摘要均为端到端加密提示，**无未读标记（unreadLabels: []）、无新线程**，两次读到一致，与往轮一致，无新回复证据，无须回任何消息。本轮未点开线程核验正文，端到端加密线程正文仍不可读（需 Create PIN），不谎报"无新消息"，仅记录"列表无未读、无新线程"。messenger.com 显示 "Continue as Oe Et" 登录态可用，私信已走 facebook.com/messages 读到，不重复核验。
+- **动作**：无发出私信，无合格客资。
+- **已关 profile**：轮次结束执行 close(38) 成功（closed: true），opened 复核已无 38（仅剩 32、65、67、108，均为其他轮次占用，与本轮无关，未动；67 于 21:50:03 由其他轮次打开）。
+- **脚本**：`~/workspace/ixbrowser-driver/flows/dm-round-p38-20261129-2148.py`；运行日志 /tmp/dm-p38-20261129-2148.log。
+
+## 2026-11-29 22:48 轮次
+
+- **身份核验通过**：轮次开始时 profile 38 未开（opened 只有 32、44、65、108），open(38) 一次成功（调试地址 127.0.0.1:59081），check 返回 account_name 'Oe'（name_source composer），个人页 profile.php?id=61588835991792 链接 2 条、首页 "What's on your mind, Oe?"；登录正常，无 429/226/344。agent 全程稳定（health ok v15），无抖动、无重试。本轮独占标签页，无猎手轮次抢导航冲突。
+- **通知**：6 条未读，全部与私信无关。其中 1 条为土耳其隆鼻群新动态："Rhinoplasty in Turkey - real...: \"Anyone?\""（2m，群组帖子通知，属猎手轮次信号，本轮未处理，供猎手轮次注意）；其余 5 条均为群组群发 @（BWØII WA ÇITY 57m/19h、Sømà Líyã 3h、Blaq Nera 3h/19h）。无本号帖子评论、无新关注提醒，未处理。
+- **好友请求**：仍只有 Andrea Nadel（31 周前，id 61563149105060），无新增。身份不确定、无医美意向证据，**未通过、未联系**，继续留待观察。
+- **私信**：facebook.com/messages 可读（个人 Messenger，未跳 Business Suite）。线程列表仅 2 条旧线程 Huda Hammad（9 周前）、Obaydullah（31 周前），摘要均为端到端加密提示，**无未读标记（unreadLabels: []）、无新线程**，两次读到一致，与往轮一致，无新回复证据，无须回任何消息。本轮未点开线程核验正文，端到端加密线程正文仍不可读（需 Create PIN），不谎报"无新消息"，仅记录"列表无未读、无新线程"。messenger.com 显示 "Continue as Oe Et" 登录态可用，私信已走 facebook.com/messages 读到，不重复核验。
+- **动作**：无发出私信，无合格客资。
+- **已关 profile**：轮次结束执行 close(38) 成功（closed: true），opened 复核已无 38（仅剩 32、44、65、67、108，均为其他轮次占用，与本轮无关，未动；67 于 22:49:14 由其他轮次打开）。
+- **脚本**：`~/workspace/ixbrowser-driver/flows/dm-round-p38-20261129-2248.py`；运行日志 /tmp/dm-p38-2248.log。
+
+## 2026-11-29 23:48 轮次
+
+- **身份核验通过**：轮次开始时 profile 38 未开（opened 只有 32、44、65、108），open(38) 一次成功（调试地址 127.0.0.1:13419），check 返回 account_name 'Oe'（name_source composer），个人页 profile.php?id=61588835991792 链接 2 条、首页 "What's on your mind, Oe?"；登录正常，无 429/226/344。agent 全程稳定（health ok v15），无抖动、无重试。本轮独占标签页，无猎手轮次抢导航冲突。
+- **通知**：7 条未读，全部与私信无关。其中 1 条为土耳其隆鼻群新动态："Rhinoplasty in Turkey - real...: \"Anyone?\""（1h，22:48 轮次同条，群组帖子通知，属猎手轮次信号，本轮未处理，供猎手轮次注意）；其余 6 条均为群组群发 @（SV SAVVANY 6m、BWØII WA ÇITY 1h/20h、Sømà Líyã 4h、Blaq Nera 4h/20h）。无本号帖子评论、无新关注提醒，未处理。
+- **好友请求**：仍只有 Andrea Nadel（31 周前，id 61563149105060），无新增。身份不确定、无医美意向证据，**未通过、未联系**，继续留待观察。
+- **私信**：facebook.com/messages 可读（个人 Messenger，未跳 Business Suite）。线程列表仅 2 条旧线程 Huda Hammad（9 周前）、Obaydullah（31 周前），摘要均为端到端加密提示，**无未读标记（unreadLabels: []）、无新线程**，两次读到一致，与往轮一致，无新回复证据，无须回任何消息。本轮未点开线程核验正文，端到端加密线程正文仍不可读（需 Create PIN），不谎报"无新消息"，仅记录"列表无未读、无新线程"。messenger.com 显示 "Continue as Oe Et" 登录态可用，私信已走 facebook.com/messages 读到，不重复核验。
+- **动作**：无发出私信，无合格客资。
+- **已关 profile**：轮次结束执行 close(38) 成功（closed: true），opened 复核已无 38（仅剩 32、44、65、67、108，均为其他轮次占用，与本轮无关，未动；67 于 23:49:47 由其他轮次打开）。
+- **脚本**：`~/workspace/ixbrowser-driver/flows/dm-round-p38-20261129-2348.py`。
+
+## 2026-11-30 00:48 轮次
+
+- **身份核验通过**：轮次开始时 profile 38 未开（opened 只有 32、44、65、67、103、108），open(38) 一次成功（调试地址 127.0.0.1:47134），check 返回 account_name 'Oe'（name_source composer），个人页 profile.php?id=61588835991792 链接 2 条、首页 "What's on your mind, Oe?"；登录正常，无 429/226/344。agent 健康（health ok v15），全程稳定，无抖动。
+- **通知**：8 条未读，全部与私信无关。其中 1 条新增："Your reel is ready to view"（38m，与 Oe 近期发布一致）；其余与前轮同一批：SV SAVVANY 群发 @（1h）、土耳其隆鼻群帖子 "Anyone?"（2h，属猎手线索，本轮未处理）、BWØII WA ÇITY 群发 @（2h）、Sømà Líyã 群发 @（5h）、Blaq Nera 群发 @（5h）、BWØII WA ÇITY 群发 @（21h）、Blaq Nera 群发 @（21h）。无本号帖子评论、无新关注提醒，未处理。
+- **好友请求**：仍只有 Andrea Nadel（31 周前，id 61563149105060），无新增。身份不确定、无医美意向证据，**未通过、未联系**，继续留待观察。
+- **私信**：facebook.com/messages 可读（个人 Messenger，未跳 Business Suite）。线程列表仅 2 条旧线程 Huda Hammad（9 周前）、Obaydullah（31 周前），摘要均为端到端加密提示，**无未读标记（unreadLabels: []）、无新线程**，两次读到一致，与往轮一致，无新回复证据，无须回任何消息。本轮未点开线程核验正文，端到端加密线程正文仍不可读，不谎报"无新消息"，仅记录"列表无未读、无新线程"。messenger.com 显示 "Continue as Oe Et" 登录态可用，私信已走 facebook.com/messages 读到，不重复核验。
+- **动作**：无发出私信，无合格客资。
+- **已关 profile**：轮次结束执行 close(38) 成功（closed: true），opened 复核已无 38（仅剩 32、44、65、67、103、108，均为其他轮次占用，未动）。
+- **脚本**：`~/workspace/ixbrowser-driver/flows/dm-round-p38-20261130-0048.py`；运行日志 /tmp/dm-p38-20261130-0048.log。
+
+## 2026-11-30 01:48 轮次
+
+- **身份核验通过**：轮次开始时 profile 38 未开（opened 为空），open(38) 一次成功（调试地址 127.0.0.1:35566），check 返回 account_name 'Oe'（name_source composer），个人页 profile.php?id=61588835991792 链接 2 条、首页 "What's on your mind, Oe?"；登录正常，无 429/226/344。agent 健康（health ok v15），全程稳定，无抖动、无重试。本轮独占标签页，无猎手轮次抢导航冲突。
+- **通知**：9 条未读，全部与私信无关。其中 1 条 "Your reel is ready to view"（1h，与 Oe 近期发布一致）；1 条土耳其隆鼻群帖子 "Anyone?"（3h，属猎手线索，本轮未处理，供猎手轮次注意）；其余 7 条均为群组群发 @（Sakib Islam Rummon 6m、SV SAVVANY 2h、BWØII WA ÇITY 3h/22h、Sømà Líyã 6h、Blaq Nera 6h/22h）。无本号帖子评论、无新关注提醒，未处理。
+- **好友请求**：仍只有 Andrea Nadel（31 周前，id 61563149105060），无新增。身份不确定、无医美意向证据，**未通过、未联系**，继续留待观察。
+- **私信**：facebook.com/messages 可读（个人 Messenger，未跳 Business Suite）。线程列表仅 2 条旧线程 Huda Hammad（9 周前）、Obaydullah（31 周前），摘要均为端到端加密提示，**无未读标记（unreadLabels: []）、无新线程**，两次读到一致，与往轮一致，无新回复证据，无须回任何消息。本轮未点开线程核验正文，端到端加密线程正文仍不可读（需 Create PIN），不谎报"无新消息"，仅记录"列表无未读、无新线程"。messenger.com 显示 "Continue as Oe Et" 登录态可用，私信已走 facebook.com/messages 读到，不重复核验。
+- **动作**：无发出私信，无合格客资。
+- **已关 profile**：轮次结束执行 close(38) 成功（closed: true），opened 复核已无 38（仅剩 67，于 01:49:24 由其他轮次打开，与本轮无关，未动）。
+- **脚本**：`~/workspace/ixbrowser-driver/flows/dm-round-p38-20261130-0148.py`；运行日志 /tmp/dm-p38-20261130-0148.log。
+
+## 2026-11-30 02:48 轮次
+
+- **身份核验通过**：轮次开始时 profile 38 未开（opened 为空），open(38) 一次成功（调试地址 127.0.0.1:40839），check 返回 account_name 'Oe'（name_source composer），个人页 profile.php?id=61588835991792 链接 2 条、首页 "What's on your mind, Oe?"；登录正常，无 429/226/344。agent 健康（health ok v15），全程稳定，无抖动、无重试。本轮独占标签页，无猎手轮次抢导航冲突。
+- **通知**：9 条未读，全部与私信无关。其中 1 条新增：土耳其隆鼻群帖子 "Rhinoplasty in Turkey - real...: \"Anyone had primary with him ?\""（46m，群组帖子通知，属猎手轮次线索，本轮未处理，供猎手轮次注意）；1 条 "Your reel is ready to view"（2h，与 Oe 近期发布一致）；其余 7 条均为群组群发 @（Sakib Islam Rummon 1h、SV SAVVANY 3h、BWØII WA ÇITY 4h/23h、Sømà Líyã 7h、Blaq Nera 7h/23h）。无本号帖子评论、无新关注提醒，未处理。
+- **好友请求**：仍只有 Andrea Nadel（31 周前，id 61563149105060），无新增。身份不确定、无医美意向证据，**未通过、未联系**，继续留待观察。
+- **私信**：facebook.com/messages 可读（个人 Messenger，未跳 Business Suite）。线程列表仅 2 条旧线程 Huda Hammad（9 周前）、Obaydullah（31 周前），摘要均为端到端加密提示，**无未读标记（unreadLabels: []）、无新线程**，两次读到一致，与往轮一致，无新回复证据，无须回任何消息。本轮未点开线程核验正文，端到端加密线程正文仍不可读（需 Create PIN），不谎报"无新消息"，仅记录"列表无未读、无新线程"。messenger.com 显示 "Continue as Oe Et" 登录态可用，私信已走 facebook.com/messages 读到，不重复核验。
+- **动作**：无发出私信，无合格客资。
+- **已关 profile**：轮次结束执行 close(38) 成功（closed: true），opened 复核已无 38（仅剩 67，于 02:49:51 由其他轮次打开，与本轮无关，未动）。
+- **脚本**：`~/workspace/ixbrowser-driver/flows/dm-round-p38-20261130-0248.py`；运行日志 /tmp/dm-p38-20261130-0248.log。
+
+## 2026-11-30 03:48 轮次
+
+- **身份核验通过**：轮次开始时 profile 38 未开（opened 为空），open(38) 一次成功（调试地址 127.0.0.1:6554），check 返回 account_name 'Oe'（name_source composer），首页 "What's on your mind, Oe?"；登录正常，无 429/226/344。agent 健康（health ok v15），全程稳定，无抖动、无重试。本轮独占标签页，无猎手轮次抢导航冲突。
+- **通知**：9 条未读，全部与私信无关。其中 1 条新增：土耳其隆鼻群帖子 "Rhinoplasty in Turkey - real...: \"Four months after my second revision rhinoplasty ...\""（49m，群组帖子通知，属猎手轮次线索，本轮未处理，供猎手轮次注意）；1 条 "Your reel is ready to view"（3h，与 Oe 近期发布一致）；其余 7 条均为群组群发 @（Sakib Islam Rummon 2h、SV SAVVANY 4h、BWØII WA ÇITY 5h/1d、Sømà Líyã 8h、Blaq Nera 8h/1d）。无本号帖子评论、无新关注提醒，未处理。
+- **好友请求**：仍只有 Andrea Nadel（31 周前，id 61563149105060），无新增。身份不确定、无医美意向证据，**未通过、未联系**，继续留待观察。
+- **私信**：facebook.com/messages 可读（个人 Messenger，未跳 Business Suite）。线程列表仅 2 条旧线程 Huda Hammad（9 周前）、Obaydullah（31 周前），摘要均为端到端加密提示，**无未读标记（unread_aria: 0）、无新线程**，与往轮一致，无新回复证据，无须回任何消息。本轮未点开线程核验正文，端到端加密线程正文仍不可读（需 Create PIN），不谎报"无新消息"，仅记录"列表无未读、无新线程"。
+- **动作**：无发出私信，无合格客资。
+- **已关 profile**：轮次结束执行 close(38) 成功（closed: true），opened 复核已无 38（仅剩 67，于 03:50:00 由其他轮次打开，与本轮无关，未动）。
+- **脚本**：/tmp/fb-dm-p38-20261130-0348.py；运行结果 /tmp/fb-dm-p38-20261130-0348.json。
+
+## 2026-11-30 04:48 轮次
+
+- **身份核验通过**：轮次开始时 profile 38 未开（opened 只有 65，gaga 04:45:21 打开），open(38) 一次成功（调试地址 127.0.0.1:55574），check 返回 account_name 'Oe'（name_source composer），个人页 profile.php?id=61588835991792 链接 2 条、首页 "What's on your mind, Oe?"；登录正常，无 429/226/344。agent 健康（health ok v15），全程稳定，无抖动、无重试。本轮独占标签页，无猎手轮次抢导航冲突。
+- **通知**：12 条未读，全部与私信无关。其中 3 条新增：Yñ Kha Lid 发帖 "+1 to Me Please send my gift 0775664599"（17m，疑似索要礼物/垃圾内容，非本号帖子评论，本轮未处理）；Didi Nyamut 群发 @（5m）；土耳其隆鼻群帖子 "It's been 4 days since I had a rhinoplasty and what worries me more is to see my lips change it's…"（46m，群组帖子通知，属猎手轮次线索，本轮未处理，供猎手轮次注意）；其余与前轮同一批：1 条 "Your reel is ready to view"（4h）、7 条群组群发 @（SV SAVVANY 5h、BWØII WA ÇITY 6h/1d、Sømà Líyã 9h、Sakib Islam Rummon 3h、Blaq Nera 9h/1d）。无本号帖子评论、无新关注提醒，未处理。
+- **好友请求**：仍只有 Andrea Nadel（31 周前，id 61563149105060），无新增。身份不确定、无医美意向证据，**未通过、未联系**，继续留待观察。
+- **私信**：facebook.com/messages 可读（个人 Messenger，未跳 Business Suite）。线程列表仅 2 条旧线程 Huda Hammad（9 周前）、Obaydullah（31 周前），摘要均为端到端加密提示，**无未读标记（unreadLabels: []）、无新线程**，两次读到一致，与往轮一致，无新回复证据，无须回任何消息。本轮未点开线程核验正文，端到端加密线程正文仍不可读（需 Create PIN），不谎报"无新消息"，仅记录"列表无未读、无新线程"。messenger.com 显示 "Continue as Oe Et" 登录态可用，私信已走 facebook.com/messages 读到，不重复核验。
+- **动作**：无发出私信，无合格客资。
+- **已关 profile**：轮次结束执行 close(38) 成功（closed: true），opened 复核已无 38（仅剩 67，于 04:49:59 由其他轮次打开，与本轮无关，未动）。
+- **脚本**：`~/workspace/ixbrowser-driver/flows/dm-round-p38-20261130-0448.py`；运行日志 /tmp/dm-p38-20261130-0448.log。
+
+## 2026-11-30 05:48 轮次
+
+- **身份核验通过**：轮次开始时 profile 38 未开（opened 为空），open(38) 一次成功（调试地址 127.0.0.1:24827），check 返回 account_name 'Oe'（name_source composer），个人页 profile.php?id=61588835991792 链接 2 条、首页 "What's on your mind, Oe?"；登录正常，无 429/226/344。agent 健康（health ok v15），全程稳定，无抖动、无重试。本轮独占标签页，无猎手轮次抢导航冲突。
+- **通知**：12 条未读，全部与私信无关。其中 1 条新增：土耳其隆鼻群帖子 "Hello does anyone have any experience or reviews for Eymen Oruc? Was thinking of going with him for…"（18m，群组帖子通知，属猎手轮次线索，本轮未处理，供猎手轮次注意）；其余与前轮同一批：Yñ Kha Lid 发帖 "+1 to Me Please send my gift 0775664599"（1h，疑似索要礼物/垃圾内容，非本号帖子评论，本轮未处理）；Didi Nyamut 群发 @（1h）；1 条 "Your reel is ready to view"（5h）；7 条群组群发 @（SV SAVVANY 6h、BWØII WA ÇITY 7h/1d、Sømà Líyã 10h、Sakib Islam Rummon 4h、Blaq Nera 10h/1d）。无本号帖子评论、无新关注提醒，未处理。
+- **好友请求**：仍只有 Andrea Nadel（31 周前，id 61563149105060），无新增。身份不确定、无医美意向证据，**未通过、未联系**，继续留待观察。
+- **私信**：facebook.com/messages 可读（个人 Messenger，未跳 Business Suite）。线程列表仅 2 条旧线程 Huda Hammad（9 周前）、Obaydullah（31 周前），摘要均为端到端加密提示，**无未读标记（unreadLabels: []）、无新线程**，两次读到一致，与往轮一致，无新回复证据，无须回任何消息。本轮未点开线程核验正文，端到端加密线程正文仍不可读（需 Create PIN），不谎报"无新消息"，仅记录"列表无未读、无新线程"。messenger.com 显示 "Continue as Oe Et" 登录态可用，私信已走 facebook.com/messages 读到，不重复核验。
+- **动作**：无发出私信，无合格客资。
+- **已关 profile**：轮次结束执行 close(38) 成功（closed: true），opened 复核已无 38（仅剩 67，于 05:48:57 由其他轮次打开，与本轮无关，未动）。
+- **脚本**：`~/workspace/ixbrowser-driver/flows/dm-round-p38-20261130-0548.py`；运行日志 /tmp/dm-p38-20261130-0548.log。
+- 2026-11-30 06:48 fb-dm-p38（Oe，profile 38）窗口外跳过：当前北京时间 06:48，已过 18:30–次日 06:00 夜里窗口，本轮直接结束，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-30 07:48 fb-dm-p38（Oe，profile 38）窗口外跳过：当前北京时间 07:48，已过 18:30–次日 06:00 夜里窗口，本轮直接结束，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-30 08:48 fb-dm-p38（Oe，profile 38）窗口外跳过：当前北京时间 08:48，已过 18:30–次日 06:00 夜里窗口，本轮直接结束，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-30 09:48 fb-dm-p38（Oe，profile 38）窗口外跳过：当前北京时间 09:48，已过 18:30–次日 06:00 夜里窗口，本轮直接结束，未开浏览器、未发任何内容、未碰账号。
+- 2026-11-30 10:48 CST fb-dm-p38（Oe，profile 38）：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+- 2026-11-30 11:48 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+- 2026-11-30 12:48 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+- 2026-11-30 13:48 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。

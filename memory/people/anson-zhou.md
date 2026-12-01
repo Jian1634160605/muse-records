@@ -3,7 +3,7 @@ display_name: "Anson Zhou"
 first_name: "Anson"
 last_name: "Zhou"
 summary: "Victoria friend since 2026-11-27, approved by the user, no medical intent shown; no thread yet, first DM unsent pending timing decision (now or 18:30)."
-rank: "305"
+rank: 305
 updated: "2026-11-28"
 ---
 

@@ -1404,3 +1404,115 @@
 - **传输记录**：agent（8765，v15）health 一次通过；8766 v15 备用健康探测失败（curl 52 空回复），仅作探测、未切换、不影响本轮。轮开始时 profile 65 已开着（was_open=true，别的轮次在用），按手册本轮不 open、不 close，用完即走。脚本与核验结果见 `~/workspace/fb-ip/dm_p65_round_20261129_2012.json`。
 - **判定**：登录正常、无 226/344、无 429、无致命问题。例行轮次，只写日志，不报用户。
 - 轮次结束 profile 65 未由本轮关闭（轮开始时已开，属其他并行轮次的号，按手册不关别人的窗口）。
+
+## 2026-11-29 21:12（本轮，job fb-dm-p65）
+
+- **身份核验通过**：instagram.com 首页含本号资料链接 `/gaga5456/`；Direct 收件箱页眉显示用户名 `gaga5456`，即本号。
+- **Direct 收件箱为空**：`instagram.com/direct/inbox/` 显示「Chats will appear here after you send or receive a message」，0 个线程（页眉「Drop a song… / Your note」为 Notes 功能提示，非消息线程）。
+- **Message Requests 也为空**（`direct/requests/`，Delete all 0，0 个线程）。
+- **通知**：与 11-19 三轮及 11-20、11-21、11-22、11-24、11-28 各轮完全一致，无新关注、无新评论、无新私信通知。本月只有一条年龄确认提示（"We weren't able to confirm your age"，Nov 13）和点赞——rezazes 连赞 5 条 Reel（11-08/09）、eleanore.meyer.58 赞 1 条（11-07）。rezazes/eleanore 均为纯点赞、无文字互动，不构成联系对象。通知页下方的「Suggested for you」仅为 IG 推荐关注列表，非关注请求，不跟随。
+- **本轮未发任何私信、未通过任何好友、未筛查到新线程**：无新回复可回，无新关注可筛。
+- **传输正常**：本轮未遇 curl 18/52/56，全程一次通过（默认环境代理，未覆盖 proxy-acct2.txt）。agent v15 健康。轮开始时 65 已开（was_open=true，为其他并行轮次的号），按手册本轮未 open、未 close，用完即走，未碰他人窗口。
+- **判定**：登录正常、无 226/344、无 429、无致命问题。例行轮次，只写日志，不报用户。
+
+## 2026-11-29 22:12（本轮，job fb-dm-p65）
+
+- **身份核验通过**：instagram.com 首页含本号资料链接 `/gaga5456/`（1 个）；Direct 收件箱页眉显示用户名 `gaga5456`，即本号。
+- **Direct 收件箱为空**：`instagram.com/direct/inbox/` 显示「Chats will appear here after you send or receive a message」，0 个线程（两次读回一致）。
+- **Message Requests 也为空**（`direct/requests/`，Delete all 0，0 个线程）；General 收件箱同样为空。
+- **通知**：与 11-19 三轮及 11-20、11-21、11-22、11-24、11-28 各轮完全一致，无新关注、无新评论、无新私信通知。本月只有一条年龄确认提示（"We weren't able to confirm your age"，Nov 13）和点赞——rezazes 连赞 5 条 Reel（11-08/09）、eleanore.meyer.58 赞 1 条（11-07）。rezazes/eleanore 均为纯点赞、无文字互动，不构成联系对象。通知页下方的「Suggested for you」仅为 IG 推荐关注列表，非关注请求，不跟随。
+- **本轮未发任何私信、未通过任何好友、未筛查到新线程**：无新回复可回，无新关注可筛。
+- **传输正常**：本轮未遇 curl 18/52/56，全程一次通过（默认环境代理，未覆盖 proxy-acct2.txt）。agent v15 健康。
+- **注意**：轮开始时 profile 65 已开着（opened 2026-11-28 23:46:07，debugging_address 127.0.0.1:38067），按手册 was_open=true，本轮未 open、未 close，用完即走。轮开始时在开的还有 2、5、32、44、102、108（其他并行轮次的号），均未碰。
+- **判定**：登录正常、无 226/344、无 429、无致命问题。例行轮次，只写日志，不报用户。
+
+## 2026-11-29 23:12（本轮，job fb-dm-p65）
+
+- **身份核验通过**：instagram.com 首页含本号资料链接 `/gaga5456/`（1 个）；Direct 收件箱页眉显示用户名 `gaga5456`，即本号。
+- **Direct 收件箱为空**：`instagram.com/direct/inbox/` 显示「Chats will appear here after you send or receive a message」，0 个线程（两次读回一致）。
+- **Message Requests 也为空**（`direct/requests/`，Delete all 0，0 个线程）；General 收件箱也为空（两次读回一致）。
+- **通知**：与 11-19 三轮及 11-20、11-21、11-22、11-24、11-28、11-29 各轮完全一致，无新关注、无新评论、无新私信通知。本月只有一条年龄确认提示（"We weren't able to confirm your age"，Nov 13）和点赞——rezazes 连赞 5 条 Reel（11-08/09）、eleanore.meyer.58 赞 1 条（11-07）。rezazes/eleanore 均为纯点赞、无文字互动，不构成联系对象。通知页下方的「Suggested for you」仅为 IG 推荐关注列表，非关注请求，不跟随。
+- **本轮未发任何私信、未通过任何好友、未筛查到新线程**：无新回复可回，无新关注可筛。
+- **传输正常**：本轮未遇 curl 18/52/56，全程一次通过（默认环境代理，未覆盖 proxy-acct2.txt）。agent v15 健康。
+- **注意**：轮开始时 profile 65 已开着（opened 2026-11-28 23:46:07，debugging_address 127.0.0.1:38067，pid 31276），按手册 was_open=true，本轮未 open、未 close，用完即走。轮开始时在开的还有 32、44、108（其他并行轮次的号），均未碰。
+- **判定**：登录正常、无 226/344、无 429、无致命问题。例行轮次，只写日志，不报用户。
+
+## 2026-11-30 00:12（本轮，job fb-dm-p65）
+
+- **身份核验通过**：instagram.com 首页含本号资料链接 `/gaga5456/`（profileLinks: 1）；Direct 收件箱页眉显示用户名 `gaga5456`，即本号。
+- **Direct 收件箱为空**：`instagram.com/direct/inbox/` 显示「Chats will appear here after you send or receive a message」，0 个线程（页眉「Drop a song… / Your note」为 Notes 功能提示，非消息线程）。
+- **Message Requests 也为空**（`direct/requests/`，Delete all 0，0 个线程）。General 分区同样为空。
+- **通知**：与 11-19 三轮及 11-20、11-21、11-22、11-24、11-28 各轮完全一致，无新关注、无新评论、无新私信通知。本月只有一条年龄确认提示（"We weren't able to confirm your age"，Nov 13）和点赞——rezazes 连赞 5 条 Reel（11-08/09）、eleanore.meyer.58 赞 1 条（11-07）。rezazes/eleanore 均为纯点赞、无文字互动，不构成联系对象。通知页下方的「Suggested for you」仅为 IG 推荐关注列表，非关注请求，不跟随。
+- **本轮未发任何私信、未通过任何好友、未筛查到新线程**：无新回复可回，无新关注可筛。
+- **传输故障记录**：通知页与收件箱各遇一次 curl 18（传输截断），重试后均正常读回，内容与前几轮一致；其余步骤一次通过（默认环境代理，未覆盖 proxy-acct2.txt）。agent v15 健康。
+- **注意**：轮开始时 profile 65 已开着（open_time 2026-11-28 23:46:07，pid 31276），为其他轮次/进程留下的窗口；按手册 was_open=true，本轮未 open、未 close，用完即走。轮开始时在开的还有 5、32、38、44、108，均为其他并行轮次的号，未碰。
+- **判定**：登录正常、无 226/344、无 429、无致命问题。例行轮次，只写日志，不报用户。
+- 轮次结束 profile 65 保持原样开着（本轮未开、故未关），未打断其他轮次。
+
+## 2026-11-30 01:12（本轮，job fb-dm-p65）
+
+- **身份核验通过**：instagram.com 首页含本号资料链接 `/gaga5456/`（1 个）；Direct 收件箱页眉显示用户名 `gaga5456`，即本号。
+- **Direct 收件箱为空**：`instagram.com/direct/inbox/` 显示「Chats will appear here after you send or receive a message」，0 个线程（两次读回一致）。
+- **Message Requests 也为空**（`direct/requests/`，Delete all 0，0 个线程）；General 收件箱同样为空。
+- **通知**：与 11-19 三轮及 11-20、11-21、11-22、11-24、11-28 各轮完全一致，无新关注、无新评论、无新私信通知。本月只有一条年龄确认提示（"We weren't able to confirm your age"，Nov 13）和点赞——rezazes 连赞 5 条 Reel（11-08/09）、eleanore.meyer.58 赞 1 条（11-07）。rezazes/eleanore 均为纯点赞、无文字互动，不构成联系对象。通知页下方的「Suggested for you」仅为 IG 推荐关注列表，非关注请求，不跟随。
+- **本轮未发任何私信、未通过任何好友、未筛查到新线程**：无新回复可回，无新关注可筛。
+- **传输正常**：本轮未遇 curl 18/52/56，全程一次通过（默认环境代理，未覆盖 proxy-acct2.txt）。agent v15 健康；open(65) 一次成功（debugging_address 127.0.0.1:2302）。轮开始时 65 未开（was_open=false），为本轮自己开的，轮末已关。
+- **判定**：登录正常、无 226/344、无 429、无致命问题。例行轮次，只写日志，不报用户。
+- 轮次结束已 `close(65)` 关掉 profile，并经 opened 列表复核确认已关（opened-after 只有 profile 32，为其他并行轮次的号，01:13:42 打开）。
+
+## 2026-11-30 02:12（本轮，job fb-dm-p65）
+
+- **身份核验通过**：instagram.com 首页含本号资料链接 `/gaga5456/`（1 条）；Direct 收件箱页眉显示用户名 `gaga5456`，即本号。
+- **Direct 收件箱为空**：`instagram.com/direct/inbox/` 显示「Chats will appear here after you send or receive a message」，0 个线程。
+- **Message Requests 也为空**（`direct/requests/`，Delete all 0，0 个线程）。
+- **通用收件箱也为空**（`direct/general/`，0 个线程）。
+- **通知**：与 11-19 三轮及 11-20、11-21、11-22、11-24、11-28、11-29、11-30 00:12、01:12 轮完全一致，无新关注、无新评论、无新私信通知。本月只有一条年龄确认提示（"We weren't able to confirm your age"，Nov 13）和点赞——rezazes 连赞 5 条 Reel（11-08/09）、eleanore.meyer.58 赞 1 条（11-07）。rezazes/eleanore 均为纯点赞、无文字互动，不构成联系对象。通知页下方的「Suggested for you」仅为 IG 推荐关注列表，非关注请求，不跟随。
+- **本轮未发任何私信、未通过任何好友、未筛查到新线程**：无新回复可回，无新关注可筛。
+- **传输正常**：本轮未遇 curl 18/52/56，全程一次通过（默认环境代理，未覆盖 proxy-acct2.txt）。agent v15 健康；open(65) 一次成功（debugging_address 127.0.0.1:44603）。轮开始时 65 未开（was_open=false），为本轮自己开的，轮末已关。
+- **判定**：登录正常、无 226/344、无 429、无致命问题。例行轮次，只写日志，不报用户。
+- 轮次结束已 `close(65)` 关掉 profile，并经 opened 列表复核确认已关（opened-after 只有 profile 32，为其他并行轮次的号）。
+
+## 2026-11-30 03:12（本轮，job fb-dm-p65）
+
+- **身份核验通过**：instagram.com 首页含本号资料链接 `/gaga5456/`（1 个）；Direct 收件箱页眉显示用户名 `gaga5456`，即本号。
+- **Direct 收件箱为空**：`instagram.com/direct/inbox/` 显示「Chats will appear here after you send or receive a message」，0 个线程（两次读回一致）。
+- **Message Requests 也为空**（`direct/requests/`，Delete all 0，0 个线程）；General 收件箱也为空（`direct/general/`，两次读回一致）。
+- **通知**：与 11-19 三轮及 11-20、11-21、11-22、11-24、11-28、11-29 各轮完全一致，无新关注、无新评论、无新私信通知。本月只有一条年龄确认提示（"We weren't able to confirm your age"，Nov 13）和点赞——rezazes 连赞 5 条 Reel（11-08/09）、eleanore.meyer.58 赞 1 条（11-07）。rezazes/eleanore 均为纯点赞、无文字互动，不构成联系对象。通知页下方的「Suggested for you」仅为 IG 推荐关注列表，非关注请求，不跟随。
+- **本轮未发任何私信、未通过任何好友、未筛查到新线程**：无新回复可回，无新关注可筛。
+- **传输正常**：本轮未遇 curl 18/52/56，全程一次通过（默认环境代理，未覆盖 proxy-acct2.txt）。agent v15 健康；open(65) 一次成功（debugging_address 127.0.0.1:53315）。轮开始时 65 未开（was_open=false），为本轮自己开的，轮末已关。
+- **判定**：登录正常、无 226/344、无 429、无致命问题。例行轮次，只写日志，不报用户。
+- 轮次结束已 `close(65)` 关掉 profile，并经 opened 列表复核确认已关（opened-after 只有 profile 32，为其他并行轮次的号）。
+
+## 2026-11-30 04:12（本轮，job fb-dm-p65）
+
+- **身份核验通过**：instagram.com 首页含本号资料链接 `/gaga5456/`；Direct 收件箱页眉显示用户名 `gaga5456`，即本号。
+- **Direct 收件箱为空**：`instagram.com/direct/inbox/` 显示「Chats will appear here after you send or receive a message」，0 个线程（页眉「Drop a song… / Your note」为 Notes 功能提示，非消息线程）。
+- **Message Requests 也为空**（`direct/requests/`，Delete all 0，0 个线程）。
+- **通知**：与 11-19 三轮及 11-20、11-21、11-22、11-24、11-28 各轮完全一致，无新关注、无新评论、无新私信通知。本月只有一条年龄确认提示（"We weren't able to confirm your age"，Nov 13）和点赞——rezazes 连赞 5 条 Reel（11-08/09）、eleanore.meyer.58 赞 1 条（11-07）。rezazes/eleanore 均为纯点赞、无文字互动，不构成联系对象。通知页下方的「Suggested for you」仅为 IG 推荐关注列表，非关注请求，不跟随。
+- **本轮未发任何私信、未通过任何好友、未筛查到新线程**：无新回复可回，无新关注可筛。
+- **传输正常**：本轮未遇 curl 18/52/56，全程一次通过（默认环境代理，未覆盖 proxy-acct2.txt）。agent v15 健康；open(65) 一次成功（debugging_address 127.0.0.1:7245）。轮开始时 65 未开（was_open=false），为本轮自己开的，轮末已关。
+- **判定**：登录正常、无 226/344、无 429、无致命问题。例行轮次，只写日志，不报用户。
+- 轮次结束已 `close(65)` 关掉 profile，并经 opened 列表复核确认已关（opened-after 只有 profile 32，为其他并行轮次的号）。
+
+## 2026-11-30 05:12（本轮，job fb-dm-p65）
+
+- **身份核验通过**：instagram.com 首页含本号资料链接 `/gaga5456/`（profileLinks=1）；Direct 收件箱页眉显示用户名 `gaga5456`，即本号。
+- **Direct 收件箱为空**：`instagram.com/direct/inbox/` 显示「Chats will appear here after you send or receive a message」，0 个线程（两次读回一致）。
+- **Message Requests 也为空**（`direct/requests/`，Delete all 0，0 个线程）。
+- **General 收件箱也为空**（`direct/general/`，与 inbox 一致，0 个线程）。
+- **通知**：与 11-19 三轮及 11-20、11-21、11-22、11-24、11-28 各轮完全一致，无新关注、无新评论、无新私信通知。本月只有一条年龄确认提示（"We weren't able to confirm your age"，Nov 13）和点赞——rezazes 连赞 5 条 Reel（11-08/09）、eleanore.meyer.58 赞 1 条（11-07）。rezazes/eleanore 均为纯点赞、无文字互动，不构成联系对象。通知页下方的「Suggested for you」仅为 IG 推荐关注列表，非关注请求，不跟随。
+- **本轮未发任何私信、未通过任何好友、未筛查到新线程**：无新回复可回，无新关注可筛。
+- **传输正常**：本轮未遇 curl 18/52/56，全程一次通过（默认环境代理，未覆盖 proxy-acct2.txt）。agent v15 健康；open(65) 一次成功（debugging_address 127.0.0.1:19675）。轮开始时 65 未开（was_open=false），为本轮自己开的，轮末已关。
+- **判定**：登录正常、无 226/344、无 429、无致命问题。例行轮次，只写日志，不报用户。
+- 轮次结束已 `close(65)` 关掉 profile，并经 opened 列表复核确认已关（opened-after 只有 profile 32，为其他并行轮次的号）。
+
+## 2026-11-30 06:12–06:13 CST（窗口外跳过）
+- 本轮触发时间为北京时间 06:12，已超出夜里窗口（18:30–次日 06:00），按任务规定直接结束：未开浏览器、未发任何内容、未碰账号（profile 65 未开）。
+- 无新客资、无致命问题，无需上报。
+## 2026-11-30 07:13 CST — fb-dm-p65 跳过：当前时间在夜里窗口（18:30–次日 06:00）之外，本轮直接结束，未开浏览器、未发任何内容、未碰账号（gaga5456 / profile 65）。
+- 2026-11-30 08:13 CST fb-dm-p65 跳过：窗口外（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+- 2026-11-30 09:12 CST fb-dm-p65：窗口外（夜里窗口 18:30–次日 06:00），本轮跳过，未开浏览器、未发内容、未碰账号。
+- 2026-11-30 10:13 CST：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发任何内容、未碰账号。
+- 2026-11-30 11:12 CST fb-dm-p65（gaga5456，profile 65）轮次：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发内容、未碰账号。
+- 2026-11-30 12:13 CST fb-dm-p65（gaga5456，profile 65）轮次：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发内容、未碰账号。
+- 2026-11-30 13:12 CST fb-dm-p65（gaga5456，profile 65）轮次：窗口外跳过（夜里窗口 18:30–次日 06:00），未开浏览器、未发内容、未碰账号。

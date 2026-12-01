@@ -3,7 +3,7 @@ display_name: "David Lam"
 first_name: "David"
 last_name: "Lam"
 summary: "Facebook friend of Victoria's account since 2026-11-24; screened as a forex copy-trading promo/ad account, never contacted, no first DM sent; keep or delete awaits the user's decision."
-rank: "310"
+rank: 310
 updated: "2026-11-28"
 ---
 

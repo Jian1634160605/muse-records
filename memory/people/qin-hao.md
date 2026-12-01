@@ -3,7 +3,7 @@ display_name: "秦浩"
 first_name: "浩"
 last_name: "秦"
 summary: "Facelift/anti-aging doctor at the user's company; v6 three (96, 92, 97) publishable after Dr.qh88 reactivated 2026-11-25; premium landing page built 2026-11-27, new WhatsApp link awaited."
-rank: "3"
+rank: 3
 updated: "2026-11-27"
 ---
 
