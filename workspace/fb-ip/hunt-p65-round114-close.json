@@ -1,0 +1,12 @@
+{
+  "round": 114,
+  "ts": "2026-11-29 19:47:40 UTC",
+  "close": {
+    "ok": true,
+    "r": {
+      "ok": true,
+      "profile_id": 65,
+      "closed": true
+    }
+  }
+}

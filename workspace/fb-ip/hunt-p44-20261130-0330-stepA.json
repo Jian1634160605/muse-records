@@ -1,0 +1,56 @@
+{
+  "round": "2026-11-30 03:30",
+  "ts": "2026-11-29 19:28:36 UTC",
+  "steps": {
+    "health": {
+      "ok": true,
+      "r": {
+        "ok": true,
+        "agent": "ixbrowser-agent",
+        "version": 15
+      }
+    },
+    "opened": {
+      "ok": true,
+      "r": {
+        "ok": true,
+        "opened": [
+          {
+            "profile_id": 35,
+            "debugging_address": "127.0.0.1:35632",
+            "pid": 28520,
+            "open_time": "2026-11-30 03:25:32"
+          }
+        ],
+        "total": 1
+      }
+    },
+    "open": {
+      "ok": true,
+      "r": {
+        "ok": true,
+        "profile_id": 44,
+        "debugging_address": "127.0.0.1:50521"
+      }
+    },
+    "goto-home": {
+      "ok": true,
+      "r": {
+        "ok": true,
+        "title": "Instagram",
+        "url": "https://www.instagram.com/",
+        "profile_id": 44
+      }
+    },
+    "identity": {
+      "ok": true,
+      "r": {
+        "url": "https://www.instagram.com/",
+        "title": "Instagram",
+        "hasUser": false,
+        "snippet": "devonlashx\nchameleon.951509\nmorang_prerona__\nlabellabeauty.naples\nskinmetics.clinic\npeakbeautystudio\namandacarmo.pmu\nlannalashes\nlabellabeauty.naples\n•\n23h\nOriginal audio\n60\n1\n1\nlabellabeauty.naples\nI’ll give and update after ,but so far my skin feels SO GOOD #naplesflorida #explorepage✨ #swfl #peelseason #facials\nlannalashes\n•\n1d\n571\n7\n3\n35\nlannalashes\nDifferent shields, different results. 🤍\n..."
+      }
+    }
+  },
+  "was_open": false
+}

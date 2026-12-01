@@ -1,0 +1,23 @@
+{
+  "round": 111,
+  "ts": "2026-11-29 15:44:41 UTC",
+  "steps": {
+    "goto_notif": {
+      "ok": true,
+      "r": {
+        "ok": true,
+        "title": "Instagram",
+        "url": "https://www.instagram.com/notifications/",
+        "profile_id": 65
+      }
+    },
+    "url": {
+      "ok": true,
+      "r": "https://www.instagram.com/notifications/"
+    },
+    "notif_text": {
+      "ok": true,
+      "r": "This month\nWe weren't able to confirm your age. If you still want to update your birthday, you can try again in... more Nov 13\nrezazes\n liked your reel. Nov 09\nrezazes\n liked your reel. Nov 08\nrezazes\n liked your reel. Nov 08\nrezazes\n liked your reel. Nov 08\nrezazes\n liked your reel. Nov 08\neleanore.meyer.58\n liked your reel. Nov 07\nYou're now using a Meta Account on Instagram. Nov 05\nEarlier\nMeta Accounts are coming to Instagram. You'll be updated to yours soon. Oct 18\nSuggested for you\nmaryam.naseriaan\nمریم ناصریان هستم\nFollowing milad7r\nFollow\neltemas2aa\nآرامش\nSuggested for you\nFollow\nn_s_s3810\nاملاک رویایی شمال\nFollowing milad7r\nFollow\nhosseinariapoor\nHossein Ariapoor\nSuggested for you\nFollow\nakram__maftahi\nakrammaftahi\nSuggested for you\nFollow\nfarzane.nematii\nFarzane.nemati\nFollowing milad7r\nFollow\ninstagram\nInstagram\nFollowed by manavipour + 6 more\nFollow\nfatemeh_khademian25\nفاطمه خادمیان هستم\nFollowing milad7r\nFollow\nnaqme_navaie\nNaqme navaie\nFollowing milad7r\nFollow\nhmdslr65_\nحامدسالار\nSuggested for you\nFollow\nsomaye_ataee2040\nFollowing milad7r\nFollow\nfarnaz__asadiii\nFollowing milad7r\nFollow\nroham.shik.posh\nshikposh\nFollowing milad7r\nFollow\nsimin_derakhshandeh\nسیمین درخشنده‍‍⚕️\nFollowing milad7r\nFollow\nfarzanehzolfaghari_\nFarzaneh Zolfaghari\nSuggested for you\nFollow\ndil.an9920\nFollowing milad7r\nFollow\nidin_zareii\nidin_zarei\nFollowing milad7r\nFollow\nnorsa._mohamadi21\nnoras\nFollowing milad7r\nFollow\nshahin.sahandi\nFollowing milad7r\nFollow\nmon.adashti\nFollowing milad7r\nFo"
+    }
+  }
+}

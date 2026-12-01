@@ -1,7 +1,7 @@
 ---
 id: fb-dm-p65
 title: IG 私信 gaga（profile 65）每 60 分钟
-enabled: true
+enabled: false
 owner: goal:fb-agent
 mode: task
 schedule:
@@ -12,7 +12,7 @@ schedule:
 delivery:
   - chat_id: 07b61800-4784-4c95-a4fe-19ac1fd1c9f3
 metadata:
-  originating_chat_context_json: '{"chat_id":"07b61800-4784-4c95-a4fe-19ac1fd1c9f3","origin_provider":"main","chat_kind":"direct","event_kind":"message","require_mention":false,"device_id":"5b57f032-db35-4bd0-87bf-372f11c7df72"}'
+  originating_chat_context_json: '{"chat_id":"2e7b7db1-0363-40bc-8c95-f4cb3b432c25","origin_provider":"main","chat_kind":"direct","event_kind":"message","require_mention":false,"device_id":"5b57f032-db35-4bd0-87bf-372f11c7df72"}'
   presentation_locale: zh-CN
 ---
 【夜里窗口 2026-11-20 成安改定】只在北京时间 18:30–次日 06:00（美东 05:30–17:00）跑本轮；窗口外本轮直接结束，只写一句日志说明跳过，不开浏览器、不发任何内容、不碰账号。窗口内按下面流程跑。

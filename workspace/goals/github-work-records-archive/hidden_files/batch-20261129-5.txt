@@ -1,0 +1,3 @@
+workspace/goals/github-work-records-archive/hidden_files/stage-report-20261128.json
+workspace/goals/new-ig-account-content-operations/hidden_files/fb-warm_log.md
+workspace/goals/x/hidden_files/fb-lead-scan-log.md

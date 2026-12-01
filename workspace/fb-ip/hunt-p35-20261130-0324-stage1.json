@@ -1,0 +1,37 @@
+{
+  "round": 133,
+  "stage": 1,
+  "health": {
+    "ok": true,
+    "agent": "ixbrowser-agent",
+    "version": 15
+  },
+  "was_open": false,
+  "open": {
+    "ok": true,
+    "profile_id": 35,
+    "debugging_address": "127.0.0.1:35632"
+  },
+  "check": {
+    "ok": true,
+    "profile_id": 35,
+    "title": "Facebook",
+    "url": "https://www.facebook.com/",
+    "account_name": null,
+    "name_source": null,
+    "page_text_sample": " \n首页\n创建帖子\nBertie Harmony，分享你的新鲜事吧！\n创建快拍\n分享照片、视频或文字\n动态帖子\n在线状态指示标\n在线\nKelly Gowland\n2026年11月21日周六13:14\n11月21日13:14\n \n·\n5\n赞助内容\n广告带来客户，SaleSmartly 帮你接住！\nhttps://www.salesmartly.com\nHG Sports App",
+    "screenshot": "shots/profile_35.png",
+    "debugging_address": "127.0.0.1:35632"
+  },
+  "identity": {
+    "title": "Facebook",
+    "links": [
+      "https://www.facebook.com/profile.php?id=61591041951030",
+      "https://www.facebook.com/profile.php?id=61591041951030",
+      "https://www.facebook.com/profile.php?id=61591041951030&__cft__[0]=AZjTlJdlutl4WCxDjYyZ5dO23rlNN_qBKqzRh_qLLURLen-lsCSPXsgC1ptS3t9tJKkuIWKmR-GOk4mDzW1nPjyGbOIhuT-bF2ePUgteTvTO7DWwTnUC0l_1v_cwO8uO_XMw_SvRneem_eIeZZKwBygSzel5epTu90fVqRydFrtPBPExr5cIm924eD0S8Ankp1em2xAEvQGtRw&__tn__=%3C%3C%2CP-R",
+      "https://www.facebook.com/profile.php?id=61591041951030&__cft__[0]=AZjTlJdlutl4WCxDjYyZ5dO23rlNN_qBKqzRh_qLLURLen-lsCSPXsgC1ptS3t9tJKkuIWKmR-GOk4mDzW1nPjyGbOIhuT-bF2ePUgteTvTO7DWwTnUC0l_1v_cwO8uO_XMw_SvRneem_eIeZZKwBygSzel5epTu90fVqRydFrtPBPExr5cIm924eD0S8Ankp1em2xAEvQGtRw&__tn__=-UC%2CP-R"
+    ],
+    "composer": [],
+    "snippet": " \n首页\n创建帖子\nBertie Harmony，分享你的新鲜事吧！\n创建快拍\n分享照片、视频或文字\n动态帖子\nBertie Harmony\n2026年11月18日周三00:24\n11月18日00:24\n \n·\n分享对象： 公开\nConfidence in anti-aging comes from stable, natural and subtle changes\n#DrQinHao #MedicalAesthetics #Facelift #FaceliftSurgery #AntiAging #FaceLifting #NaturalFacelift … 展开\n0:01 / 0:11\n查看成效分析\n赞助内容\nHG Sports App\n抢先探索巴厘岛 ATHENE Villas Seseh\nhttps://inivie.com/athenevillaseseh"
+  }
+}

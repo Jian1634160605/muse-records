@@ -1,0 +1,28 @@
+{
+  "round": "2026-11-30 03:30",
+  "ts": "2026-11-29 19:30:00 UTC",
+  "steps": {
+    "goto-profile": {
+      "ok": true,
+      "r": {
+        "ok": true,
+        "title": "Instagram",
+        "url": "https://www.instagram.com/sarahcook6809/",
+        "profile_id": 44
+      }
+    },
+    "identity": {
+      "ok": true,
+      "r": {
+        "url": "https://www.instagram.com/sarahcook6809/",
+        "title": "Instagram",
+        "og": "Dr. Qin Hao (@sarahcook6809) • Instagram photos and videos",
+        "h2": [
+          "sarahcook6809"
+        ],
+        "hasUser": true,
+        "snippet": "Note...\nsarahcook6809\nDr. Qin Hao\n6 posts\n11 followers\n15 following\nPlastic Surgeon • \nAI-generated profile\nFacial anti-aging plastic surgeon\n12 years of experience | 8000+ cases\nShanghai\nEdit profile\nView archive\nNew\nMeta\nAbout\nBlog\nJobs\nHelp\nAPI\nPrivacy\nConsumer Health Privacy\nTerms\nLocations\nPopular\nInstagram Lite\nMeta AI\nMuse\nThreads\nContact Uploading & Non-Users\nMeta Verified\nEnglish\nAfrikaans\nالعربية\nČeština\nDansk\nDeutsch\nΕλληνικά\nEnglish\nEnglish (UK)\nEspañol (España)\nEspañol\nفارسی\nSuomi\nFrançais\nעברית\nBahasa Indonesia\nItaliano\n日本語\n한국어\nBahasa Melayu\nNorsk\nNederlands\nPolski\nPortuguês (Bra"
+      }
+    }
+  }
+}

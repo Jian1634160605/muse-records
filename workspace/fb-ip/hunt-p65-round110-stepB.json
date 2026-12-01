@@ -1,0 +1,18 @@
+{
+  "round": 110,
+  "ts": "2026-11-29 14:43:19 UTC",
+  "steps": {
+    "url": {
+      "ok": true,
+      "r": "https://www.instagram.com/direct/general/"
+    },
+    "title": {
+      "ok": true,
+      "r": "Instagram • Messages"
+    },
+    "body_snippet": {
+      "ok": true,
+      "r": "gaga5456\nFirst note in a while...\nYour note\nMessages\nRequests\nChats will appear here after you send or receive a message\nYour messages\nSend a message to start a chat.\nSend message\nTurn on Notifications\nKnow right away when people follow you or like and comment on your photos.\nTurn On\nNot Now"
+    }
+  }
+}

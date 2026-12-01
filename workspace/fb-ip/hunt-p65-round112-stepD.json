@@ -1,0 +1,18 @@
+{
+  "round": 112,
+  "ts": "2026-11-29 16:46:40 UTC",
+  "steps": {
+    "goto_notif": {
+      "ok": false,
+      "err": "调用 POST /goto 失败（curl 18）：curl: (18) transfer closed with 103 bytes remaining to read\n"
+    },
+    "url": {
+      "ok": true,
+      "r": "https://www.instagram.com/notifications/"
+    },
+    "notif_text": {
+      "ok": true,
+      "r": "This month\nWe weren't able to confirm your age. If you still want to update your birthday, you can try again in... more Nov 13\nrezazes\n liked your reel. Nov 09\nrezazes\n liked your reel. Nov 08\nrezazes\n liked your reel. Nov 08\nrezazes\n liked your reel. Nov 08\nrezazes\n liked your reel. Nov 08\neleanore.meyer.58\n liked your reel. Nov 07\nYou're now using a Meta Account on Instagram. Nov 05\nEarlier\nMeta Accounts are coming to Instagram. You'll be updated to yours soon. Oct 18\nSuggested for you\nermya._kh\n\nFollowing milad7r\nFollow\namir__hamzeh__86aa\n«    »\nSuggested for you\nFollow\na.zakipur\nesrafil.zakipur\nSuggested for you\nFollow\nhosseinariapoor\nHossein Ariapoor\nSuggested for you\nFollow\nvazifedan_sadegh\nصادق وظيفه دان\nSuggested for you\nFollow\nmibinam\n \nSuggested for you\nFollow\nmehransabonchyan\nMEHRAN_SABONCHYAN\nSuggested for you\nFollow\nfjkohan17\nFarbod Kohan\nSuggested for you\nFollow\nali_bakhtiarisaber\nAli\nSuggested for you\nFollow\nfladisworld\nfladis❄️\nSuggested for you\nFollow\ner_.md\nErfan Md\nSuggested for you\nFollow\namirhossein_r99\namirhossein.Royanian\nSuggested for you\nFollow\nsahar.moradii176\nFollowing milad7r\nFollow\nsnchwly2722\nعباس سنچولی\nSuggested for you\nFollow\nbaran64580\nbaran\nSuggested for you\nFollow\nshokrei.kh\nشکری\nFollowing milad7r\nFollow\nsaeed13688___\nsaeed11111\nSuggested for you\nFollow\nhasanjafari1455\nhasan\nSuggested for you\nFollow\nidin_zareii\nidin_zarei\nFollowing milad7r\nFollow\nali.akbar.hasanpor\nعلی\nFollowing milad7r\nFollow\nmanigeh.toe2022\nSuggested for you\nFollow\nnahal_"
+    }
+  }
+}

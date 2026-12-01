@@ -1,0 +1,23 @@
+{
+  "round": 110,
+  "ts": "2026-11-29 14:43:58 UTC",
+  "steps": {
+    "goto_notif": {
+      "ok": true,
+      "r": {
+        "ok": true,
+        "title": "Instagram",
+        "url": "https://www.instagram.com/notifications/",
+        "profile_id": 65
+      }
+    },
+    "url": {
+      "ok": true,
+      "r": "https://www.instagram.com/notifications/"
+    },
+    "notif_text": {
+      "ok": false,
+      "err": "POST /eval 失败：'utf-8' codec can't encode character '\\ud83d' in position 1625: surrogates not allowed"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "round": 115,
+  "ts": "2026-11-29 21:43:39 UTC",
+  "open": {
+    "ok": true,
+    "r": {
+      "ok": true,
+      "profile_id": 65,
+      "debugging_address": "127.0.0.1:41028"
+    }
+  },
+  "is_open_after": true
+}

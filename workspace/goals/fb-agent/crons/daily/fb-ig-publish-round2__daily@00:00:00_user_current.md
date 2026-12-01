@@ -1,7 +1,7 @@
 ---
 id: fb-ig-publish-round2
 title: FB/IG 发布第 2 轮（00:00）
-enabled: true
+enabled: false
 owner: goal:fb-agent
 mode: task
 schedule:
@@ -13,7 +13,7 @@ delivery:
   - chat_id: 07b61800-4784-4c95-a4fe-19ac1fd1c9f3
 metadata:
   tags: [cron:exact-time]
-  originating_chat_context_json: '{"chat_id":"07b61800-4784-4c95-a4fe-19ac1fd1c9f3","origin_provider":"main","chat_kind":"direct","event_kind":"message","require_mention":false}'
+  originating_chat_context_json: '{"chat_id":"2e7b7db1-0363-40bc-8c95-f4cb3b432c25","origin_provider":"main","chat_kind":"direct","event_kind":"message","require_mention":false,"device_id":"5b57f032-db35-4bd0-87bf-372f11c7df72"}'
   presentation_locale: zh-CN
 ---
 今晚 00:00 发布轮次（第 2 条/号）。先读 `~/workspace/fb-ip/publish-plan-20261125-night.md` 的分配表，按第二轮 00:00 那一节给各号发第 2 条 FB/IG Reel（实发 10 条；FB：Victoria p2、Jusa p5、Oe p38、Ejje p67、p102、p103、p106、p108；IG：sarah p44、gaga p65；Lark p32 待验证空着，p109 03-hook 昨晚已发今晚排除，Bertie p35 通道故障今晚 0 条）。今晚两轮共重发 21 条（22:00 轮 11 条、00:00 轮 10 条）。同一账号今晚不得重复发 22:00 那条。

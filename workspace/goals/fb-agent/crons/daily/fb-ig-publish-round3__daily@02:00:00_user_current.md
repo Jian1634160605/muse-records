@@ -1,7 +1,7 @@
 ---
 id: fb-ig-publish-round3
 title: FB/IG 发布第 3 轮（02:00，钩子起号轮）
-enabled: true
+enabled: false
 owner: goal:fb-agent
 mode: task
 schedule:
@@ -12,7 +12,7 @@ delivery:
   - chat_id: 07b61800-4784-4c95-a4fe-19ac1fd1c9f3
 metadata:
   tags: [cron:exact-time]
-  originating_chat_context_json: '{"chat_id":"07b61800-4784-4c95-a4fe-19ac1fd1c9f3","origin_provider":"main","chat_kind":"direct","event_kind":"message","require_mention":false,"device_id":"5b57f032-db35-4bd0-87bf-372f11c7df72"}'
+  originating_chat_context_json: '{"chat_id":"2e7b7db1-0363-40bc-8c95-f4cb3b432c25","origin_provider":"main","chat_kind":"direct","event_kind":"message","require_mention":false,"device_id":"5b57f032-db35-4bd0-87bf-372f11c7df72"}'
   presentation_locale: zh-CN
 ---
 今晚 02:00 发布轮次（第 3 条/号，钩子起号轮）。先读 `~/workspace/fb-ip/hook-batch-20261124.md` 第三轮表和 `~/workspace/fb-ip/publish-plan-20261124-night.md`。按钩子表给 12 个号各发 1 条 FB/IG Reel（FB 10 个：Victoria p2、Jusa p5、Lark p32、Oe p38、Ejje p67、p102、p103、p106、p108、p109；IG 2 个：sarah p44、gaga p65；Bertie p35 通道故障今晚 0 条；p130 今晚不排）。

@@ -1,0 +1,27 @@
+{
+  "round": 112,
+  "ts": "2026-11-29 16:45:42 UTC",
+  "steps": {
+    "goto_profile": {
+      "ok": true,
+      "r": {
+        "ok": true,
+        "title": "Instagram",
+        "url": "https://www.instagram.com/gaga5456/",
+        "profile_id": 65
+      }
+    },
+    "url": {
+      "ok": true,
+      "r": "https://www.instagram.com/gaga5456/"
+    },
+    "profile_header": {
+      "ok": true,
+      "r": "Note...\ngaga5456\nDr. Qin Hao\n18 posts\n0 followers\n46 following\nAI-generated profile\nDr. Qin Hao\nRhinoplasty Specialist\nShanghai\nEdit profile\nView archive\nNew"
+    },
+    "body_top": {
+      "ok": false,
+      "err": "调用 POST /eval 失败（curl 18）：curl: (18) transfer closed with 1182 bytes remaining to read\n"
+    }
+  }
+}

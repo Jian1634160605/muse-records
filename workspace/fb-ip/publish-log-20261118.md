@@ -692,3 +692,55 @@
 - **今晚合计**：三轮 1/33 发出（22:00 轮 1/8、00:00 轮 0/10、本轮 0/12）。R1+R2 落下的 17 条仍在备用档，留明天按新计划排；钩子轮需先走完重剪→E07 90 分→成安看成片三步，才能排下一轮。
 - p109 自评复查：本轮无发布动作，自评复查仍为未确认（Reel 1601676521710810），留待下次有发布动作的轮次复查、不重发。
 - 探针：~/workspace/ixbrowser-driver/flows/check_hook3_20261129.ps1（结果文件在用户电脑 D:\ixbrowser-agent\uploads\check_hook3_20261129.txt）。
+
+## ✅ 今晚 22:00 第 1 条/号轮次（2026-11-29 22:02–22:22，v4 + IG 脚本 + r1_run_20261125 驱动）— 1/7 发出
+
+- **结果：1/7**。本轮按 `publish-plan-20261129-night.md` R1 跑 7 条（非 20261125 表的 11 条）：Oe p38（f2-20261123）、p103（starface-04）、p109（starface-05）已于 2026-11-27 22:00 轮发出，按 7 天不重复规则跳过；Ejje p67（r1-20261123）已于 2026-11-28 22:00 轮发出（reel 1875369306979469），同样跳过；Lark p32 按计划空着（身份验证仍未确认解除，最后已知状态 11-27 15:33 主页仍受限）；Bertie p35 通道故障，0 条。
+- **发前预检**：8765 /health 通（v15，首探即通），8766 未验；默认分组 14 号无变化；11 个视频 ffprobe 全过（各 1 视频轨 + 1 音频轨）；7 条文案本地核对齐全非空。⚠️ 预检插曲：v15 /upload 落点已变（`C:\Users\Administrator\AppData\Local\IXAgent\<会话id>\uploads`，不再是 `D:\ixbrowser-agent\uploads`），须用 upload 返回的绝对路径跑脚本；另 PowerShell 默认执行策略禁脚本，须加 `-ExecutionPolicy Bypass`。ffprobe 脚本按此改法重跑，全过。
+- **已发出（1 条，通知 + 文案均核验）**：
+  - Jusa p5（04 鼻子术后即刻）：https://www.facebook.com/reel/1522070143106921（通知 "Your reel is published"；文案直进核验 found=True；**自评未确认**：Reel 页评论框始终不渲染，labels 为空，点 Comment 展开后仍无框，属已知系统性问题，留有发布动作的轮次复查、不重发）。⚠️ 注意：轮内首次核验时 notifs=0（通知延迟约 3 分钟），轮后 22:20 verify-only 复核才刷出新通知（notif_id 1795961295215954）并确认发出；**点过 Post 的条目，轮内判失败后必须先做 verify-only 复核再进备用档，防重复发布**。
+- **失败 6 条，留 02:00 备用档补发，本轮未重试**：
+  - Victoria p2（03b 口播）：❌ 视频已挂，上传 180 秒超时未完成
+  - sarah p44（IG 01-f2）：❌ 约 44 秒即 publish rc=1，未进发布步
+  - gaga p65（IG r1-20261123）：❌ 约 46 秒即 publish rc=1，未进发布步
+  - p102（n1-20261123）：❌ 视频已挂，上传 180 秒超时未完成
+  - p106（f1-20261123）：❌ 视频已挂，上传 180 秒超时未完成（本轮第 3 起上传超时）
+  - p108（05 面诊长片）：❌ 约 38 秒即 publish rc=1，未进上传步（未挂视频）
+- **p106 R2 条件已判定**：R1 的 f1 今晚又没发出去，按计划 R2 p106 位仍为 02a Hafez，01b 继续顺延到明晚。
+- **残留窗口**：轮后仍开着 p2、p32、p44、p65、p108（p32 00:19、p65 11-28 23:46、p108 11-28 22:31 为旧遗留；p2、p44 为本轮开的），R2 轮复用或关闭。
+- **待 02:00 备用档**：本轮 6 条 + 00:00 轮 10 条共 16 条（Lark 2 条待验证、p109 03-hook 已发排除；Jusa 04 已发，不补）。
+- 完整逐条日志：~/workspace/goals/fb-agent/hidden_files/r1-20261129.log；任务表：~/workspace/ixbrowser-driver/flows/r1_jobs_20261125.json；驱动：r1_run_20261125.py + r1_run_20261129.sh；ffprobe 脚本：ffprobe_r1_20261128.ps1（经 v15 新上传路径 + Bypass 执行策略重跑）。
+
+## ✅ 今晚 00:00 第 2 条/号轮次（2026-11-30 00:02–00:36，v4 + IG 脚本 + r2_run_20261125 驱动）— 轮内 0/10，复核后 3/10 发出
+
+- **结果：3/10**。轮内 10 条全部判失败，但轮后 verify-only 复核证实其中 3 条其实已发出（通知延迟）：Jusa、Oe、Ejje。另 7 条确认未发出，留 02:00 备用档补发，本轮未重试、未拿原片凑数。
+- **发前预检**：8765 /health 通（v15，首探即通）；默认分组 14 号无变化；9 个去重视频 ffprobe 全过（各 1 视频轨 + 1 音频轨）；9 个文案齐全非空；Lark 按计划空着（身份验证仍未确认解除，最后已知状态 11-27 15:33 主页仍受限）；Bertie p35 通道故障，0 条；p109 03-hook 已发排除；p106 按条件仍为 02a Hafez（R1 的 f1 今晚又没发出去，01b 继续顺延）。
+- **已发出（3 条，均经通知 + 文案核验）**：
+  - Jusa p5（03-hook）：https://www.facebook.com/reel/2851016345294680/ （Post 00:07:33 点过，轮内通知 0 条判失败；轮后 00:37 复核刷出新通知 notif_id 1795968470938481。⚠️ 文案直进核验两次均未确认：Reel 页两次都未渲染出 Reel 内容（第二次只读到 860 字首页 chrome），发前填文案回读已核验通过；文案可见性留有发布动作的轮次再查，不重发。**自评未确认**：评论框始终不渲染，留后轮复查、不重发）
+  - Oe p38（05 面诊长片）：https://www.facebook.com/reel/1152899220525519/ （Post 00:12:19 点过，轮内 verify 报无输出；轮后复核刷出新通知 notif_id 1795968755485407，文案直进核验 found=True。**自评未确认**：评论框 labels 为空，留后轮复查、不重发）
+  - Ejje p67（03b 口播）：https://www.facebook.com/reel/1519504780051810/ （Post 00:18:23 点过，轮内通知 0 条判失败；verify-only 两次报无输出，改 diag_reel_notifs 直查通知页找到 1 条 "Your reel is published"（notif_id 1795969117847649，28 分钟前，正对 Post 时间），permalink 文案核验 found=True（"Dr. Qin Hao on what makes a natural result — structure first, balance always…"，165 观看/4 评论），permalink 二次解析取到 Reel ID。**自评未确认**：评论框只读到别人的 "Write to BaBloo Angal"，留后轮复查、不重发）
+- **失败 7 条，留 02:00 备用档补发，本轮未重试**：
+  - Victoria p2（starface-03）：❌ 上传 180 秒超时未完成（state eval 连报 curl 18/52）
+  - sarah p44（IG 03b 口播）：❌ 约 66 秒即 publish rc=1，未进发布步
+  - gaga p65（IG 06 鼻子前后对比）：❌ 约 66 秒即 publish rc=1，未进发布步
+  - p102（starface-01）：❌ 上传 180 秒超时未完成
+  - p103（N1 v4 恢复期）：❌ 上传完成、到了文案页，填文案时异常退出，未点 Post
+  - p106（02a Hafez）：❌ 上传 180 秒超时未完成（state eval curl 18）
+  - p108（starface-06）：❌ 约 55 秒即 publish rc=1，未进上传步
+- **核验教训（再记一次）**：FB 通知延迟约 3–30 分钟，轮内判失败的三条其实都发出去了——点过 Post 的条目必须轮后 verify-only 复核，复核无输出时改 diag_reel_notifs 直查通知页，绝不能直接进备用档重发。另：facebook-cli 未连接（connector not connected），本轮无法用 CLI 复核。
+- **agent 状态**：8765 v15 全轮可用但间歇抖动（curl 18/52 多次出现，复核阶段亦然）；8766 未验。残留窗口已清理：p32、p44、p65、p103、p108 已关，p67 进程已不在（close 报 1009）；轮后新开的 p2、p35 为其他任务的窗口，未动。
+- **待 02:00 备用档**：本轮 7 条 + 22:00 轮 6 条共 13 条（Lark 2 条待验证、p109 03-hook 已发排除；Jusa 04、Jusa 03-hook、Oe 05、Ejje 03b 已发，不补）。⚠️ 注意：02:00 备用档目前没有定时任务兜底，需另设 fb-ig-publish-round3 或人工补发。
+- 完整逐条日志：~/workspace/goals/fb-agent/hidden_files/r2-20261130.log；任务表：~/workspace/ixbrowser-driver/flows/r2_jobs_20261125.json（p106 已按条件换 02a）；驱动：r2_run_20261125.py + r2_runner_20261130.py；本轮 ffprobe 脚本：ffprobe_r2_20261130.ps1。
+
+## ❌ 今晚 02:00 第 3 条/号轮次（钩子起号轮，2026-11-30 02:00–02:10）— 0/12 发出，钩子版未就绪
+
+- **结果：0/12**。12 个位全部空着，无任何一条发出；无 Reel 链接、无通知、无自评评论。本轮未重试、未拿原片凑数、未把草稿文案当成片用。
+- **原因（三重缺失，与 11-25、11-26、11-27、11-28、11-29 五晚 02:00 轮相同状态，未变）**：
+  1. 钩子版视频文件不存在：用户电脑实查（Desktop 递归 + 秦浩视频树）：*hook* 命中全是旧物（03-hook-10s / 05-hook-10s，11-20 已用过；ffmpeg_hook*.log、hook*.png 封面帧，11-20/23）；秦浩视频树内 2026-11-24 之后修改的 mp4 为 0 个，11-29 之后亦为 0 个。
+  2. 钩子版文案不存在：captions/ 内 12 个钩子文案全缺（fb03-hook、fb04-hook、mv-01-f2-hook、f2-20261123-hook、r1-20261123-hook、fb01-hook、n2-20261123-hook、starface-01-hook、starface-04-hook、f1-20261123-hook、fb05-hook、mv-03-hook-hook，本轮本地实查确认仍不存在）；仅有的 11-26 白天文案草稿 captions/hook-batch-20261126-draft.md 明确标注"草稿，未过 E07、成安未看过成片，不许直接排进发布"。
+  3. E07 评分不存在：全工作区无任何钩子版打分记录（E07 评审文件最新仍为 2026-11-23 的 starface/r2 评审）。
+- **agent 状态**：本轮 02:0x 核验 8765 首探 curl 52 空回复、重试后恢复（v15）；8766 三次探针全 curl 52 空回复，仍断。agent 间歇抖动仍在，但本轮 0 发出与 agent 无关，是内容未就绪。未 open/close 任何发布用 profile，无重复发布风险。
+- **按号空位（12 个）**：Victoria p2（03 口播 H5）、Jusa p5（04 H2）、Lark p32（01-f2 H4；身份验证仍未确认解除，最后已知状态 11-27 15:33 主页仍受限）、Oe p38（f2 H3）、Ejje p67（r1 H6）、sarah p44（01 H9）、gaga p65（n2 H1）、p102（starface-01 H5）、p103（starface-04 H9）、p106（f1 H4）、p108（05 H7）、p109（03-hook H10）。Bertie p35 上传通道故障，0 条；p130 今晚不排。
+- **今晚合计**：三轮 4/30 发出（22:00 轮 1/7、00:00 轮 3/10、本轮 0/12）。R1+R2 落下的 13 条仍在备用档，留明天按新计划排；钩子轮需先走完重剪→E07 90 分→成安看成片三步，才能排下一轮。
+- p109 自评复查：本轮无发布动作，自评复查仍为未确认（Reel 1601676521710810），留待下次有发布动作的轮次复查、不重发。
+- 探针：~/workspace/ixbrowser-driver/flows/check_hook3_20261130.ps1（结果文件在用户电脑 D:\ixbrowser-agent\uploads\check_hook3_20261130.txt，本地副本 /tmp/check_hook3_20261130.txt）。

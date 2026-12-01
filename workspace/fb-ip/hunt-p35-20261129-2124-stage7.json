@@ -1,0 +1,88 @@
+{
+  "round": 127,
+  "stage": 7,
+  "opened_before": {
+    "ok": true,
+    "opened": [
+      {
+        "profile_id": 2,
+        "debugging_address": "127.0.0.1:33790",
+        "pid": 31456,
+        "open_time": "2026-11-29 21:27:06"
+      },
+      {
+        "profile_id": 32,
+        "debugging_address": "127.0.0.1:22130",
+        "pid": 27216,
+        "open_time": "2026-11-29 00:19:55"
+      },
+      {
+        "profile_id": 35,
+        "debugging_address": "127.0.0.1:36578",
+        "pid": 14320,
+        "open_time": "2026-11-29 21:25:56"
+      },
+      {
+        "profile_id": 44,
+        "debugging_address": "127.0.0.1:4767",
+        "pid": 42568,
+        "open_time": "2026-11-29 21:26:47"
+      },
+      {
+        "profile_id": 65,
+        "debugging_address": "127.0.0.1:38067",
+        "pid": 31276,
+        "open_time": "2026-11-28 23:46:07"
+      },
+      {
+        "profile_id": 108,
+        "debugging_address": "127.0.0.1:44430",
+        "pid": 44796,
+        "open_time": "2026-11-28 22:31:02"
+      }
+    ],
+    "total": 6
+  },
+  "close": {
+    "ok": true,
+    "profile_id": 35,
+    "closed": true
+  },
+  "opened_after": {
+    "ok": true,
+    "opened": [
+      {
+        "profile_id": 2,
+        "debugging_address": "127.0.0.1:33790",
+        "pid": 31456,
+        "open_time": "2026-11-29 21:27:06"
+      },
+      {
+        "profile_id": 32,
+        "debugging_address": "127.0.0.1:22130",
+        "pid": 27216,
+        "open_time": "2026-11-29 00:19:55"
+      },
+      {
+        "profile_id": 44,
+        "debugging_address": "127.0.0.1:4767",
+        "pid": 42568,
+        "open_time": "2026-11-29 21:26:47"
+      },
+      {
+        "profile_id": 65,
+        "debugging_address": "127.0.0.1:38067",
+        "pid": 31276,
+        "open_time": "2026-11-28 23:46:07"
+      },
+      {
+        "profile_id": 108,
+        "debugging_address": "127.0.0.1:44430",
+        "pid": 44796,
+        "open_time": "2026-11-28 22:31:02"
+      }
+    ],
+    "total": 5
+  },
+  "is_open_after": false
+}
