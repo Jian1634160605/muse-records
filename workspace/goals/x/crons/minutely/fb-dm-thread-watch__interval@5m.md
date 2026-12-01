@@ -1,7 +1,7 @@
 ---
 id: fb-dm-thread-watch
 title: FB 私信线程盯回复（Anne/Judi）
-enabled: true
+enabled: false
 owner: goal:x
 mode: task
 schedule:
@@ -14,7 +14,7 @@ delivery:
   - chat_id: 2e7b7db1-0363-40bc-8c95-f4cb3b432c25
 metadata:
   tags: [cron:automatic-interval-anchor]
-  originating_chat_context_json: '{"chat_id":"07b61800-4784-4c95-a4fe-19ac1fd1c9f3","origin_provider":"main","chat_kind":"direct","event_kind":"message","require_mention":false,"device_id":"5b57f032-db35-4bd0-87bf-372f11c7df72"}'
+  originating_chat_context_json: '{"chat_id":"2e7b7db1-0363-40bc-8c95-f4cb3b432c25","origin_provider":"main","chat_kind":"direct","event_kind":"message","require_mention":false,"device_id":"5b57f032-db35-4bd0-87bf-372f11c7df72"}'
   presentation_locale: zh-CN
 ---
 【夜里窗口 2026-11-20 成安改定】本任务只在北京时间 18:30–次日 06:00（美东 05:30–17:00）发送任何私信或跟进；窗口外本轮只读不发：照常读线程、记台账、做新好友筛查记录，但不发送任何消息、不发首条、不发跟进、不发激活；客户新回复的接话也等到窗口内再发。窗口内按下面流程跑。
