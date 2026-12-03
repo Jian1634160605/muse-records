@@ -1,0 +1,163 @@
+{
+  "ok": true,
+  "pdf": "/home/hatch/workspace/goals/facebook-page-paid-ads/files/fb-toufang-luoji/fb-toufang-luoji.pdf",
+  "pages": 0,
+  "pngs": [],
+  "fonts": {
+    "missing": [],
+    "unused": [],
+    "used": [
+      "Noto Sans CJK SC"
+    ],
+    "expected": [
+      "Noto Sans CJK SC:400",
+      "Noto Sans CJK SC:700"
+    ]
+  },
+  "overflow": [],
+  "text_floor": [
+    {
+      "index": 0,
+      "runs": [
+        {
+          "pt": 8.5,
+          "chars": 3,
+          "max_node_chars": 3,
+          "sample": "1 / 3"
+        },
+        {
+          "pt": 9.5,
+          "chars": 98,
+          "max_node_chars": 25,
+          "sample": "成安专用 · 2026年12月1日 · 只讲逻辑，细节另备"
+        },
+        {
+          "pt": 10,
+          "chars": 136,
+          "max_node_chars": 29,
+          "sample": "概念"
+        },
+        {
+          "pt": 10.5,
+          "chars": 273,
+          "max_node_chars": 72,
+          "sample": "1 定目标"
+        },
+        {
+          "pt": 11.5,
+          "chars": 139,
+          "max_node_chars": 121,
+          "sample": "总纲只有一句：投放只认合格客资成本。"
+        },
+        {
+          "pt": 12,
+          "chars": 27,
+          "max_node_chars": 21,
+          "sample": "从测品到放量的一条链：先把账算对，再谈技巧"
+        },
+        {
+          "pt": 14.5,
+          "chars": 26,
+          "max_node_chars": 13,
+          "sample": "整条链是串起来的，不是散点"
+        },
+        {
+          "pt": 24,
+          "chars": 6,
+          "max_node_chars": 6,
+          "sample": "FB 投放逻辑"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "runs": [
+        {
+          "pt": 8.5,
+          "chars": 3,
+          "max_node_chars": 3,
+          "sample": "2 / 3"
+        },
+        {
+          "pt": 10,
+          "chars": 74,
+          "max_node_chars": 26,
+          "sample": "品线"
+        },
+        {
+          "pt": 10.5,
+          "chars": 709,
+          "max_node_chars": 164,
+          "sample": "拉皮和隆鼻是两笔独立的账：受众年龄不同、决策周期不同、素材也不同。混在一个广告里"
+        },
+        {
+          "pt": 11.5,
+          "chars": 15,
+          "max_node_chars": 15,
+          "sample": "地区按成本排序，不按想当然排序"
+        },
+        {
+          "pt": 14.5,
+          "chars": 50,
+          "max_node_chars": 18,
+          "sample": "第二步：品线、人群、地区必须分开"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "runs": [
+        {
+          "pt": 8.5,
+          "chars": 3,
+          "max_node_chars": 3,
+          "sample": "3 / 3"
+        },
+        {
+          "pt": 9.5,
+          "chars": 39,
+          "max_node_chars": 39,
+          "sample": "成安建好后说一声，Muse 去成安自己的 Chrome 里逐项核对，核对通过再放"
+        },
+        {
+          "pt": 10,
+          "chars": 289,
+          "max_node_chars": 36,
+          "sample": "层级"
+        },
+        {
+          "pt": 10.5,
+          "chars": 519,
+          "max_node_chars": 96,
+          "sample": "只看第一层会买到一堆闲聊。两个成本要连着看：对话便宜但合格率低，等于没便宜。"
+        },
+        {
+          "pt": 14.5,
+          "chars": 47,
+          "max_node_chars": 19,
+          "sample": "第五步：判读只看两层，动作分测品和放量"
+        }
+      ]
+    }
+  ],
+  "image_resolution": [
+    {
+      "index": 0,
+      "images": []
+    },
+    {
+      "index": 1,
+      "images": []
+    },
+    {
+      "index": 2,
+      "images": []
+    }
+  ],
+  "geometry": {
+    "failures": [],
+    "advisories": []
+  },
+  "gate_failures": [],
+  "advisories": []
+}

@@ -3,7 +3,7 @@ display_name: 余家杰
 first_name: 家杰
 last_name: 余
 summary: Member of the user's 海外6组 team; a newcomer in cold start asking about traffic growth and content direction (copying viral hits vs original design).
-rank: 9
+rank: 8
 updated: 2026-10-19
 ---
 

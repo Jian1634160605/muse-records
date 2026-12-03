@@ -3,7 +3,7 @@ display_name: 蔡浩
 first_name: 浩
 last_name: 蔡
 summary: Doctor whose IP accounts members of the user's 海外6组 team run; the user's week-3 notes name him explicitly distinct from 秦浩.
-rank: 11
+rank: 15
 updated: 2026-10-20
 ---
 

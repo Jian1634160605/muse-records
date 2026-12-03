@@ -3,7 +3,7 @@ display_name: "Victoria Maizie"
 first_name: "Victoria"
 last_name: "Maizie"
 summary: "FB doctor-IP account on Page Dr.qh88, ixBrowser profile 2, facelift line; user halted fingerprint-browser control 2026-11-30 — DMs unreadable and tonight's publishing rounds will not run."
-rank: 25
+rank: 29
 updated: "2026-11-30"
 ---
 

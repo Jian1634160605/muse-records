@@ -2,7 +2,7 @@
 display_name: "ResilientFerret639"
 first_name: "ResilientFerret639"
 summary: "Comment-thread contact — collection-table #874; cost follow-up, then seeing a surgeon on the 30th; Victoria followed up 2026-11-17, no DM yet."
-rank: 275
+rank: 279
 updated: "2026-11-17"
 ---
 

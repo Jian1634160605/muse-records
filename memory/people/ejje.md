@@ -2,7 +2,7 @@
 display_name: "Ejje"
 first_name: "Ejje"
 summary: "FB doctor-IP account, ixBrowser profile 67, nose line since 2026-11-19; produced qualified lead #4 (Vincent Lubis), landed 2026-11-25; published in the 2026-11-20/21 and 2026-11-23 night video rounds."
-rank: 21
+rank: 25
 updated: "2026-11-25"
 ---
 

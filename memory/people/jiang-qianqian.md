@@ -3,7 +3,7 @@ display_name: 江茜茜
 first_name: 茜茜
 last_name: 江
 summary: Member of the user's 海外6组 team; the team's stable lead producer (6 leads, 3 qualified, 3 invitations in the 2026-10-19 weekly report).
-rank: 5
+rank: 6
 updated: 2026-10-20
 ---
 
