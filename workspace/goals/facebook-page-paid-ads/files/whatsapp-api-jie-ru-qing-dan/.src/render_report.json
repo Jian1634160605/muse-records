@@ -1,0 +1,294 @@
+{
+  "ok": true,
+  "pdf": "/home/hatch/workspace/goals/facebook-page-paid-ads/files/whatsapp-api-jie-ru-qing-dan/whatsapp-api-jie-ru-qing-dan.pdf",
+  "pages": 0,
+  "pngs": [],
+  "fonts": {
+    "missing": [],
+    "unused": [],
+    "used": [
+      "Noto Sans CJK SC",
+      "Noto Sans Mono CJK SC",
+      "DejaVu Sans"
+    ],
+    "expected": [
+      "Noto Sans CJK SC:400",
+      "Noto Sans CJK SC:700"
+    ]
+  },
+  "overflow": [],
+  "text_floor": [
+    {
+      "index": 0,
+      "runs": [
+        {
+          "pt": 9.5,
+          "chars": 109,
+          "max_node_chars": 109,
+          "sample": "用途：Facebook 广告把客户引到 WhatsApp，后续量可能涨到一天几百"
+        },
+        {
+          "pt": 10.5,
+          "chars": 492,
+          "max_node_chars": 150,
+          "sample": "1. 自研就走 Cloud API。"
+        },
+        {
+          "pt": 12,
+          "chars": 36,
+          "max_node_chars": 36,
+          "sample": "给技术看的自研接入版：自己接 Meta 官方 Cloud API，不找服务商代接"
+        },
+        {
+          "pt": 14,
+          "chars": 6,
+          "max_node_chars": 6,
+          "sample": "先说清三件事"
+        },
+        {
+          "pt": 24,
+          "chars": 23,
+          "max_node_chars": 23,
+          "sample": "WhatsApp Business API 接入清单"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "runs": [
+        {
+          "pt": 9.8,
+          "chars": 655,
+          "max_node_chars": 123,
+          "sample": "要备什么"
+        },
+        {
+          "pt": 10.5,
+          "chars": 150,
+          "max_node_chars": 105,
+          "sample": "卡点基本不在写代码，而在验证和号码。下面这张表备齐了再动手，能少来回好几趟。"
+        },
+        {
+          "pt": 14,
+          "chars": 11,
+          "max_node_chars": 11,
+          "sample": "一、开工前要备齐的东西"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "runs": [
+        {
+          "pt": 8.8,
+          "chars": 506,
+          "max_node_chars": 94,
+          "sample": "https://developers.facebook.com/docs/wha"
+        },
+        {
+          "pt": 9.5,
+          "chars": 117,
+          "max_node_chars": 117,
+          "sample": "补充两页：消息模板看文档站里的 Message Templates（模板）章节；"
+        },
+        {
+          "pt": 9.8,
+          "chars": 136,
+          "max_node_chars": 26,
+          "sample": "看什么"
+        },
+        {
+          "pt": 10.5,
+          "chars": 72,
+          "max_node_chars": 72,
+          "sample": "技术只盯下面这几个官方入口就够了，其余都是围绕它们的子页面。地址按 Meta 开"
+        },
+        {
+          "pt": 14,
+          "chars": 8,
+          "max_node_chars": 8,
+          "sample": "二、官方文档地图"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "runs": [
+        {
+          "pt": 9,
+          "chars": 55,
+          "max_node_chars": 28,
+          "sample": "whatsapp_business_messaging"
+        },
+        {
+          "pt": 10.5,
+          "chars": 503,
+          "max_node_chars": 129,
+          "sample": "建 App，加 WhatsApp 产品。"
+        },
+        {
+          "pt": 11,
+          "chars": 4,
+          "max_node_chars": 1,
+          "sample": "1"
+        },
+        {
+          "pt": 14,
+          "chars": 11,
+          "max_node_chars": 11,
+          "sample": "三、接入步骤：8 步走完"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "runs": [
+        {
+          "pt": 9,
+          "chars": 44,
+          "max_node_chars": 25,
+          "sample": "X-Hub-Signature-256"
+        },
+        {
+          "pt": 10.5,
+          "chars": 558,
+          "max_node_chars": 146,
+          "sample": "配 Webhook 收消息。"
+        },
+        {
+          "pt": 11,
+          "chars": 4,
+          "max_node_chars": 1,
+          "sample": "5"
+        },
+        {
+          "pt": 11.5,
+          "chars": 15,
+          "max_node_chars": 15,
+          "sample": "三、接入步骤（续）：第 5-8 步"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "runs": [
+        {
+          "pt": 10.5,
+          "chars": 1088,
+          "max_node_chars": 151,
+          "sample": "我们的客户是从 Facebook 的 Click to WhatsApp 广告（"
+        },
+        {
+          "pt": 14,
+          "chars": 23,
+          "max_node_chars": 16,
+          "sample": "四、广告进来的客户，系统要这样接"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "runs": [
+        {
+          "pt": 9.8,
+          "chars": 61,
+          "max_node_chars": 20,
+          "sample": "档位"
+        },
+        {
+          "pt": 10.5,
+          "chars": 698,
+          "max_node_chars": 102,
+          "sample": "限额指的是 24 小时内能主动向多少个不同客户发起对话（窗口外发模板），按整个 "
+        },
+        {
+          "pt": 11.5,
+          "chars": 30,
+          "max_node_chars": 15,
+          "sample": "发送限额分档，新号从最低档起步"
+        },
+        {
+          "pt": 14,
+          "chars": 16,
+          "max_node_chars": 16,
+          "sample": "六、防封和限额：量是慢慢放出来的"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "runs": [
+        {
+          "pt": 9,
+          "chars": 100,
+          "max_node_chars": 100,
+          "sample": "本清单按 2026-12-02 时 Meta 官方文档和现行规则整理。Meta "
+        },
+        {
+          "pt": 9.8,
+          "chars": 397,
+          "max_node_chars": 45,
+          "sample": "验收项"
+        },
+        {
+          "pt": 10.5,
+          "chars": 276,
+          "max_node_chars": 59,
+          "sample": "下面每项都实测过再打勾，不要只看接口返回成功。消息类系统最常见的坑是「发出去了但"
+        },
+        {
+          "pt": 11.5,
+          "chars": 7,
+          "max_node_chars": 7,
+          "sample": "出问题先查哪里"
+        },
+        {
+          "pt": 14,
+          "chars": 8,
+          "max_node_chars": 8,
+          "sample": "七、上线验收清单"
+        }
+      ]
+    }
+  ],
+  "image_resolution": [
+    {
+      "index": 0,
+      "images": []
+    },
+    {
+      "index": 1,
+      "images": []
+    },
+    {
+      "index": 2,
+      "images": []
+    },
+    {
+      "index": 3,
+      "images": []
+    },
+    {
+      "index": 4,
+      "images": []
+    },
+    {
+      "index": 5,
+      "images": []
+    },
+    {
+      "index": 6,
+      "images": []
+    },
+    {
+      "index": 7,
+      "images": []
+    }
+  ],
+  "geometry": {
+    "failures": [],
+    "advisories": []
+  },
+  "gate_failures": [],
+  "advisories": []
+}

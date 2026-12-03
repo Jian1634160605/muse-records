@@ -3,7 +3,7 @@ display_name: "Jusa Khan"
 first_name: "Jusa"
 last_name: "Khan"
 summary: "FB doctor-IP account, ixBrowser profile 5; nose line since 2026-11-19; first comment 2026-11-17 (Ben Bao nose post, E07 97); both 2026-11-23 night items failed to publish."
-rank: 19
+rank: 23
 updated: "2026-11-24"
 ---
 

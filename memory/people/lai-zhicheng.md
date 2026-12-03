@@ -3,7 +3,7 @@ display_name: 赖致成
 first_name: 致成
 last_name: 赖
 summary: Member of the user's 海外6组 team (week 2); the three FB project accounts he handled were handed to Muse 2026-10-21 — two went live in the FB matrix, one died locked.
-rank: 10
+rank: 9
 updated: 2026-10-22
 ---
 

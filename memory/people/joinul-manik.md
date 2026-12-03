@@ -3,7 +3,7 @@ display_name: "Joinul Manik"
 first_name: "Joinul"
 last_name: "Manik"
 summary: "New FB facelift-line Qin Hao account, ixBrowser profile 108, joined the default group 2026-11-23; published 01b in the 2026-11-23 00:00 round; user asked 2026-11-24 for a male-doctor-with-mask avatar."
-rank: 24
+rank: 28
 updated: "2026-11-24"
 ---
 

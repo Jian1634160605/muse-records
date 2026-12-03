@@ -3,7 +3,7 @@ display_name: "Bertie Harmony"
 first_name: "Bertie"
 last_name: "Harmony"
 summary: "Second FB account alongside Victoria; re-enabled 2026-11-19, ixBrowser profile 35, nose line; upload channel still broken 2026-11-24; 2026-11-26 night 0 items — agent still down."
-rank: 13
+rank: 17
 updated: "2026-11-27"
 ---
 

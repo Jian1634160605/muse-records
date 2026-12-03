@@ -3,7 +3,7 @@ display_name: "Vincent Lubis"
 first_name: "Vincent"
 last_name: "Lubis"
 summary: "Prospective overseas patient from Indonesia — qualified lead #4 (Ejje line); expressed treatment intent 2026-11-24 and counts as landed in Junx-EP 2026-11-25 via a pre-existing record."
-rank: 32
+rank: 36
 updated: "2026-11-25"
 ---
 

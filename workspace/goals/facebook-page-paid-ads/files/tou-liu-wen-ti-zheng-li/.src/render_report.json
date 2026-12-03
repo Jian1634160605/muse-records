@@ -1,0 +1,373 @@
+{
+  "ok": true,
+  "pdf": "/home/hatch/workspace/goals/facebook-page-paid-ads/files/tou-liu-wen-ti-zheng-li/tou-liu-wen-ti-zheng-li.pdf",
+  "pages": 0,
+  "pngs": [],
+  "fonts": {
+    "missing": [],
+    "unused": [],
+    "used": [
+      "Noto Sans CJK SC"
+    ],
+    "expected": [
+      "Noto Sans CJK SC:400",
+      "Noto Sans CJK SC:700"
+    ]
+  },
+  "overflow": [],
+  "text_floor": [
+    {
+      "index": 0,
+      "runs": [
+        {
+          "pt": 9.5,
+          "chars": 91,
+          "max_node_chars": 91,
+          "sample": "日期：2026 年 12 月 2 日　|　账户：自有广告户 1697303222"
+        },
+        {
+          "pt": 9.8,
+          "chars": 394,
+          "max_node_chars": 25,
+          "sample": "问题"
+        },
+        {
+          "pt": 10.5,
+          "chars": 93,
+          "max_node_chars": 85,
+          "sample": "处理顺序先说清："
+        },
+        {
+          "pt": 11,
+          "chars": 53,
+          "max_node_chars": 53,
+          "sample": "成安提出的 5 个问题，逐条给现状、判断和做法；再补上操作这个账户时实测发现的 "
+        },
+        {
+          "pt": 14.5,
+          "chars": 12,
+          "max_node_chars": 12,
+          "sample": "总览：11 个问题，分三类"
+        },
+        {
+          "pt": 25,
+          "chars": 6,
+          "max_node_chars": 6,
+          "sample": "投流问题整理"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "runs": [
+        {
+          "pt": 9.8,
+          "chars": 213,
+          "max_node_chars": 50,
+          "sample": "路线"
+        },
+        {
+          "pt": 10,
+          "chars": 1,
+          "max_node_chars": 1,
+          "sample": "1"
+        },
+        {
+          "pt": 10.5,
+          "chars": 536,
+          "max_node_chars": 96,
+          "sample": "自有户限额是"
+        },
+        {
+          "pt": 11.5,
+          "chars": 21,
+          "max_node_chars": 8,
+          "sample": "现状（实测）"
+        },
+        {
+          "pt": 14.5,
+          "chars": 23,
+          "max_node_chars": 23,
+          "sample": "额度太低：营业执照能增加信任，但不能当提额开关"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "runs": [
+        {
+          "pt": 10,
+          "chars": 1,
+          "max_node_chars": 1,
+          "sample": "2"
+        },
+        {
+          "pt": 10.5,
+          "chars": 548,
+          "max_node_chars": 100,
+          "sample": "付款方式跟广告账户创建时的"
+        },
+        {
+          "pt": 11.5,
+          "chars": 25,
+          "max_node_chars": 15,
+          "sample": "为什么有的户不让用支付宝、微信"
+        },
+        {
+          "pt": 14.5,
+          "chars": 21,
+          "max_node_chars": 21,
+          "sample": "付款问题：只认 Visa 的户，要提前把卡备好"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "runs": [
+        {
+          "pt": 9.8,
+          "chars": 211,
+          "max_node_chars": 77,
+          "sample": "阶段"
+        },
+        {
+          "pt": 10,
+          "chars": 101,
+          "max_node_chars": 100,
+          "sample": "3"
+        },
+        {
+          "pt": 10.5,
+          "chars": 466,
+          "max_node_chars": 109,
+          "sample": "现在广告优化的是 WhatsApp 对话。Meta 只看得到谁点了广告、谁发了消"
+        },
+        {
+          "pt": 11.5,
+          "chars": 22,
+          "max_node_chars": 8,
+          "sample": "回传解决什么问题"
+        },
+        {
+          "pt": 14.5,
+          "chars": 19,
+          "max_node_chars": 19,
+          "sample": "数据回传：现在不用接，放量前必须先搭好"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "runs": [
+        {
+          "pt": 9.8,
+          "chars": 146,
+          "max_node_chars": 39,
+          "sample": "做法"
+        },
+        {
+          "pt": 10,
+          "chars": 1,
+          "max_node_chars": 1,
+          "sample": "4"
+        },
+        {
+          "pt": 10.5,
+          "chars": 606,
+          "max_node_chars": 111,
+          "sample": "Meta 一个广告只能绑定一个 WhatsApp 号码，不存在一个广告里加两个号"
+        },
+        {
+          "pt": 11.5,
+          "chars": 24,
+          "max_node_chars": 12,
+          "sample": "先说清限制"
+        },
+        {
+          "pt": 14.5,
+          "chars": 24,
+          "max_node_chars": 24,
+          "sample": "一个 WhatsApp 怎么分流，自然和投流怎么分类"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "runs": [
+        {
+          "pt": 9.3,
+          "chars": 88,
+          "max_node_chars": 88,
+          "sample": "注：16.50 元是 11 月 27 日秦浩方案的实测对话成本（33 元 2 个"
+        },
+        {
+          "pt": 9.8,
+          "chars": 207,
+          "max_node_chars": 60,
+          "sample": "地区"
+        },
+        {
+          "pt": 10,
+          "chars": 1,
+          "max_node_chars": 1,
+          "sample": "5"
+        },
+        {
+          "pt": 10.5,
+          "chars": 395,
+          "max_node_chars": 112,
+          "sample": "分开测，不统一混投。"
+        },
+        {
+          "pt": 11.5,
+          "chars": 24,
+          "max_node_chars": 13,
+          "sample": "结论"
+        },
+        {
+          "pt": 14.5,
+          "chars": 17,
+          "max_node_chars": 17,
+          "sample": "投放地区：分开测，但先后测，不并行"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "runs": [
+        {
+          "pt": 10,
+          "chars": 2,
+          "max_node_chars": 1,
+          "sample": "6"
+        },
+        {
+          "pt": 10.5,
+          "chars": 682,
+          "max_node_chars": 182,
+          "sample": "现在手里有"
+        },
+        {
+          "pt": 11.5,
+          "chars": 37,
+          "max_node_chars": 19,
+          "sample": "账户和资产归属混乱，容易看错户、投错户"
+        },
+        {
+          "pt": 14.5,
+          "chars": 19,
+          "max_node_chars": 19,
+          "sample": "补充问题：操作这个账户时实测发现的 6 个"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "runs": [
+        {
+          "pt": 10,
+          "chars": 4,
+          "max_node_chars": 2,
+          "sample": "8"
+        },
+        {
+          "pt": 10.5,
+          "chars": 549,
+          "max_node_chars": 129,
+          "sample": "算一笔实账：秦浩方案日预算 120 元如果照常跑，再加菲律宾、马来西亚两组各 5"
+        },
+        {
+          "pt": 11.5,
+          "chars": 63,
+          "max_node_chars": 24,
+          "sample": "预算碎片化：钱太少时，多组并行等于全测不准"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "runs": [
+        {
+          "pt": 9,
+          "chars": 72,
+          "max_node_chars": 72,
+          "sample": "投流问题整理 - 2026 年 12 月 2 日。文中成本与余额均为此前对话中核"
+        },
+        {
+          "pt": 9.8,
+          "chars": 235,
+          "max_node_chars": 25,
+          "sample": "#"
+        },
+        {
+          "pt": 10,
+          "chars": 2,
+          "max_node_chars": 2,
+          "sample": "11"
+        },
+        {
+          "pt": 10.5,
+          "chars": 453,
+          "max_node_chars": 111,
+          "sample": "管理员不能只有一个。"
+        },
+        {
+          "pt": 11.5,
+          "chars": 13,
+          "max_node_chars": 13,
+          "sample": "安全、权限与建广告的操作坑"
+        },
+        {
+          "pt": 14.5,
+          "chars": 7,
+          "max_node_chars": 7,
+          "sample": "待成安拍板清单"
+        }
+      ]
+    }
+  ],
+  "image_resolution": [
+    {
+      "index": 0,
+      "images": []
+    },
+    {
+      "index": 1,
+      "images": []
+    },
+    {
+      "index": 2,
+      "images": []
+    },
+    {
+      "index": 3,
+      "images": []
+    },
+    {
+      "index": 4,
+      "images": []
+    },
+    {
+      "index": 5,
+      "images": []
+    },
+    {
+      "index": 6,
+      "images": []
+    },
+    {
+      "index": 7,
+      "images": []
+    },
+    {
+      "index": 8,
+      "images": []
+    }
+  ],
+  "geometry": {
+    "failures": [],
+    "advisories": []
+  },
+  "gate_failures": [],
+  "advisories": []
+}

@@ -2,7 +2,7 @@
 display_name: Dr. Lanlan
 first_name: Lanlan
 summary: Blue-verified plastic-surgery creator (@internationalplasticsurgery916), the user's #1 content source; faint center signatures OK since 2026-10-24, bold/large ones stay discarded.
-rank: 12
+rank: 16
 updated: 2026-10-24
 ---
 

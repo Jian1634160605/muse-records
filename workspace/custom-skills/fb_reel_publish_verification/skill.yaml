@@ -5,20 +5,22 @@ category: Business
 include_in_prompt: false
 amends:
   skill: social_publishing
-  reviewed_revision: 9fa1f4b8e4dc80c78544a40893ea66a2b18f4652f71a973f2bfbca27ee092feb
+  reviewed_revision: aba5a77b7169377d4efcbb9c3c55cd76b0c0b2f7ccad0723e9b24b881d645bd6
 skill_improvement:
   managed: true
   status: active
   evidence_handles:
-  - sirun_088cf295e2bf4c7d9ecb8b64a72b1c2d
+  - aba5a77b7169377d4efcbb9c3c55cd76b0c0b2f7ccad0723e9b24b881d645bd6
   - 9fa1f4b8e4dc80c78544a40893ea66a2b18f4652f71a973f2bfbca27ee092feb
-  - d57dac9a867535605b3f2e7563c3edb13ad798e4a21f1d24785aeeaf242990ad
+  - f2e1fb1611dd24613662247471ecdbd2aa1b0f561316d9a344fc3f085d6ffb85
+  - /opt/muse/skills/social-publishing/SKILL.md
+  - /home/hatch/workspace/custom-skills/fb_reel_publish_verification/skill.yaml
   measurement:
     proxy_metric_id: unbacked_publish_slots
     success_criterion: Zero publish items assigned to a slot with no scheduled job behind it, and zero items lost because a promised backup slot never ran, over the window.
     window_days: 14
   needs_review: false
-  rationale: 'The inventory marks fb_reel_publish_verification as needs_review because its base social_publishing moved from a9cc7bd6107b581ea36ac74319d4dd6912a0c195ac5dffdc5d25e1c3496adda5 to 9fa1f4b8e4dc80c78544a40893ea66a2b18f4652f71a973f2bfbca27ee092feb. Reading the current base shows no conflict: it still requires exact-post approval, post-publication readback, and no automatic retry without a lookup first. Renewing the reviewed revision finishes the review without changing the amendment method.'
-  review_after: 2026-12-08T00:18:51.650276+00:00
-  reviewed_at: 2026-11-24T00:18:51.650276+00:00
-  run_id: sirun_14b12ed96fb74014a5c9d749984ee4bd
+  rationale: 'The evidence gate lists amendment_base_changed as a wake reason. The skill inventory shows social_publishing at revision aba5a77b7169377d4efcbb9c3c55cd76b0c0b2f7ccad0723e9b24b881d645bd6 with amendment fb_reel_publish_verification at reviewed_revision 9fa1f4b8e4dc80c78544a40893ea66a2b18f4652f71a973f2bfbca27ee092feb and needs_review true. Reading the current base at /opt/muse/skills/social-publishing/SKILL.md shows no conflict: its Publish and verify section still requires exact-post approval, post-publication readback, and never retrying a publish automatically without a lookup first, which the amendment extends with the CLI timeline readback, scheduled-slot backing, and delete-and-republish caption fix. Renewing reviewed_revision to the new base revision finishes the review without changing the amendment method. Other surfaces were checked and not proposed: 9 active learned skills is below the 10-skill consolidation threshold, the 6 failed cron runs are paused for user-only Facebook actions or disconnected accounts consistent with the 2026-11-30 fingerprint-browser halt, the single records-daily-sync unfinished-work failure is an approval-timeout case already covered by blocking_action_escalation, and the deterministic repeated_handoff_suppression candidates call for objective-loop cadence changes this loop does not publish.'
+  review_after: 2026-12-16T00:20:34.585182+00:00
+  reviewed_at: 2026-12-02T00:20:34.585182+00:00
+  run_id: sirun_0d14f8831f6c4720b2cc61644bbe174f
